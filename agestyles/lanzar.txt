@@ -1,3 +1,4 @@
 # Cada cambio de este archivo subido a main lanza una prueba.
 # 2026-12-25 · primera prueba
+# 2026-12-25 · segunda, tras AG-161
 android_personas=yaneisy,roberto
