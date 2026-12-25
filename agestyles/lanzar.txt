@@ -1,0 +1,3 @@
+# Cada cambio de este archivo subido a main lanza una prueba.
+# 2026-12-25 · primera prueba
+android_personas=yaneisy,roberto

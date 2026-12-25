@@ -1,0 +1,23 @@
+# Lanza una prueba al subir un cambio en agestyles/lanzar.txt (líneas clave=valor).
+name: Lanzar prueba
+on:
+  push:
+    branches: [main]
+    paths: [agestyles/lanzar.txt]
+permissions:
+  contents: read
+  actions: write
+jobs:
+  lanzar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar el acceso a Claude
+        env:
+          HAY: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' || secrets.ANTHROPIC_API_KEY != '' }}
+        run: |
+          [ "$HAY" = true ] || { echo "::error title=Falta el secreto::Añade CLAUDE_CODE_OAUTH_TOKEN en Settings > Secrets and variables > Actions"; exit 1; }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          args=(); while IFS= read -r line; do case "$line" in ''|'#'*) ;; *=*) args+=(-f "$line") ;; esac; done < agestyles/lanzar.txt
+          gh workflow run agent-testers.yml --ref main "${args[@]}"
