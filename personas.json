@@ -12,7 +12,7 @@
     "id": "roberto",
     "platform": "android",
     "profile": "Roberto, 27 años, Centro Habana. Va rápido, no lee textos, modo oscuro. Compara precios entre tiendas antes de decidir.",
-    "goal": "Buscar un producto de electrónica o del hogar escribiendo con alguna falta, filtrar y ordenar por precio, comparar dos opciones y guardar una en favoritos. Sin comprar.",
+    "goal": "Buscar un producto de electrónica o del hogar escribiendo con alguna falta, filtrar y ordenar por precio, mirar dos opciones de tiendas distintas y guardar una en favoritos. Sin comprar.",
     "locale": "es-US",
     "geo": [23.1367, -82.3589],
     "device": { "name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark" }

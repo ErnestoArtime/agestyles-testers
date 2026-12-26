@@ -4,8 +4,10 @@
 set -euo pipefail
 export CI=1 NODE_ENV=production EXPO_NO_DOTENV=1 EXPO_NO_TELEMETRY=1
 export EXPO_PUBLIC_MEDUSA_URL=http://10.0.2.2:8787
-# Clave publicable: es pública por diseño y viaja en la web del Catálogo.
-EXPO_PUBLIC_MEDUSA_PUBLISHABLE_API_KEY=$(curl -fsS --retry 3 https://catalogo.eav-labs.com/ | grep -oE 'pk_[a-z0-9]{28,}' | sort -u | sed -n 1p)
+# Clave publicable: es pública por diseño y viaja en la web de Tienda.
+tienda=https://tienda.eav-labs.com
+entrada=$(curl -fsS --retry 3 "$tienda/" | grep -oE '/_expo/static/js/web/entry-[a-f0-9]+\.js' | sed -n 1p)
+EXPO_PUBLIC_MEDUSA_PUBLISHABLE_API_KEY=$(curl -fsS --compressed --retry 3 "$tienda$entrada" | grep -oE 'pk_[a-z0-9]{28,}' | sort -u | sed -n 1p)
 export EXPO_PUBLIC_MEDUSA_PUBLISHABLE_API_KEY
 [[ "$EXPO_PUBLIC_MEDUSA_PUBLISHABLE_API_KEY" == pk_* ]]
 npm install -g --silent pnpm@10.34.9

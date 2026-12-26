@@ -46,7 +46,7 @@ This is a READ-ONLY test in front of the real shop:
 2. The persona's goal (personas.json, `goal`).
 3. Search with a typo, categories, filters, sorting, a search with no results.
 4. Product page: photos, price in both currencies, shop, availability, variants.
-5. Stores list and one store page. Favorites and compare without an account.
+5. Stores list and one store page. Favorites without an account. Comparing products was removed on purpose: do not report it.
 6. Layout on THIS device: cut or overlapping text, buttons hidden by the keyboard or the system
    bars, large text, dark mode contrast.
 7. Accessibility lines of `screen.py`: report each kind once, minor unless it stops a task.
