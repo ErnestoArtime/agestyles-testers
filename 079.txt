@@ -1,0 +1,19 @@
+NO ENCONTRADO: Inventario
+* Recargar datos [87,531 906x126]
+  Recargar datos [395,565 289x57]
+  Ver todos los movimientos [105,858 440x51]
+*F Buscar artículo, SKU o almacén [149,966 849x107]
+--
+  Auriculares inalámbricos Bluetooth · Negro [82,1229 792x51]
+  SKU DEMO-ELECTROHOGAR-AURICULARES-BT-1 [82,1290 792x43]
+--
+Night mode: yes
+* Invitar [765,328 273x115]
+  Invitar [859,352 142x67]
+  Invitaciones sin aceptar · 1 [42,475 996x83]
+  pendiente@lab.example · Solo lectura [42,568 996x146]
+NO ENCONTRADO: Operación
+NO ENCONTRADO: Configurar tienda
+NO ENCONTRADO: Moneda y tasa
+Night mode: no
+[salida 0]
