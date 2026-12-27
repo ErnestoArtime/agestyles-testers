@@ -1,0 +1,19 @@
+{"message":"Route not available in the seller lab"}
+
+{"message":"Route not available in the seller lab"}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /vendor/agestyles/orders/order_01MAV7SWMVFXW35W3X03VTGNA7/cancel</pre>
+</body>
+</html>
+* Abrir menú de navegación | Mis pedidos | * Compra 5, En proceso, 15,00 USD | Compra #5 | En proceso | Demo · Moda Malecón | 27 dic 2026 | 15,00 USD | * Compra 4, En proceso, 38,30 USD | Compra #4 | Demo · Bodega La Esquina · Demo · Moda Malecón | 38,30 USD | * Compra 3, En proceso, 2,00 USD | Comp
+* Navigate up | Detalles de compra | Compra #5 | 27 de diciembre de 2026 | Total | 15,00 USD | * Abrir constancia en Tienda web | Inicia sesión en el navegador y abre Mis pedidos si se solicita. | Demo · Moda Malecón | Pedido #7 | Pendiente | Seguimiento: Pedido recibido, paso 1 de 5. La tienda empezará a preparar tu pedido. | Pedido recibido | Paso 1 de 5 | La tienda empezará a preparar tu pedido. | Pago del pedido | Importe de esta tienda | Moneda de pago | *+ Pagar en USD | * Pagar en CUP | Confirma con esta tienda cómo pagar. Después, adjunta aquí el comprobante del importe indicado. | * Consultar el pago por WhatsApp | * Adjuntar comprobante | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | 
+* Navigate up | Notificaciones | * Marcar todo como leído | * Sin leer. Pedido recibido. Hemos recibido tu pedido. Te avisaremos de cada novedad.. Hace 4 min | Pedido recibido | Hace 4 min | Hemos recibido tu pedido. Te avisaremos de cada novedad. | * Sin leer. Pedido recibido. Hemos recibido tu pedido. Te avisaremos de cada novedad.. Hace 28 min | Hace 28 min | * Pago verificado. Demo · Bodega La
+7|pending
+[salida 0]
