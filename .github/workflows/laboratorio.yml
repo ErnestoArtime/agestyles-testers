@@ -33,8 +33,18 @@ jobs:
           bash agestyles/lab/apk.sh ${{ matrix.app }}
       - uses: actions/upload-artifact@v4
         with: { name: "${{ matrix.app }}", path: "${{ matrix.app }}.apk", retention-days: 3 }
+  # Varios laboratorios iguales e independientes (API, datos y teléfono propios): lab.txt dice cuántos.
+  cuantos:
+    runs-on: ubuntu-latest
+    outputs: { lista: "${{ steps.n.outputs.lista }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: n
+        run: echo "lista=$(seq -s, "$(cat agestyles/lab-cuantos.txt)" | sed 's/.*/[&]/')" >> "$GITHUB_OUTPUT"
   lab:
-    needs: apk
+    needs: [apk, cuantos]
+    strategy: { fail-fast: false, matrix: { n: "${{ fromJSON(needs.cuantos.outputs.lista) }}" } }
+    env: { LAB_RUN: "${{ github.run_id }}-${{ matrix.n }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -57,7 +67,7 @@ jobs:
         run: |
           mkdir fallo && cd fallo && cp "$RUNNER_TEMP"/*.log . && git init -q && git config user.name lab && git config user.email lab@users.noreply.github.com
           for f in *.log; do tail -c 60000 "$f" > "$f.txt"; rm "$f"; done; git add -A && git commit -qm fallo
-          git push -q "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/fallo/$GITHUB_RUN_ID"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/fallo/$LAB_RUN"
       - name: Sin salida a los servicios reales desde el teléfono
         run: |
           sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null; }

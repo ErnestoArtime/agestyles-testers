@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Desde el VPS: paso.sh <run> <N> < guion   → sube el paso, espera y deja la salida en runs/<run>/
+# Desde el VPS: paso.sh <run>-<n> <N> < guion   → sube el paso, espera y deja la salida en runs/<run>/
 set -euo pipefail
 R=$1; f=$(printf %03d "$2"); cd "$(dirname "$0")/../.."; W=runs/lab-$R; mkdir -p "$W/m"
 u=$(git config remote.origin.url); [ -d "$W/m/.git" ] || { git -C "$W/m" init -q; git -C "$W/m" remote add origin "$u"; git -C "$W/m" config user.name lab; git -C "$W/m" config user.email lab@users.noreply.github.com; }
