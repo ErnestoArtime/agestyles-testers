@@ -1,0 +1,23 @@
+¡Ya está de vuelta!|«Blusa de algodón bordada a mano con encaje de bolillos, manga tres cuartos y cuello redondo para ocasiones especiales de verano» (M / Azul) vuelve a estar disponible.|{"params": {"id": "prod_01MAVK8R2NY5NE94H57KWP8QAR"}, "screen": "product"}
+NO ENCONTRADO: Agregar Lápices
+* Abrir menú de navegación [53,143 115x116]
+  Mi cuenta [168,165 755x71]
+* Notificaciones, 8 sin leer [923,143 115x116]
+  8 [1001,158 17x39]
+NO ENCONTRADO: Cerrar sesión
+* Abrir menú de navegación [53,143 115x116]
+  Mi cuenta [168,165 755x71]
+* Notificaciones, 8 sin leer [923,143 115x116]
+  8 [1001,158 17x39]
+  MP [109,393 64x57]
+  Marta Prueba [231,359 765x67]
+  marta@lab.example [231,436 765x47]
+  Pedidos recientes [42,584 360x61]
+* Ver todos los pedidos [879,557 159x116]
+  Ver todos [879,589 159x51]
+* Pedido #5, Pendiente, 43,00 USD [42,699 996x326]
+  Pedido #5 [81,742 204x61]
+SIN CAMPO 0 0
+SIN CAMPO 1 0
+NO ENCONTRADO: Iniciar sesión
+[salida 0]
