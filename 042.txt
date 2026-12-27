@@ -1,0 +1,73 @@
+  Usuarios del equipo @82,899
+  Vender @42,1031
+  Tarifas de entrega propias: no incluido @82,1156
+  Tarifas de entrega propias @156,1156
+  No incluido en tu plan. @156,1217
+  Solo catálogo y WhatsApp: no incluido @82,1291
+  Solo catálogo y WhatsApp @156,1291
+  No incluido en tu plan. @156,1352
+  Punto de venta: no incluido @82,1427
+  Punto de venta @156,1427
+  No incluido en tu plan. @156,1488
+  Agentes de venta y comisiones: no incluido @82,1562
+  Agentes de venta y comisiones @156,1562
+  No incluido en tu plan. @156,1623
+  Atraer clientes @42,1747
+  Cupones: incluido @82,1872
+  Cupones @156,1872
+  Descuentos con código, fechas, mínimo y usos por comprador. @156,1933
+  Invitar negocios: no incluido @82,2055
+  Invitar negocios @156,2055
+  No incluido en tu plan. @156,2116
+  Gestionar @42,2240
+  Análisis: no incluido @82,2365
+  Análisis @156,2365
+200 
+  Administración de AgeStyles @205,141
+* Resumen del marketplace. Secciones de Administración @158,184
+  Resumen del marketplace @158,201
+  Período @42,345
+quitar 200 
+  Administración de AgeStyles @205,141
+* Tiendas del marketplace. Secciones de Administración @158,184
+  Tiendas del marketplace @158,201
+*F Buscar tienda @149,349
+*+ Todas · 7 @42,492
+  Todas · 7 @81,529
+* Pendientes · 1 @294,492
+  Pendientes · 1 @333,529
+* Cerrar @0,0
+  Tienda Zoila @42,490
+* Cerrar @923,472
+  Pendiente de aprobación @110,643
+  @tienda-zoila-01mavp5vs7tb9qvd0hzt05t3hy · zoila-1798373043844@lab.example @84,736
+  Una tienda nueva de prueba @84,868
+* Aprobar @84,954
+  Aprobar @133,988
+* Cerrar definitivamente @362,954
+  Cerrar definitivamente @411,988
+* Eliminar tienda @84,1106
+  Eliminar tienda @133,1140
+* Editar información pública @84,1258
+  Editar información pública @292,1292
+  Equipo @84,1447
+  zoila Prueba @84,1546
+  zoila-1798373043844@lab.example @84,1613
+  Propietario @810,1559
+  Invitar a la tienda @84,1740
+*F correo@ejemplo.com @84,1823
+  Administración de AgeStyles @205,141
+* Tiendas del marketplace. Secciones de Administración @158,184
+  Tiendas del marketplace @158,201
+  Tienda aprobada. @42,345
+*F Buscar tienda @149,434
+*+ Todas · 7 @42,577
+  Todas · 7 @81,614
+* Abiertas · 6 @294,577
+open
+  AgeStyles @42,147
+  No hay conexión con AgeStyles @90,318
+  Tu sesión sigue abierta. Entraremos en cuanto haya conexión. @90,423
+* Reintentar @90,588
+  Reintentar @441,622
+[salida 0]
