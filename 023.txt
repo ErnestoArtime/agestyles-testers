@@ -1,0 +1,28 @@
+  Vendedores que venden por la tienda a cambio de una comisión. @47,421
+* Agentes de venta y comisiones @910,403
+  Estudio con IA @47,549
+  Descripciones de producto y fondos de foto con IA. @47,610
+* Estudio con IA @910,568
+  Importar desde Excel @47,690
+  Subir el catálogo desde una hoja de Excel o CSV. @47,751
+* Importar desde Excel @910,709
+  Límites propios (vacío = los del plan) @47,830
+  Productos @47,916
+*F Los del plan @47,985
+  Fotos por producto @47,1143
+*F Los del plan @47,1212
+  Usuarios del equipo @47,1370
+*F Los del plan @47,1439
+  Vigente hasta (AAAA-MM-DD, opcional) @47,1598
+*F 2027-01-31 @47,1667
+  Al vencer sin pago, la tienda pasa a Gratis y sus productos de más se ocultan mes a mes. @47,1809
+  Nota interna @47,1937
+*F p. ej. pagó 3 meses por transferencia @47,2006
+* Guardar @47,2164
+  Guardar @96,2198
+*F Los del plan [47,985 986x126]
+*F Los del plan [47,1212 986x126]
+*F Los del plan [47,1439 986x126]
+*F 2027-01-31 [47,1667 986x126]
+*F p. ej. pagó 3 meses por transferencia [47,2006 986x126]
+[salida 0]
