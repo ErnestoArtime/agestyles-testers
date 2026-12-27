@@ -1,0 +1,56 @@
+  Productos en revisión [158,201 519x71]
+  Solicitudes (3) [42,382 996x61]
+  Vestido de lino [260,522 457x54]
+  Productos en revisión [158,201 519x71]
+  «Vestido de lino» aprobado. [42,345 996x53]
+  Solicitudes (2) [42,466 996x61]
+  Crema hidratante facial [260,606 457x54]
+  Demo · Belleza Vedado · Cambios · 27 dic 2026 [260,667 457x96]
+* Aprobar [747,586 252x126]
+  Aprobar [796,620 152x57]
+* Rechazar [843,733 156x51]
+  Productos en revisión [158,201 519x71]
+  «Vestido de lino» aprobado. [42,345 996x53]
+  Solicitudes (2) [42,466 996x61]
+  Crema hidratante facial [260,586 740x54]
+  Demo · Belleza Vedado · Cambios · 27 dic 2026 [260,647 740x96]
+*F Motivo del rechazo (p. ej., faltan fotos de la etiqueta) [260,773 740x126]
+* Rechazar [260,920 277x126]
+  Rechazar [309,954 177x57]
+* Cancelar [574,958 147x51]
+  Café molido de Sierra Maestra [260,1109 457x101]
+  Demo · Bodega La Esquina · Cambios · 27 dic 2026 [260,1217 457x96]
+* Aprobar [747,1112 252x126]
+  Aprobar [796,1146 152x57]
+* Rechazar [843,1259 156x51]
+  Escribe por qué no se aprueba. [165,411 828x53]
+* Recargar datos [87,495 906x126]
+  Productos en revisión [158,201 519x71]
+  «Crema hidratante facial» rechazado. El motivo queda guardado en la solicitud. [42,345 996x106]
+  Solicitudes (1) [42,519 996x61]
+  Café molido de Sierra Maestra [260,639 457x101]
+  Demo · Bodega La Esquina · Cambios · 27 dic 2026 [260,747 457x96]
+* Aprobar [747,642 252x126]
+  Aprobar [796,676 152x57]
+* Rechazar [843,789 156x51]
+Vestido editado|published
+Crema hidratante facial|published
+belleza seller_category_request_resolved | Usa una categoría existente | Para «Perfumes», usa la categoría «Belleza y cuidado personal». | 
+  seller_low_stock | Stock bajo | «Protector solar FPS 50» tiene pocas unidades (2 unidades). | 
+  seller_low_stock | Stock bajo | «Labial mate de larga duración» tiene pocas unidades (3 unidades). | 
+  seller_low_stock | Stock bajo | «Labial mate de larga duración» tiene pocas unidades (0 unidades). | 
+  seller_low_stock | Stock bajo | «Perfume floral» tiene pocas unidades (2 unidades). | 
+  seller_store_approved | Tienda aprobada | Demo · Belleza Vedado ya está aprobada y puede vender en AgeStyles. | 
+moda seller_payment_proof | Comprobante de pago | Un cliente ha enviado un comprobante de pago para revisar. | 
+  seller_order_placed | Pedido nuevo | Ha entrado un pedido nuevo en Demo · Moda Malecón. | 
+  seller_low_stock | Stock bajo | «Pantalón chino» tiene pocas unidades (2 unidades). | 
+  seller_low_stock | Stock bajo | «Pantalón chino» tiene pocas unidades (3 unidades). | 
+  seller_low_stock | Stock bajo | «Pantalón chino» tiene pocas unidades (0 unidades). | 
+  seller_low_stock | Stock bajo | «Guayabera clásica» tiene pocas unidades (1 unidad). | 
+bodega seller_category_request_resolved | Categoría creada | Ya puedes usar «Congelados» en tus productos. | 
+  seller_payment_proof | Comprobante de pago | Un cliente ha enviado un comprobante de pago para revisar. | 
+  seller_order_placed | Pedido nuevo | Ha entrado un pedido nuevo en Demo · Bodega La Esquina. | 
+  seller_low_stock | Stock bajo | «Miel de abeja natural» tiene pocas unidades (1 unidad). | 
+  seller_low_stock | Stock bajo | «Aceite de girasol 1 L» tiene pocas unidades (0 unidades). | 
+  seller_low_stock | Stock bajo | «Café molido de Sierra Maestra» tiene pocas unidades (2 unidades). | 
+[salida 0]
