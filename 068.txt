@@ -1,0 +1,22 @@
+id email token_hash accepted expires_at role_id seller_id metadata created_at updated_at deleted_at {"message":"Route not available in the seller lab"} 404
+{"message":"Route not available in the seller lab"} 404
+07:56:09 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:56:23 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:56:53 POST 404 /negocio/vendor/members/invites/accept {"message":"Route not available in the seller lab"}
+07:56:53 POST 404 /negocio/vendor/members/invites/accept?token=x {"message":"Route not available in the seller lab"}
+07:57:09 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Únete a la administración [90,318 900x79]
+  Te han invitado a administrar el marketplace AgeStyles. Elige tu contraseña para entrar. [90,423 900x122]
+  El enlace no es válido. Pide una invitación nueva. [205,629 748x106]
+  Nombre [90,809 900x51]
+*F Nueva [90,881 900x137]
+  Apellidos [90,1055 900x51]
+*F Persona [90,1127 900x138]
+  Correo [90,1300 900x51]
+*F nueva@lab.example [90,1372 900x137]
+  Contraseña [90,1545 900x51]
+07:58:34 DELETE 200 /negocio/vendor/sellers/sel_01MAV2FCBZ05R7K1B5ZG3HQRPV/members/selmem_01MAV2FCH6BSNPDFS9VPPZPJE0 
+07:58:35 GET 200 /negocio/vendor/sellers/sel_01MAV2FCBZ05R7K1B5ZG3HQRPV/members?limit=50&fields=id,is_owner,role_id,member.id,member.email,member.firs
+[salida 0]
