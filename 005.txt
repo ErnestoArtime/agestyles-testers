@@ -1,0 +1,21 @@
+  ✖ cambia el precio {"s":400,"d":{"type":"invalid_data","message":"La variante ya tiene inventario. Actualiza la ficha y registra las existencias en Movimientos."}}
+  ✖ solo cambia el precio, no las existencias {"variant_id":"variant_01MAVT0MWX7XK9K813BSVB1GX3","price":20,"available":3}
+--
+ ✖ cambia el precio
+ ✖ solo cambia el precio, no las existencias
+[32minfo[39m:    Processing cart.updated (priority: 100) which has 0 subscribers
+{"level":"http","client_ip":"127.0.0.1","request_id":"575221a5-fb12-4e1d-a260-9016772396a4","http_version":"1.1","method":"POST","path":"/store/carts/cart_01MAVT2K6869GGT3T9V2W5VKYX","status":200,"response_size":"3017","request_size":"406","duration":161.1,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:11.643Z"}
+[32minfo[39m:    Processing cart.updated (priority: 100) which has 0 subscribers
+{"level":"http","client_ip":"127.0.0.1","request_id":"a92f980c-e04b-4923-bbaf-cc748bb60372","http_version":"1.1","method":"POST","path":"/store/carts/cart_01MAVT2K6869GGT3T9V2W5VKYX/shipping-methods","status":200,"response_size":"3178","request_size":"45","duration":187.41,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:11.897Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"0764be81-3ef5-4f43-b4ee-e34ec81f7a37","http_version":"1.1","method":"POST","path":"/store/payment-collections","status":200,"response_size":"122","request_size":"45","duration":20.192,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:11.940Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"7cbf8010-8ccc-43de-bb37-6b36b58aa5d1","http_version":"1.1","method":"POST","path":"/store/payment-collections/pay_col_01MAVT2KWTNFYYN0MRFV795S1E/payment-sessions","status":200,"response_size":"1046","request_size":"35","duration":28.11,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:11.972Z"}
+[32minfo[39m:    Processing order.placed (priority: 100) which has 2 subscribers
+{"level":"http","client_ip":"127.0.0.1","request_id":"1b5bc560-20d3-4162-af97-a3d034764a07","http_version":"1.1","method":"POST","path":"/store/carts/cart_01MAVT2K6869GGT3T9V2W5VKYX/complete?fields=id,orders.id,orders.display_id,orders.seller.id","status":200,"response_size":"193","request_size":"2","duration":250.723,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:12.227Z"}
+[32minfo[39m:    Processing order_group.created (priority: 100) which has 2 subscribers
+[32minfo[39m:    Processing cart.created (priority: 100) which has 0 subscribers
+{"level":"http","client_ip":"127.0.0.1","request_id":"4ec392d3-e1e5-4a80-bd05-fa68ec87e547","http_version":"1.1","method":"POST","path":"/store/carts","status":200,"response_size":"1778","request_size":"46","duration":71.391,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:12.376Z"}
+[32minfo[39m:    Some inventory item linked to an offer does not have sufficient stock
+{"level":"http","client_ip":"127.0.0.1","request_id":"ef0b2d4f-2774-467c-9308-818f96f2d9eb","http_version":"1.1","method":"POST","path":"/store/carts/cart_01MAVT2M92KZ8MVTHNR1CP4H3V/line-items?fields=%2Bitems.*","status":400,"response_size":"136","request_size":"60","duration":46.56,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:12.427Z"}
+[32minfo[39m:    La variante ya tiene inventario. Actualiza la ficha y registra las existencias en Movimientos.
+{"level":"http","client_ip":"127.0.0.1","request_id":"8d28e910-6afa-4a9f-85cd-1c391bb0e163","http_version":"1.1","method":"POST","path":"/vendor/agestyles/products/prod_01MAVT0MV6H7BFBWVRBR8BMRAF/changes","status":400,"response_size":"130","request_size":"86","duration":51.507,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T13:12:12.483Z"}
+[salida 0]
