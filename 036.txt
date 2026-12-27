@@ -1,0 +1,45 @@
+ms=0 fallo=503
+* Abrir menú de navegación [53,143 115x116]
+  AgeStyles [168,168 870x65]
+  AgeStyles [262,168 192x65]
+  No pudimos preparar la tienda [215,1095 650x65]
+  No se pudieron cargar las regiones. Inténtalo de nuevo. [117,1191 847x106]
+* Volver a cargar las regiones [396,1329 288x115]
+  Reintentar [453,1361 173x51]
+*+ Catálogo [8,2181 254x135]
+ + Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+* Cuenta [818,2181 254x135]
+  Cuenta [894,2267 102x43]
+* Abrir menú de navegación [53,143 115x116]
+  Mis pedidos [168,165 870x71]
+  Inicia sesión para ver tus compras [96,1088 888x78]
+* Iniciar sesión [364,1219 352x126]
+  Iniciar sesión [413,1253 252x57]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+ms=0 fallo=0
+NO ENCONTRADO: Reintentar
+ms=4000 fallo=0
+ms=0 fallo=0
+ms=0 fallo=401
+ms=0 fallo=0
+* Abrir menú de navegación [53,143 115x116]
+  Mi cuenta [168,165 755x71]
+* Notificaciones, 2 sin leer [923,143 115x116]
+  2 [1001,158 17x39]
+  AP [114,393 55x57]
+  Ana Prueba [231,359 765x67]
+  ana@lab.example [231,436 765x47]
+  Pedidos recientes [42,584 360x61]
+--------- beginning of main
+12-27 07:18:36.298 18799 18829 E ReactNativeJS: 'No se pudieron cargar las regiones:', { [Error: lab] statusText: '', status: 503 }
+12-27 07:19:48.079 19123 19151 E ReactNativeJS: 'No se pudieron cargar las regiones:', { [Error: lab] statusText: '', status: 401 }
+
+[salida 0]
