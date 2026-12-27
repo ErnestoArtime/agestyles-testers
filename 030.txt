@@ -1,0 +1,48 @@
+SIN CAMPO 1 1
+SIN CAMPO 2 1
+  Precio por distancia @42,1039
+  Moneda de los precios @82,1194
+*+ USD @668,1164
+  USD @707,1196
+* CUP @850,1164
+  CUP @889,1196
+  Precio = base + kilómetros × precio por km. La distancia es en línea recta entre la tienda y el punto que el c @82,1305
+  Precio base (USD) @82,1512
+*F 2 @658,1476
+  Precio por kilómetro (USD) @82,1664
+*F 0 @658,1628
+  Distancia máxima (km) @82,1817
+*F Vacío = sin límite @658,1781
+* Guardar @42,1976
+  Guardar @91,2010
+  Entregas de las tiendas @112,2170
+  0 de 5 entregas a domicilio usan estas reglas. @81,2294
+  Para que el modo elegido se use, las entregas a domicilio de las tiendas deben aplicarse a estas reglas. Tambi @81,2380
+  Administración de AgeStyles @205,141
+* Entregas. Secciones de Administración @158,184
+  Entregas @158,201
+* Notificaciones, 20 sin leer @949,157
+  Cómo se calcula @42,351
+  Cálculo de la entrega @82,476
+* Precio fijo @82,476
+  Precio fijo @121,513
+* Por municipio @347,476
+NO ENCONTRADO: Aplicar reglas
+  Administración de AgeStyles @205,141
+* Entregas. Secciones de Administración @158,184
+  Entregas @158,201
+* Notificaciones, 20 sin leer @949,157
+  Cómo se calcula @42,351
+  Cálculo de la entrega @82,476
+* Precio fijo @82,476
+  Precio fijo @121,513
+config {"settings":{"mode":"distance","allow_store_prices":false,"municipality_fees":{},"distance":{"base":2,"max_km":null,"per_km":0},"currency":"usd"},"options":{"total":5,"calculated":0,"fixed":5}}
+moda pone ubicación 200  {"info":{"fulfillment":{"pickup":false,"delivery":false,"delivery_note":null},"phones":[],"whatsapp":"+5350000002","email":null,"address":{"line":null,"area":null,"city":"Plaza de la Revolución","reference":null},"location":{"lat":23.14,"lng":-82.39},"location_public":true,"hours":null,"timezone":"America/Havana","socials":{"instagram":null,"facebook":null,"tiktok":null,"telegram":null,"youtube":null,"website":null}},"can_edit":true}
+moda sin punto [["Recogida en tienda",0,null],["Entrega a domicilio",3,null]]
+moda cerca (~3 km) [["Recogida en tienda",0,null],["Entrega a domicilio",3,null]]
+moda lejos (250 km, máx 10) [["Recogida en tienda",0,null],["Entrega a domicilio",3,null]]
+bodega sin ubicación de tienda [["Recogida en tienda",0,null],["Entrega a domicilio",2,null]]
+absurdos: negativo 400 Pon un precio base o un precio por kilómetro. sin precio 400 Pon un precio base o un precio por kilómetro.
+portada {"banners":[],"featured_product_ids":[]}
+portada destacados 200  {"type":"invalid_data","message":"region_id and a publishable key are required."}
+[salida 0]
