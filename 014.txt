@@ -1,0 +1,29 @@
+--- punto nuevo con texto propio
+  Calle y número [82,286 918x15]
+*F Calle 29 apto 5 [82,316 918x126]
+*F La Habana [556,540 444x126]
+*F Al lado del antiguo DHL [82,892 918x126]
+  El punto está en: [113,2272 856x48]
+  Calle F e/ Calle 25 y Calle 23, Plaza de la Revolución [113,2331 856x69]
+NO ENCONTRADO: Dejar la mía
+*F +53 5 123 4567 [82,487 918x126]
+--- sugerencias al escribir
+* Usar Calle 23, Plaza de la Revolución [85,1356 912x146]
+* Usar Calle 23 #2035 Hostal 23, Plaza de la Revolución [85,1502 912x147]
+* Usar Calle 23 #809 Apartamento 23&A, Plaza de la Revolución [85,1649 912x147]
+* Usar Calle 23 #509, Plaza de la Revolución [85,1796 912x147]
+* Usar Calle 23 #568, Plaza de la Revolución [85,1943 912x147]
+*F +53 5 123 4567 [82,487 918x126]
+*F tienda@ejemplo.com [82,817 918x126]
+--- ocultar y guardar
+NO ENCONTRADO: Mostrar la ubicación exacta
+NO ENCONTRADO: Mostrar la ubicación exacta
+NO ENCONTRADO: Guardar información
+publico:
+{"seller_id":null,"info":null,"template":{"structure":"vitrina","accent":"azul","card":"vertical","header":"izquierda"}}
+Demo · ElectroHogar Habana None None False
+Demo · Moda Malecón None None True
+Demo · Bodega La Esquina None None True
+Demo · Belleza Vedado None None False
+Demo · Juguetería Arcoíris None None True
+[salida 0]
