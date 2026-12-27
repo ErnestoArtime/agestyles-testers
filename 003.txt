@@ -1,0 +1,34 @@
+luis og_01MAVKJWA7ESY013PN1D9EXW9H 200
+Vestido de lino 404
+Pantalón chino 404
+Mochila escolar 404
+Blusa de algodón bordada 404
+MIN50 200 {"coupons":[{"code":"MIN50","kind":"percent","value":10,"active":true,"ends_at":null,"max_uses":null,"per_buyer":1,"starts_at":null,"min_subtotal":null,"promotion_id":"promo_01MAVKJX0JN9DQ0YS59ZENZYZP","used":0}],"can_edit":true}
+UNO 200 {"coupons":[{"code":"MIN50","kind":"percent","value":10,"active":true,"ends_at":null,"max_uses":null,"per_buyer":1,"starts_at":null,"min_subtotal":null,"promotion_id":"promo_01MAVKJX0JN9DQ0YS59ZENZYZP","used":0},{"code":"UNO","kind":"percent","value":10,"active":true,"ends_at":null,"max_uses":1,"per_buyer":1,"starts_at":null,"min_subtotal":null,"promotion_id":"promo_01MAVKJX3YC888A6Y82E21B0VZ","used":0}],"can_edit":true}
+BASICO 200 {"coupons":[{"code":"MIN50","kind":"percent","value":10,"active":true,"ends_at":null,"max_uses":null,"per_buyer":1,"starts_at":null,"min_subtotal":null,"promotion_id":"promo_01MAVKJX0JN9DQ0YS59ZENZYZP","used":0},{"code":"UNO","kind":"percent","value":10,"active":true,"ends_at":null,"max_uses":1,"per_buyer":1,"starts_at":null,"min_subtotal":null,"promotion_id":"promo_01MAVKJX3YC888A6Y82E21B0VZ","used":0},{"code":"BASICO","kind":"percent","value":10,"active":true,"ends_at":null,"max_uses":null,"pe
+* Navigate up [0,128 147x147]
+  Crear cuenta [189,166 305x71]
+  Crea tu cuenta [96,555 889x77]
+  Guarda y consulta tus pedidos desde tu cuenta. [96,647 889x56]
+  Nombre [96,745 889x51]
+*F Nombre [96,814 889x126]
+  Apellido [96,977 889x51]
+*F Apellido [96,1046 889x126]
+  Correo electrónico [96,1209 889x51]
+*F nombre@ejemplo.com [96,1278 889x126]
+  Contraseña [96,1441 889x51]
+*F Al menos 8 caracteres [96,1510 889x126]
+* Mostrar contraseña [864,1510 105x126]
+*! Crear cuenta [96,1674 889x126]
+  Crear cuenta [420,1708 241x57]
+  ¿Ya tienes una cuenta? Iniciar sesión [95,1841 889x56]
+  Iniciar sesión [622,1841 217x56]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+*+ Cuenta [818,2181 254x135]
+ + Cuenta [894,2267 102x43]
+[salida 0]
