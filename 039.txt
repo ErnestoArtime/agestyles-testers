@@ -1,0 +1,15 @@
+11:32:01 POST 400 /admin-app/admin/agestyles/product-changes/prodch_01MAVMB5SGAG3KEGWW7TH4CRVR {"type":"not_allowed","message":"Product change 'prodch_01MAVMB5SGAG3KEGWW7TH4CRVR' has status 'canceled', expected 'pending'."}
+12:03:14 GET 200 /admin-app/admin/product-changes?limit=100&order=-created_at 
+12:03:25 GET 200 /admin-app/admin/agestyles/product-changes/prodch_01MAVKHZ7G0GMEK368M67C3H42 
+12:03:58 GET 200 /admin-app/admin/agestyles/product-changes/prodch_01MAVKHZ3PJPAX85CFNGSRFATG 
+12:04:03 POST 404 /admin-app/admin/agestyles/product-changes/ {"message":"Route not available"}
+12:04:06 POST 400 /admin-app/admin/agestyles/product-changes/prodch_01MAVKHZ3PJPAX85CFNGSRFATG {"type":"not_allowed","message":"Cannot confirm product change 'prodch_01MAVKHZ3PJPAX85CFNGSRFATG' with status 'confirmed'. Only pending changes can be confirmed."}
+prodch_01MAVKHZ3PJPAX85CFNGSRFATG|confirmed|prod_01MAVKHZ1GFXA8N3DJ6JEPPPP7|Rol R8ITU|proposed||sel_01MAVK7RX6MTZWW87XM4DZ1GE2|2026-12-27 11:18:14.902+00
+PRODUCT_ADD|{"status": "proposed", "attribute_ids": []}|prodch_01MAVKHZ3PJPAX85CFNGSRFATG
+1457:[31merror[39m:   Key user_id already exists in app metadata
+1480:[31merror[39m:   Key user_id already exists in app metadata
+1567:[32minfo[39m:    Product change 'prodch_01MAVMB4CR4KM0PE6K2W3SMS9T' has status 'confirmed', expected 'pending'.
+1583:[32minfo[39m:    Product change 'prodch_01MAVMB5SGAG3KEGWW7TH4CRVR' has status 'canceled', expected 'pending'.
+2171:[31merror[39m:   Key member_id already exists in app metadata
+2680:[31merror[39m:   Key user_id already exists in app metadata
+[salida 0]
