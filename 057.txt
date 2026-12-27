@@ -1,0 +1,34 @@
+  Camisa de prueba lab · S [82,1119 792x51]
+  SKU AS-BKG8YFZM [82,1180 792x43]
+  0 [905,1119 95x78]
+* Historial de S [82,1240 138x116]
+--
+  Camisa de prueba lab · XXL [82,1408 792x51]
+  SKU AS-5E2QET0V [82,1469 792x43]
+  0 [905,1408 95x78]
+* Historial de XXL [82,1529 138x115]
+antes de activar {"products":[{"id":"prod_01MAV3Z7EPM8APH01EEB6VMAGA","title":"Camisa de prueba lab","attributes":[]}],"count":1,"offset":0,"limit":50}
+  Al activar un producto, sigue a la vista cuando se agota y quien lo quiera puede tocar «Avísame cuando vuelva» [42,328 996x150]
+  Mostrar [42,510 996x126]
+*+ Agotados (1) [42,510 295x126]
+  Agotados (1) [81,547 216x51]
+* Con aviso (0) [358,510 296x126]
+  Con aviso (0) [397,547 217x51]
+* Con interesados (0) [675,510 363x126]
+  Con interesados (0) [714,547 324x51]
+  Los más esperados, primero [112,672 926x61]
+  Camisa de prueba lab [82,798 759x54]
+  Agotado [108,881 121x43]
+* Mostrar Camisa de prueba lab agotado con «Avísame cuando vuelva» [877,831 122x71]
+  «Camisa de prueba lab» se verá en la Tienda como agotado, con «Avísame cuando vuelva». [42,328 996x106]
+  Al activar un producto, sigue a la vista cuando se agota y quien lo quiera puede tocar «Avísame cuando vuelva» [42,434 996x150]
+  Mostrar [42,616 996x126]
+*+ Agotados (1) [42,616 295x126]
+--
+  Camisa de prueba lab [82,904 759x54]
+  Agotado [108,987 121x43]
+*+ Mostrar Camisa de prueba lab agotado con «Avísame cuando vuelva» [877,937 122x71]
+07:14:00 GET 200 /negocio/vendor/agestyles/restock-alerts 
+07:15:27 GET 200 /negocio/vendor/agestyles/restock-alerts 
+07:15:38 POST 200 /negocio/vendor/agestyles/restock-alerts 
+[salida 0]
