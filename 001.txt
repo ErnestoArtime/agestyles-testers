@@ -1,0 +1,14 @@
+{"products":[{"title":"Auriculares inalámbricos Bluetooth","thumbnail":"http://10.0.2.2:8787/media/1798343008304-demo-electrohogar-auriculares-bt.webp","id":"prod_01MATSGYRN0ADVRTEHHE2XFA8C","attributes":[]}],"count":27,"offset":0,"limit":1}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-Sx13UTiIyDbH"}
+{"action":"seed","sellers":["Demo · ElectroHogar Habana [pending_approval]","Demo · Moda Malecón [pending_approval]","Demo · Bodega La Esquina [pending_approval]","Demo · Belleza Vedado [pending_approval]","Demo · Juguetería Arcoíris [pending_approval]"],"products":27,"published_products":0,"categor
+[32minfo[39m:    Finished executing script.
+  Pixel Launcher isn't responding [133,1068 814x63]
+* Close app [70,1170 940x126]
+* Wait [70,1296 940x126]
+clave ok 17
+SIN CAMPO 0 0
+SIN CAMPO 1 0
+  Pixel Launcher isn't responding [133,1068 814x63]
+* Close app [70,1170 940x126]
+* Wait [70,1296 940x126]
+[salida 0]
