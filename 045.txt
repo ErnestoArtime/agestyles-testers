@@ -1,0 +1,44 @@
+== Resumen
+  Calzado Yanet [205,149 205x43]
+  Calzado Yanet [94,380 891x92]
+  Propietario · @calzado-yanet-01mavkmcpxektkkn10xa4tfs85 [94,485 891x88]
+* Pedidos, 1 [58,626 321x241]
+* Productos, 1 [379,626 322x241]
+* Inventario, 1 [701,626 321x241]
+== Productos
+  Calzado Yanet [205,149 205x43]
+  Calzado Yanet [147,359 269x57]
+*+ Todos, 1 [58,464 477x116]
+* Pantalon vaquero azul, Publicado [42,795 996x310]
+  Pantalon vaquero azul [302,854 395x54]
+== Inventario
+  Calzado Yanet [205,149 205x43]
+  Calzado Yanet [147,359 269x57]
+*+ Todos, 1 [58,464 477x116]
+  Pantalon vaquero azul · Única [82,1035 792x51]
+== Pedidos
+  Calzado Yanet [205,149 205x43]
+  Calzado Yanet [147,522 269x57]
+*+ Todos, 1 [58,627 477x116]
+* Ver Pedido #1 [63,901 954x319]
+  Pedido #1 [102,940 192x57]
+  25,00 USD [807,940 170x57]
+=== con red lenta, a Moda
+ms=4000 fallo=0
+-- pedidos ya
+  Demo · Moda Malecón [205,149 321x43]
+  Tienda · Demo · Moda Malecón [42,328 996x47]
+  Demo · Moda Malecón [205,149 321x43]
+  Tienda · Demo · Moda Malecón [42,328 996x47]
+-- prod ya
+  Demo · Moda Malecón [205,149 321x43]
+  Tienda · Demo · Moda Malecón [42,328 996x47]
+-- resumen ya
+  Demo · Moda Malecón [205,149 321x43]
+  Demo · Moda Malecón [94,380 891x92]
+  Administración · @demo-moda-malecon [94,485 891x47]
+* Pedidos, 3 [58,585 321x241]
+* Productos, 5 [379,585 322x241]
+* Inventario, 19 [701,585 321x241]
+ms=0 fallo=0
+[salida 0]
