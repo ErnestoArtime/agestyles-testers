@@ -1,0 +1,27 @@
+cart_line_item
+cart_line_item_adjustment
+cart_line_item_tax_line
+order_line_item
+order_line_item_adjustment
+order_line_item_tax_line
+cart_line_item_offer_offer
+order_order_line_item_offer_offer
+ordli_01MAV472HN81KJ08HWN6C6TZJZ|iitem_01MAV2FQZZ2WPVD4JPG2F0GJM5|1||
+ordli_01MAV470ZHM0XWZC4J3Q1C81DM|iitem_01MAV42K4SV1K4S3AD01KC8FGB|1|2026-12-27 06:51:38.563+00|
+ordli_01MAV470ZHNNJGS6H9X722R0MW|iitem_01MAV2FQZZ2WPVD4JPG2F0GJM5|1|2026-12-27 06:51:38.563+00|
+cart_line_item_offer_offer
+cali_01MAV46ZJFF07WMZXSDCCGH0H8|offer_01MAV42K651JYXRVZZDN8CD4FH|link_01MAV46ZNX73G95ZM0VCJSX81D|2026-12-27 06:50:06.397636+00|2026-12-27 06:50:06.397636+00|
+cali_01MAV46ZTD2K0YFPA54MGZ6ZBR|offer_01MAV2FR0JH7VHB72F8Y7B41NA|link_01MAV46ZZ76H23NA82QJY4Y5GD|2026-12-27 06:50:06.694894+00|2026-12-27 06:50:06.694894+00|
+cali_01MAV471MB67XT5A4R1ECNMP36|offer_01MAV2FR0JH7VHB72F8Y7B41NA|link_01MAV471QB0YK0P7EKCQZBBVJG|2026-12-27 06:50:08.49163+00|2026-12-27 06:50:08.49163+00|
+order_order_line_item_offer_offer
+ordli_01MAV470ZHM0XWZC4J3Q1C81DM|offer_01MAV42K651JYXRVZZDN8CD4FH|link_01MAV471229DBNXQZ4BX4VJ2TF|2026-12-27 06:50:07.806945+00|2026-12-27 06:50:07.806945+00|
+ordli_01MAV470ZHNNJGS6H9X722R0MW|offer_01MAV2FR0JH7VHB72F8Y7B41NA|link_01MAV47123QQSR2XVN09BGYJVD|2026-12-27 06:50:07.806945+00|2026-12-27 06:50:07.806945+00|
+ordli_01MAV472HN81KJ08HWN6C6TZJZ|offer_01MAV2FR0JH7VHB72F8Y7B41NA|link_01MAV472JXKHCD7C3EAMRGM10Y|2026-12-27 06:50:09.369792+00|2026-12-27 06:50:09.369792+00|
+offer_01MAV2FR0JH7VHB72F8Y7B41NA|DEMO-MODA-MALECON-VESTIDO-LINO-2|variant_01MAV2FQTXAJM2MHDKM4H8P7AV
+offer_01MAV42K651JYXRVZZDN8CD4FH|AS-5E2QET0V|variant_01MAV3Z7QG2XGP62SH5E2QET0V
+orditem_01MAV470ZSPTV4CV9SPYS1YK0M|order_01MAV470ZHXBXAFNPY78PR07AD|1|ordli_01MAV470ZHNNJGS6H9X722R0MW|1|{"value": "1", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|{"offer_id": "offer_01MAV42K651JYXRVZZDN8CD4FH"}|2026-12-27 06:50:07.739+00|2026-12-27 06:50:07.739+00||0|{"value": "0", "precision": 20}||||
+orditem_01MAV470ZTY2C9NH5G4P1MH2NW|order_01MAV470ZHXBXAFNPY78PR07AD|1|ordli_01MAV470ZHM0XWZC4J3Q1C81DM|1|{"value": "1", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|{"offer_id": "offer_01MAV2FR0JH7VHB72F8Y7B41NA"}|2026-12-27 06:50:07.739+00|2026-12-27 06:50:07.739+00||0|{"value": "0", "precision": 20}||||
+orditem_01MAV472HQBSSPNYCYF38991WM|order_01MAV472HNNDPN7RHW7Z6NKC0K|1|ordli_01MAV472HN81KJ08HWN6C6TZJZ|1|{"value": "1", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|{"offer_id": "offer_01MAV2FR0JH7VHB72F8Y7B41NA"}|2026-12-27 06:50:09.335+00|2026-12-27 06:50:09.335+00||0|{"value": "0", "precision": 20}||||
+orditem_01MAV49SRYSHBGBMHZ0YWMX7T0|order_01MAV470ZHXBXAFNPY78PR07AD|2|ordli_01MAV470ZHM0XWZC4J3Q1C81DM|1|{"value": "1", "precision": 20}|1|{"value": "1", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|{"offer_id": "offer_01MAV2FR0JH7VHB72F8Y7B41NA"}|2026-12-27 06:51:38.671+00|2026-12-27 06:51:38.671+00||0|{"value": "0", "precision": 20}|32|{"value": "32", "precision": 20}||
+orditem_01MAV49SRYNWRRNQ3FTX29WEYJ|order_01MAV470ZHXBXAFNPY78PR07AD|2|ordli_01MAV470ZHNNJGS6H9X722R0MW|1|{"value": "1", "precision": 20}|1|{"value": "1", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|0|{"value": "0", "precision": 20}|{"offer_id": "offer_01MAV42K651JYXRVZZDN8CD4FH"}|2026-12-27 06:51:38.671+00|2026-12-27 06:51:38.671+00||0|{"value": "0", "precision": 20}|22.5|{"value": "22.5", "precision": 20}||
+[salida 0]
