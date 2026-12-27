@@ -1,0 +1,10 @@
+ms=0 fallo=503
+go con la tienda. No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda | Acordar el pago con la tienda | No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda te confirme. | * Añadir código de gestor de venta | ¿Te atendió un gestor de venta? Añade su código | * Atrás | * Realizar pedido | 
+ms=0 fallo=0
+ms=6000 fallo=0
+ms=0 fallo=0
+4|2026-12-27 07:07:20.831+00
+1|2026-12-27 06:59:07.101+00
+* Abrir menú de navegación | AgeStyles | * Notificaciones, 4 sin leer | 4 | *F Buscar productos | * Filtros | AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. | Explora las tiendas | Compara precios y encuentra tu próxima compra. | * Ver catálogo ￼ | * Ver Mochila escolar | Categorías | *+ Todos los productos | * Alimentos y bebidas | * Audio | Descubre algo especial | 24 productos | * Ordenar por: Recomendados | Recomendados | * Mochila escolar, 20.370 CUP | * Guardar Mochila escolar en favoritos | * Lápices de colores (24 unidades), 5.820 CUP | * Guardar Lápices de colores (24 unidades) en favoritos | *+ Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | * Cuenta | 
+* Abrir menú de navegación | Carrito | 2 artículos | * Ver Café molido de Sierra Maestra | Café molido de Sierra Maestra | 12,00 USD | 250 g · 6,00 USD c/u | Cantidad de Café molido de Sierra Maestra | * Reducir cantidad de café molido de sierra maestra | 2 | * Aumentar cantidad de café molido de sierra maestra | * Quitar Café molido de Sierra Maestra del carrito | *F Código de cupón | *! Aplicar 
+[salida 0]
