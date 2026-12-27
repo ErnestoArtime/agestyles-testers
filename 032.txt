@@ -1,0 +1,14 @@
+--- 0/0 propio
+Entrega a domicilio | undefined | {"id":"agestyles-delivery","fixed_amount":3,"fixed_currency":"usd"} calculated id,name,price_type,service_zone_id,shipping_profile_id,provider_id,data,service_zone,type,provider,rules,calculated_price,prices,seller,is_tax_inclusive,insufficient_inventory,delivery_unavailable
+Recogida en tienda | 0 | "" flat id,name,price_type,service_zone_id,shipping_profile_id,provider_id,data,service_zone,type,provider,rules,calculated_price,prices,seller,amount,is_tax_inclusive,insufficient_inventory
+{"required_seller_ids":["sel_01MAV2FGEPW3TBBFDZBDNQW8KK"]}
+07:00:47 POST 400 /negocio/vendor/agestyles/delivery {"type":"invalid_data","message":"Pon un precio base o un precio por kilómetro."}
+  Pon un precio base o un precio por kilómetro. [165,394 828x53]
+* Recargar datos [87,478 906x126]
+  Recargar datos [395,512 289x57]
+  Cómo se calcula en el marketplace [112,717 926x61]
+  La entrega se calcula por distancia. [81,841 918x54]
+*F 1 [658,1585 342x126]
+*F 0 [658,1737 342x126]
+*F Vacío = sin límite [658,1889 342x126]
+[salida 0]
