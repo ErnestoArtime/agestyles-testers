@@ -1,0 +1,69 @@
+alta admin-moda@lab.example 201  200 
+alta conta-moda@lab.example 201  200 
+  (límite de peticiones: espero)
+  (límite de peticiones: espero)
+GET /vendor/orders?limit=1&fields=id                 200 | 200 | 200 | 403 | 200
+GET /vendor/products?limit=1&fields=id               200 | 200 | 200 | 403 | 200
+GET /vendor/inventory-items?limit=1                  200 | 403 | 200 | 200 | 200
+GET /vendor/stock-locations?limit=1                  200 | 403 | 200 | 200 | 200
+GET /vendor/agestyles/inventory-movements            200 | 403 | 200 | 200 | 200
+GET /vendor/agestyles/inventory-movements/export     200 | 403 | 200 | 200 | 200
+GET /vendor/agestyles/analytics                      200 | 200 | 200 | 403 | 200
+GET /vendor/agestyles/order-payments?order_id=OID    200 | 200 | 200 | 403 | 200
+GET /vendor/sellers/SID/members                      200 | 403 | 403 | 403 | 403
+GET /vendor/sellers/SID/members/invites              200 | 403 | 403 | 403 | 403
+GET /vendor/agestyles/coupons                        200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/plan                           200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/commission-rules               200 | 403 | 200 | 403 | 403
+GET /vendor/agestyles/sales-agents                   200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/agent-sales                    200 | 403 | 200 | 403 | 403
+GET /vendor/agestyles/commission-withdrawals         200 | 403 | 200 | 403 | 403
+GET /vendor/agestyles/commissions/report             200 | 403 | 403 | 403 | 403
+GET /vendor/agestyles/commissions/balance            400 | 403 | 200 | 403 | 403
+GET /vendor/agestyles/agent-sales/export             200 | 403 | 403 | 403 | 403
+GET /vendor/agestyles/procurement                    404 | 404 | 404 | 404 | 404
+GET /vendor/agestyles/pos                            404 | 403 | 404 | 403 | 403
+GET /vendor/agestyles/referrals                      200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/store-info                     200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/ai-studio                      200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/cup-prices                     200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/restock-alerts                 200 | 200 | 200 | 403 | 200
+GET /vendor/agestyles/notifications                  200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/category-requests              200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/subdomain                      200 | 200 | 200 | 200 | 200
+GET /vendor/agestyles/delivery                       200 | 200 | 200 | 200 | 200
+ACC mover stock                                      201 | 403 | 403 | 201 | 403
+ACC crear producto                                   201 | 403 | 403 | 403 | 403
+ACC crear producto mercur                            400 Product has 1 option values but there were 2 provided option | 403 | 403 | 403 | 403
+ACC editar producto                                  400 Revisa los datos de la ficha. | 403 | 403 | 403 | 403
+ACC editar prod mercur                               202 | 403 | 403 | 403 | 403
+ACC perfil tienda                                    200 | 403 | 403 | 403 | 403
+ACC store-info                                       200 | 403 | 403 | 403 | 403
+ACC cupones                                          400 El código debe tener de 3 a 20 letras, números, guion o guio | 403 | 403 | 403 | 403
+ACC moneda                                           400 La plataforma todavía no tiene una tasa. Inténtalo más tarde | 403 | 403 | 403 | 403
+ACC plantilla                                        400 Elige una opción válida para la estructura. | 403 | 403 | 403 | 403
+ACC secciones                                        400 Faltan las secciones. | 403 | 403 | 403 | 403
+ACC portada                                          200 | 403 | 403 | 403 | 403
+ACC entrega                                          400 La administración fija los precios de entrega del marketplac | 403 | 403 | 403 | 403
+ACC modo venta                                       400 Elige cómo quieres recibir los pedidos. | 403 | 403 | 403 | 403
+ACC regla comisión                                   400 El tipo de comisión debe ser porcentaje o importe fijo. | 403 | 403 | 403 | 403
+ACC alta gestor                                      400 Elige el miembro de la tienda. | 403 | 403 | 403 | 403
+ACC pagar plan                                       400 Elige el plan que pagaste. | 403 | 403 | 403 | 403
+ACC compras                                          404  | 404  | 404  | 404  | 404 
+ACC categoría                                        400 Escribe el nombre de la categoría. | 403 | 403 | 403 | 403
+ACC invitar                                          201 | 403 | 403 | 403 | 403
+ACC cambiar rol dueño                                400 Cannot change the role of the owner member | 403 | 403 | 403 | 403
+ACC quitar dueño                                     400 Cannot remove the owner member | 403 | 403 | 403 | 403
+ACC cancelar pedido                                  200 | 403 | 403 | 403 | 403
+ACC preparar pedido                                  400 A canceled order cannot be fulfilled. | 403 | 400 A canceled order cannot be fulfilled. | 403 | 403
+orden: administracion | contabilidad | pedidos | almacen | lectura
+
+CONTRA OTRA TIENDA (bodega)
+administracion p:ver pedido=404 p:miembros=404 p:invites=404 p:invitar=404 p:quitar=404 p:quitar id ajeno en mi ruta=404 p:rol ajeno en mi ruta=404 p:stock=404 p:producto=404 p:prod mercur=404 p:preparar=404 p:cancelar=404 s:ver pedido=403 s:miembros=403 s:invites=403 s:invitar=403 s:quitar=403 s:quitar id ajeno en mi ruta=403 s:rol ajeno en mi ruta=403 s:stock=403 s:producto=403 s:prod mercur=403 s:preparar=403 s:cancelar=403
+contabilidad p:ver pedido=404 p:miembros=403 p:invites=403 p:invitar=403 p:quitar=403 p:quitar id ajeno en mi ruta=403 p:rol ajeno en mi ruta=403 p:stock=403 p:producto=403 p:prod mercur=403 p:preparar=403 p:cancelar=403 s:ver pedido=403 s:miembros=403 s:invites=403 s:invitar=403 s:quitar=403 s:quitar id ajeno en mi ruta=403 s:rol ajeno en mi ruta=403 s:stock=403 s:producto=403 s:prod mercur=403 s:preparar=403 s:cancelar=403
+  (límite de peticiones: espero)
+pedidos p:ver pedido=404 p:miembros=403 p:invites=403 p:invitar=403 p:quitar=403 p:quitar id ajeno en mi ruta=403 p:rol ajeno en mi ruta=403 p:stock=403 p:producto=403 p:prod mercur=403 p:preparar=404 p:cancelar=403 s:ver pedido=403 s:miembros=403 s:invites=403 s:invitar=403 s:quitar=403 s:quitar id ajeno en mi ruta=403 s:rol ajeno en mi ruta=403 s:stock=403 s:producto=403 s:prod mercur=403 s:preparar=403 s:cancelar=403
+almacen p:ver pedido=403 p:miembros=403 p:invites=403 p:invitar=403 p:quitar=403 p:quitar id ajeno en mi ruta=403 p:rol ajeno en mi ruta=403 p:stock=404 p:producto=403 p:prod mercur=403 p:preparar=403 p:cancelar=403 s:ver pedido=403 s:miembros=403 s:invites=403 s:invitar=403 s:quitar=403 s:quitar id ajeno en mi ruta=403 s:rol ajeno en mi ruta=403 s:stock=403 s:producto=403 s:prod mercur=403 s:preparar=403 s:cancelar=403
+lectura p:ver pedido=404 p:miembros=403 p:invites=403 p:invitar=403 p:quitar=403 p:quitar id ajeno en mi ruta=403 p:rol ajeno en mi ruta=403 p:stock=403 p:producto=403 p:prod mercur=403 p:preparar=403 p:cancelar=403 s:ver pedido=403 s:miembros=403 s:invites=403 s:invitar=403 s:quitar=403 s:quitar id ajeno en mi ruta=403 s:rol ajeno en mi ruta=403 s:stock=403 s:producto=403 s:prod mercur=403 s:preparar=403 s:cancelar=403
+sel_01MAVK7TW665ZHHX7WQMRT8HQC|mem_01MAVK7TWB4124XQ8AFWF70TM4|role_seller_administration|t|
+[salida 0]
