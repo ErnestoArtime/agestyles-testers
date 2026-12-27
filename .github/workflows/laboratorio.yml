@@ -3,7 +3,7 @@ name: Laboratorio de las apps
 on:
   push:
     branches: [main]
-    paths: [agestyles/lab.txt]
+    paths: [agestyles/lab.txt, .github/workflows/laboratorio.yml, agestyles/lab/api.sh]
 permissions:
   contents: write
 concurrency: { group: laboratorio, cancel-in-progress: true }
@@ -48,9 +48,16 @@ jobs:
         with: { node-version: 24.18.0 }
       - run: |
           pip install -q pillow; npm install -g --silent pnpm@10.34.9
-          (cd src && pnpm install --frozen-lockfile --prod=false --filter @agestyles/commerce-api... --filter monorepo-agestyles)
+          (cd src && pnpm install --frozen-lockfile --prod=false)
       - name: API de laboratorio
-        run: bash agestyles/lab/api.sh
+        run: |
+          set -o pipefail
+          bash agestyles/lab/api.sh 2>&1 | tee "$RUNNER_TEMP/lab-api.log"
+      - if: failure()
+        run: |
+          mkdir fallo && cd fallo && cp "$RUNNER_TEMP"/*.log . && git init -q && git config user.name lab && git config user.email lab@users.noreply.github.com
+          for f in *.log; do tail -c 60000 "$f" > "$f.txt"; rm "$f"; done; git add -A && git commit -qm fallo
+          git push -q "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/fallo/$GITHUB_RUN_ID"
       - name: Sin salida a los servicios reales desde el teléfono
         run: |
           sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null; }
