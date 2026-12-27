@@ -1,0 +1,24 @@
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 1 de 3: Entrega [0,275 1080x159]
+  1 [122,330 20x47]
+  Entrega [155,328 128x51]
+  2 [477,330 20x47]
+  Envío [510,328 92x51]
+  3 [818,330 20x47]
+  Pago [851,328 86x51]
+* Marcar en el mapa [42,434 451x32]
+* Usar mi ubicación [514,434 438x32]
+*F Número de teléfono [42,497 996x126]
+  Escribe un número de teléfono. [42,636 996x47]
+  Usar misma dirección para facturación [42,757 874x57]
+*+ Usar misma dirección para facturación [916,750 122x71]
+  Entrega: Escribe un número de teléfono. [52,1770 975x51]
+* Continuar [53,1848 975x126]
+  Continuar [449,1882 183x57]
+06:55:40 GET 200 /store/agestyles/maintenance 
+06:56:40 GET 200 /store/agestyles/maintenance 
+06:57:29 POST 200 /store/agestyles/delivery-location 
+06:57:38 POST 400 /store/agestyles/delivery-location {"message":"Escribe solo la dirección que quieres buscar."}
+06:57:40 GET 200 /store/agestyles/maintenance 
+[salida 0]
