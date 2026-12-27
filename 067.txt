@@ -1,0 +1,12 @@
+{"s":200,"d":{"settings":{"mode":"fixed","allow_store_prices":false,"municipality_fees":{},"distance":{"base":0,"per_km":0,"max_km":null}},"options":{"total":5,"calculated":0,"fixed":5}}}
+400 {"type":"invalid_data","message":"Pon el precio de al menos un municipio."}
+  ≈ 30.000 CUP [316,1422 215x47]
+* Abrir menú de navegación [11,143 126x126]
+  Entrega a domicilio [158,171 755x71]
+* Notificaciones, 25 sin leer [949,149 115x115]
+  25 [1014,164 34x39]
+  Cómo se calcula en el marketplace [112,365 926x61]
+  La entrega se calcula con un precio fijo por tienda. [81,489 918x54]
+  Tu entrega a domicilio cuesta lo que indica tu opción de envío. [81,575 918x96]
+NO ENCONTRADO: Usar mis propios precios
+[salida 0]
