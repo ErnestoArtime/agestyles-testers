@@ -1,0 +1,63 @@
+06:24:40 GET 200 /negocio/vendor/orders?order=-created_at&fields=id,status,fulfillment_status,fulfillments.delivered_at,fulfillments.canceled_at&limit=100&offset=0 
+06:51:38 POST 201 /negocio/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments 
+06:51:50 POST 200 /negocio/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments 
+06:51:59 POST 500 /negocio/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments {"code":"unknown_error","type":"unknown_error","message":"An unknown error occurred."}
+483:[32minfo[39m:    Notification deliveries: 0 sent, 5 skipped, 0 to retry, 0 failed
+556:[32minfo[39m:    Notification deliveries: 0 sent, 32 skipped, 0 to retry, 0 failed
+730:[32minfo[39m:    Notification deliveries: 0 sent, 1 skipped, 0 to retry, 0 failed
+879:[32minfo[39m:    Notification deliveries: 0 sent, 5 skipped, 0 to retry, 0 failed
+914:[31merror[39m:   Cannot read properties of undefined (reading 'required_quantity')
+917:  name: 'TypeError',
+918:  stack: "TypeError: Cannot read properties of undefined (reading 'required_quantity')\n" +
+932:[32minfo[39m:    Notification deliveries: 0 sent, 4 skipped, 0 to retry, 0 failed
+{"level":"http","client_ip":"127.0.0.1","request_id":"61fc632b-5f21-46f5-a759-ce5705b9005f","http_version":"1.1","method":"POST","path":"/auth/member/emailpass","status":200,"response_size":"519","request_size":"95","duration":92.385,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T06:51:3
+{"level":"http","client_ip":"127.0.0.1","request_id":"5c43fd1a-f7d2-421d-ba59-fa25ad0130a5","http_version":"1.1","method":"GET","path":"/vendor/sellers?limit=50","status":200,"response_size":"909","request_size":0,"duration":4.927,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T06:51:35.7
+{"level":"http","client_ip":"127.0.0.1","request_id":"9a4ef0b0-4605-4c25-b7a9-d1ee347099ca","http_version":"1.1","method":"POST","path":"/auth/member/emailpass","status":200,"response_size":"519","request_size":"82","duration":93.215,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T06:51:3
+{"level":"http","client_ip":"127.0.0.1","request_id":"5e8c20f7-9ce9-46b7-9e5c-a983a51d1922","http_version":"1.1","method":"GET","path":"/vendor/sellers?limit=50","status":200,"response_size":"871","request_size":0,"duration":7.632,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T06:51:35.8
+{"level":"http","client_ip":"127.0.0.1","request_id":"52bc83d8-d549-459e-9931-bfe5d2284e17","http_version":"1.1","method":"GET","path":"/store/regions","status":200,"response_size":"490","request_size":0,"duration":4.12,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T06:51:35.888Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"9fdae240-d247-4924-a51e-f9720157212d","http_version":"1.1","method":"GET","path":"/admin/manual-payments?limit=10","status":200,"response_size":"604","request_size":0,"duration":2.462,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T06:
+[32minfo[39m:    Processing agestyles.manual_payment.verified (priority: 100) which has 2 subscribers
+{"level":"http","client_ip":"127.0.0.1","request_id":"4f2c6a1c-5fef-4acc-afe8-8d7b4e499a6f","http_version":"1.1","method":"POST","path":"/admin/manual-payments/mpay_01MAV471ECNY96SW7ADFVYH500/verify","status":200,"response_size":"598","request_size":"2","duration":34.551,"referrer":"-","user_agent":
+[32minfo[39m:    Processing order.fulfillment_created (priority: 100) which has 0 subscribers
+[32minfo[39m:    Processing agestyles.order.stage_changed (priority: 100) which has 1 subscribers
+{"level":"http","client_ip":"127.0.0.1","request_id":"962ac97f-4a8e-4fda-a5a3-55b95f86a606","http_version":"1.1","method":"POST","path":"/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments","status":201,"response_size":"1532","request_size":"186","duration":571.208,"referrer":"-",
+{"level":"http","client_ip":"127.0.0.1","request_id":"3cc84fef-0595-4577-aceb-f31cf4986069","http_version":"1.1","method":"GET","path":"/vendor/orders/order_01MAV470ZHXBXAFNPY78PR07AD?fields=id,display_id,status,payment_status,fulfillment_status,created_at,currency_code,total,email,items.id,items.qu
+{"level":"http","client_ip":"127.0.0.1","request_id":"76cd05a4-2494-4a14-a5a6-8ba151f6fb60","http_version":"1.1","method":"GET","path":"/vendor/agestyles/order-payments?order_id=order_01MAV470ZHXBXAFNPY78PR07AD","status":200,"response_size":"88","request_size":0,"duration":40.7,"referrer":"-","user_
+{"level":"http","client_ip":"127.0.0.1","request_id":"04885cee-bda9-403e-83bb-3449b53c1e27","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":2.659,"referrer":"-","timestamp":"2026-12-27T06:51:48.595Z"}
+[32minfo[39m:    Processing agestyles.order.stage_changed (priority: 100) which has 1 subscribers
+{"level":"http","client_ip":"127.0.0.1","request_id":"f044f37f-57f4-4322-8106-088c8382a5b1","http_version":"1.1","method":"POST","path":"/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments","status":200,"response_size":"78","request_size":"68","duration":138.134,"referrer":"-","us
+{"level":"http","client_ip":"127.0.0.1","request_id":"2e9b9d02-bda1-41b1-80ab-b2237d4edd04","http_version":"1.1","method":"GET","path":"/vendor/orders/order_01MAV470ZHXBXAFNPY78PR07AD?fields=id,display_id,status,payment_status,fulfillment_status,created_at,currency_code,total,email,items.id,items.qu
+{"level":"http","client_ip":"127.0.0.1","request_id":"c80eef38-09fc-4f7c-8759-8a87576e2166","http_version":"1.1","method":"GET","path":"/vendor/agestyles/order-payments?order_id=order_01MAV470ZHXBXAFNPY78PR07AD","status":200,"response_size":"88","request_size":0,"duration":20.128,"referrer":"-","use
+[31merror[39m:   Cannot read properties of undefined (reading 'required_quantity')
+{
+  message: "Cannot read properties of undefined (reading 'required_quantity')",
+  name: 'TypeError',
+  stack: "TypeError: Cannot read properties of undefined (reading 'required_quantity')\n" +
+    '    at /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+core-flows@2.22.3_@medusajs+framework@2.22.3_@medusajs+cli@2.22.3_@types+node_8767c29a8903b166e4f59ff70ae2b18a/node_modules/@medusajs/core-flows/src/order/workflows/create-shipment.ts:152:48\n' +
+    '    at Array.map (<anonymous>)\n' +
+    '    at prepareRegisterShipmentData (/home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+core-flows@2.22.3_@medusajs+framework@2.22.3_@medusajs+cli@2.22.3_@types+node_8767c29a8903b166e4f59ff70ae2b18a/node_modules/@medusajs/core-flows/src/order/workflows/create-
+    '    at Proxy.returnFn (/home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+workflows-sdk@2.22.3_@types+node@26.6.6_express@4.22.3/node_modules/@medusajs/workflows-sdk/src/utils/composer/transform.ts:205:24)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+    '    at async Object.invoke (/home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+workflows-sdk@2.22.3_@types+node@26.6.6_express@4.22.3/node_modules/@medusajs/workflows-sdk/src/utils/composer/helpers/create-step-handler.ts:87:22)\n' +
+    '    at async DistributedTransaction.handler (/home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+orchestration@2.22.3_@types+node@26.6.6_express@4.22.3/node_modules/@medusajs/orchestration/src/workflow/workflow-manager.ts:214:16)\n' +
+    '    at async stepHandler (/home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+orchestration@2.22.3_@types+node@26.6.6_express@4.22.3/node_modules/@medusajs/orchestration/src/transaction/transaction-orchestrator.ts:1195:14)\n' +
+    '    at async Promise.allSettled (index 1)\n' +
+    '    at async promiseAll (/home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+utils@2.22.3_@types+node@26.6.6_express@4.22.3/node_modules/@medusajs/utils/src/common/promise-all.ts:27:18)\n' +
+    '⮑ sat /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+core-flows@2.22.3_@medusajs+framework@2.22.3_@medusajs+cli@2.22.3_@types+node_8767c29a8903b166e4f59ff70ae2b18a/node_modules/@medusajs/core-flows/dist/order/workflows/create-shipment.js: [create-order-sh
+}
+{"level":"http","client_ip":"127.0.0.1","request_id":"010f3298-a0b0-4136-99a0-bc051c195fc0","http_version":"1.1","method":"POST","path":"/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments","status":500,"response_size":"86","request_size":"71","duration":227.854,"referrer":"-","us
+[32minfo[39m:    Notification deliveries: 0 sent, 4 skipped, 0 to retry, 0 failed
+{"level":"http","client_ip":"127.0.0.1","request_id":"dd355eae-7416-479b-ba29-10e0c2774f13","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":3.597,"referrer":"-","timestamp":"2026-12-27T06:52:03.596Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"23f5eafa-bbd8-47a2-85b4-8d1ff2be59e3","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":2.604,"referrer":"-","timestamp":"2026-12-27T06:52:18.595Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"5a16d0a2-6f59-4dda-94d9-6344f043de8d","http_version":"1.1","method":"GET","path":"/vendor/agestyles/notifications?limit=1&offset=0","status":200,"response_size":"408","request_size":0,"duration":14.263,"referrer":"-","user_agent":"okhttp/4.12.0",
+06:51:59 POST 500 /negocio/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments {"code":"unknown_error","type":"unknown_error","message":"An unknown error occurred."}
+06:52:32 POST 500 /negocio/vendor/agestyles/orders/order_01MAV470ZHXBXAFNPY78PR07AD/fulfillments {"code":"unknown_error","type":"unknown_error","message":"An unknown error occurred."}
+  57,50 USD [828,1299 171x51]
+  No se pudo actualizar la etapa del pedido. El servicio no responde en este momento. Inténtalo en unos minutos. [42,1411 996x243]
+  Artículos por preparar [42,1702 996x61]
+  Todos los artículos de este pedido ya tienen preparación registrada. [44,1789 992x190]
+  Etapa actual: Listo para envío [81,2017 918x51]
+* Marcar como despachado [82,2100 918x126]
+  Marcar como despachado [294,2134 493x57]
+  Seguimiento de entrega [42,2312 996x25]
+[salida 0]
