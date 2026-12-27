@@ -1,0 +1,15 @@
+SD | Envío | 2,00 USD | Total | 17,00 USD | Entrega del envío registrada. | Artículos por preparar | Todos los artículos de este pedido ya tienen preparación registrada. | Seguimiento de entrega | Entregado | Envío 1 · 27 dic 2026 | Despachado | Listo para envío | Preparación iniciada | 
+mpay_01MAV5CQJ293RD0QJ5BQKDBBE0
+{"manual_payment":{"id":"mpay_01MAV5CQJ293RD0QJ5BQKDBBE0","order_id":"order_01MAV56HVVRT3JCAFZVS0D5C9S","order_group_id":"og_01MAV56HVJNDTTQ9WSGMPRYZ8E","customer_id":"cus_01MAV3M31QC05DG09JETJPMR4F","seller_id":"sel_01MAV2FE6VPXSC81SHJ9ABAZAH","amount":16490,"currency_code":"cup","method":"transfer
+* Abrir menú de navegación | Mis pedidos | * Compra 3, En proceso, 17,00 USD | Compra #3 | En proceso | Demo · Bodega La Esquina | 27 dic 2026 | 17,00 USD | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | 
+* Navigate up | Detalles de compra | Compra #3 | 27 de diciembre de 2026 | Total | 17,00 USD | * Abrir constancia en Tienda web | Inicia sesión en el navegador y abre Mis pedidos si se solicita. | Demo · Bodega La Esquina | Pedido #4 | Entregado | Seguimiento: Entregado, paso 5 de 5. | Paso 5 de 5 | Pago del pedido | Importe de esta tienda | Moneda de pago | * Pagar en USD | *+ Pagar en CUP | Importe a pagar | 16.490 CUP | Tasa fijada: 970 CUP por USD. El importe no cambia aunque la tasa varíe; válido hasta 28/12/2026, 7:09:08. | Comprobante rechazado | No aparece la transferencia | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | 
+NO ENCONTRADO: Enviar otro
+* Navigate up [0,128 147x147]
+* Pagar en USD [81,897 304x126]
+*+ Pagar en CUP [406,897 308x126]
+* Enviar otro comprobante [81,1668 918x126]
+* Catálogo [8,2181 254x135]
+* Carrito [278,2181 254x135]
+* Favoritos [548,2181 254x135]
+*+ Cuenta [818,2181 254x135]
+[salida 0]
