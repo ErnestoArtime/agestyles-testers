@@ -1,0 +1,7 @@
+sellers   Demo · Moda Malecón {'address': {'area': 'Plaza de la Revolución', 'city': 'La Habana', 'line': None, 'reference': None}, 'location': None, 'private_place': 'LZtLigGFoUiSBvUlPdZlfmLW…', 'location_public': False}
+directorio Plaza de la Revolución None
+{"seller_id":"sel_01MATSH02CPCJ4QESPGHH0XQ2F","info":{"fulfillment":{"pickup":false,"delivery":false,"delivery_note":null},"phones":[],"whatsapp":null,"email":null,"address":{"line":null,"area":"Plaza de la Revolución","city":"La Habana","reference":null},"location":null,"location_public":false,"hours":null,"timezone":"America/Havana","socials":{"instagram":null,"facebook":null,"tiktok":null,"telegram":null,"youtube
+*F Calle 23 [82,2084 918x126]
+--- precio por distancia sigue teniendo el punto
+OK0
+[salida 1]
