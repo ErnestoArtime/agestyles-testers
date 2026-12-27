@@ -1,0 +1,28 @@
+* Aplicar [79,2133 234x126]
+  Aplicar [128,2167 134x57]
+* Cerrar [0,0 1080x2400]
+  Nuevo banner [42,252 881x78]
+* Cerrar [923,234 115x115]
+* Cambiar imagen [79,350 922x31]
+  Título [79,412 924x47]
+*F Rebajas de fin de ano [79,474 924x126]
+  Subtítulo (opcional) [79,632 924x47]
+*F Subtítulo (opcional) [79,694 924x126]
+  ¿A dónde lleva? [78,852 924x47]
+2
+* Cerrar [0,0 1080x2400]
+  Nuevo banner [42,252 881x78]
+* Cerrar [923,234 115x115]
+* Cambiar imagen [79,519 922x126]
+  Cambiar imagen [385,553 309x57]
+  Título [79,676 924x47]
+*F Rebajas de fin de ano [79,738 924x126]
+  Subtítulo (opcional) [79,896 924x47]
+*F Subtítulo (opcional) [79,958 924x126]
+  ¿A dónde lleva? [78,1116 924x47]
+  Destino del banner [79,1195 922x126]
+* Sin enlace [79,1195 247x126]
+NO ENCONTRADO: Guardar portada
+07:32:33 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+NO ENCONTRADO: Rebajas
+[salida 0]
