@@ -1,0 +1,70 @@
+* Abrir menú de navegación [11,152 126x126]
+  Administración de AgeStyles [205,141 413x43]
+* Resumen del marketplace. Secciones de Administración [158,184 754x105]
+  Resumen del marketplace [158,201 621x71]
+* Notificaciones [949,157 115x116]
+  Período [42,345 996x126]
+* 7 días [42,345 178x126]
+  7 días [81,382 99x51]
+*+ 30 días [241,345 200x126]
+  30 días [280,382 121x51]
+* 90 días [462,345 198x126]
+  90 días [501,382 120x51]
+  Ventas · 30 días [157,545 250x48]
+  21,00 USD [84,621 912x100]
+  Nuevo [84,728 912x48]
+  1 pedido [154,837 164x57]
+  Nuevo [342,841 100x48]
+  0 [152,988 36x85]
+  Pagos por verificar [76,1088 417x51]
+  0 [663,988 36x85]
+  Tiendas aprobadas sin ventas [587,1088 417x94]
+  Tiendas que más venden [42,1254 996x61]
+  1 [81,1382 80x79]
+  Demo · Juguetería Arcoíris [192,1368 590x54]
+  1 pedidos [192,1427 590x48]
+  21,00 USD [812,1394 187x54]
+  Tiendas · 5 [42,1541 996x61]
+  Abiertas: 5 [108,1679 156x43]
+  Productos [42,1811 996x61]
+  Publicados: 27 [108,1949 212x43]
+== resumen
+== tiendas
+CHICO *F Buscar tienda [149,349 849x108]
+== usuarios
+CHICO *F Buscar personas, tiendas o roles [149,501 849x107]
+== pedidos
+CHICO *F Buscar por número o correo [189,584 771x108]
+CHICO * Cancelados [888,722 112x126]
+== planes
+CHICO *F Buscar tienda [149,512 849x107]
+CHICO * Vencidas (0) [942,655 96x126]
+== codificadores
+CHICO *F Buscar categoría [149,512 536x107]
+== categorias
+== entregas
+== moneda
+CHICO *+ Las tiendas pueden fijar su tasa [877,1052 122x71]
+== revision
+== mantenimiento
+== subdominios
+== avisos
+== portada
+* Cerrar menú [0,0 1080x2400]
+* Notificaciones [725,160 115x115]
+* Usuarios [32,498 829x105]
+* Tiendas [32,608 829x105]
+* Pedidos del marketplace [32,718 829x105]
+* Direcciones [32,828 829x105]
+* Planes [32,939 829x105]
+* Entregas [32,1049 829x105]
+* Moneda [32,1159 829x105]
+* Productos en revisión [32,1269 829x105]
+*+ Portada de la Tienda [32,1380 829x105]
+* Codificadores [32,1490 829x105]
+* Solicitudes de categoría [32,1600 829x105]
+* Mantenimiento [32,1710 829x105]
+* Comprar en AgeStyles [32,2154 829x105]
+* Cerrar sesión [32,2264 829x105]
+
+[salida 0]
