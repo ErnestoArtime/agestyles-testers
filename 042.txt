@@ -1,0 +1,17 @@
+200 {"platform_rate":970,"allow_store_rates":true,"settings":{"follow_platform":false,"adjust_pct":0,"cup_per_usd":1000,"rounding":10,"cup_prices":{}},"effective":{"rate":1000,"basis":"store"},"band_pct":25,"can_edit":true}
+200
+"{\"agestyles_demo\": true}\n{\"agestyles_demo\": true, \"whatsapp_phone\": \"+5350000002\", \"agestyles_coupons\": [{\"code\": \"MIN50\", \"kind\": \"percent\", \"value\": 10, \"active\": true, \"ends_at\": null, \"max_uses\": null, \"per_buyer\": 1, \"starts_at\": null, \"min_subtotal\": null, \"promotion_id\": \"promo_01MAVKJX0JN9DQ0YS59ZENZYZP\"}, {\"code\": \"UNO\", \"kind\": \"percent\", \"value\": 10, \"active\": true, \"ends_at\": null, \"max_uses\": 1, \"per_buyer\": 1, \"starts_at\": null, \"min_subtotal\": null, \"promotion_id\": \"promo_01MAVKJX3YC888A6Y82E21B0VZ\"}, {\"code\": \"BASICO\", \"kind\": \"percent\", \"value\": 10, \"active\": true, \"ends_at\": null, \"max_uses\": null, \"per_buyer\": 1, \"starts_at\": null, \"min_subtotal\": null, \"promotion_id\": \"promo_01MAVKJX6H2HAB9P0QHW7XZE28\"}, {\"code\": \"MIN60\", \"kind\": \"percent\", \"value\": 10, \"active\": true
+400 {"type":"invalid_data","message":"Para recibir pedidos por WhatsApp, añade primero tu número en Información de la tienda."}
+*F 0 [279,1378 203x99]
+*F 45 [728,1378 203x99]
+* Ver 24 productos [183,2159 846x126]
+  Ver 24 productos [449,2195 313x54]
+*F 0 [279,1378 203x99]
+*F 45 [728,1378 203x99]
+* Ver 24 productos [183,2159 846x126]
+  Ver 24 productos [449,2195 313x54]
+*F 0 [279,1378 203x99]
+*F 1 [728,1378 203x99]
+* Ver 0 productos [183,2159 846x126]
+  Ver 0 productos [460,2195 290x54]
+[salida 0]
