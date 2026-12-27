@@ -1,0 +1,68 @@
+* Abrir menú de navegación [11,143 126x126]
+  Resumen [158,171 755x71]
+* Notificaciones, 7 sin leer [949,149 115x115]
+  7 [1027,164 17x39]
+  Demo · Juguetería Arcoíris [94,380 891x92]
+  Propietario · @demo-jugueteria [94,485 891x47]
+* Pedidos, 1 [58,585 321x241]
+  Pedidos [181,627 128x47]
+  1 [198,689 41x95]
+* Productos, 6 [379,585 322x241]
+  Productos [486,627 160x47]
+  6 [519,689 41x95]
+* Inventario, 9 [701,585 321x241]
+  Inventario [810,627 155x47]
+  9 [841,689 41x95]
+  Por atender [42,864 996x61]
+* 1 pedido necesita atención, Revisar pedidos pendientes [45,952 990x200]
+  1 pedido necesita atención [216,996 702x54]
+  Revisar pedidos pendientes [216,1060 702x48]
+* 4 artículos con stock bajo, Quedan 2 unidades o menos por artículo. [45,1151 990x199]
+  4 artículos con stock bajo [216,1195 702x54]
+  Quedan 2 unidades o menos por artículo. [216,1259 702x48]
+  Accesos rápidos [42,1390 996x61]
+* Análisis de ventas [45,1478 990x152]
+  Análisis de ventas [171,1527 748x54]
+* Movimientos de inventario [45,1630 990x153]
+  Movimientos de inventario [171,1679 748x54]
+* Equipo y permisos [45,1782 990x152]
+  Equipo y permisos [171,1831 748x54]
+*+ Resumen [0,2188 216x136]
+  Resumen [51,2274 113x37]
+* Productos [216,2188 216x136]
+  Productos [262,2274 124x37]
+* Inventario [432,2188 216x136]
+  Inventario [479,2274 121x37]
+* Pedidos [648,2188 216x136]
+  Pedidos [707,2274 97x37]
+* Más [864,2188 216x136]
+  Más [945,2274 53x37]
+== products
+CHICO *F Buscar por nombre o SKU [149,641 702x107]
+== inventory
+CHICO *F Buscar artículo, SKU o almacén [149,898 849x107]
+CHICO * Historial de Rayado [82,2150 138x24]
+CHICO * Registrar baja de una unidad [611,2150 116x24]
+CHICO * Registrar alta de una unidad [748,2150 115x24]
+CHICO * Registrar otro movimiento [884,2150 116x24]
+== orders
+== more
+CHICO * Cuenta, Plan, sesión y modo comprador [45,2141 990x33]
+== team
+== pos
+== analytics
+== catalog-import
+== category-requests
+== commissions
+CHICO * agestylesdevelop+demo-jugueteria-lectura@gmail.com [965,2026 35x141]
+== purchases
+== store-restock
+CHICO * Mostrar Muñeca de trapo artesanal agotado con «Avísame cuando vuelva» [877,831 122x71]
+== movements
+== product-new
+== store-home
+== store-info
+CHICO * Recogida en tienda [877,502 122x71]
+CHICO * Envío a domicilio [877,629 122x71]
+
+[salida 0]
