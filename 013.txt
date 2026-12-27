@@ -1,0 +1,11 @@
+UPDATE 1
+NO ENCONTRADO: Cerrar sesión
+UPDATE 1
+{"maintenance":{"enabled":true,"title":"Volvemos pronto","message":"Estamos mejorando la tienda.","back_at":null,"updated_at":"2026-12-27T13:21:59.253Z"}}
+
+  AgeStyles [397,971 286x65]
+  AgeStyles [491,971 192x65]
+  Volvemos pronto [299,1251 482x79]
+  Estamos mejorando la tienda. [262,1367 557x63]
+
+[salida 0]
