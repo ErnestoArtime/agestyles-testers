@@ -1,0 +1,7 @@
+* (sin nombre) | * Volver a la ayuda | Encuentra un producto | * Cerrar ayuda | Escribe un producto o una marca. Si hay tallas o colores, podrás elegirlos aquí. | *F Por ejemplo, tenis blancos | *! Buscar | 
+* (sin nombre) [0,0 1080x2400]
+* Volver a la ayuda [32,1668 115x116]
+* Cerrar ayuda [933,1668 116x116]
+*F regalo para una nina de 8 anos [47,2011 986x126]
+* Buscar [47,2169 986x121]
+[salida 0]
