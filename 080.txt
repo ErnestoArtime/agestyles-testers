@@ -1,0 +1,24 @@
+### Configurar mi tienda
+* Perfil de la tienda, Tu descripción ya está guardada., Completo [45,706 990x209]
+* Contacto, Añade WhatsApp, un teléfono o un correo., Pendiente [45,914 990x208]
+* Entrega y recogida, Indica cómo atenderás los pedidos., Pendiente [45,1123 990x209]
+* Catálogo, Comprueba que al menos un producto figure como publicado., Pendiente [45,1332 990x209]
+### Compartir mi tienda
+* Compartir enlace [82,1421 426x126]
+* Compartir invitación [82,2000 484x126]
+### Cupones
+*F p. ej. BIENVENIDA5 [82,855 918x126]
+*+ Porcentaje (%) [82,1013 451x127]
+* Monto (USD) [554,1013 446x127]
+*F 5 [82,1241 918x126]
+*F Compra mínima en tu tienda (USD, opcional) [82,1468 918x126]
+*F 2026-12-31 [82,1696 918x126]
+*F Máximo de usos en total (opcional) [82,1923 918x126]
+*F 1 [82,2150 918x126]
+08:25:20 POST 400 /negocio/vendor/agestyles/coupons {"type":"invalid_data","message":"Publica al menos un producto antes de crear un cupón."}
+0
+0
+{"seller":{"id":"sel_01MAV9H9BQGRC0TMWE7QDJPJSR","name":"Flores de Rosa","handle":"flores-de-rosa-01mav9gzgnv4z99w2fpar3s7p4","email":"rosa@lab.example","phone":null,"description":"Flores naturales y arreglos para bodas","logo":null,"banner":null,"website_url":null,"external_id":null,"currency_code"open
+Night mode: yes
+Night mode: no
+[salida 0]
