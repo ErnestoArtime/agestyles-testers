@@ -1,0 +1,41 @@
+200 {"options":{"changed":5,"skipped":[],"total":5,"calculated":5,"fixed":0}}
+== municipio
+Plaza de la Revolución sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Plaza de la Revolución con mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Cerro sin mapa Recogida en tienda=0 | Entrega a domicilio=2.5 
+Cerro con mapa Recogida en tienda=0 | Entrega a domicilio=2.5 
+Playa sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Playa con mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+200 {"settings":{"mode":"distance","allow_store_prices":true,"currency":"usd","municipality_fees":{"Plaza de la Revolución":4,"Cerro":5},"distance":{"base":1,"per_km":0.5,"max_km":20}},"options":{"total":5,"calculated":5,"fixed":0}}
+400 {"type":"invalid_data","message":"Acción no válida."}
+
+  Cómo se calcula en el marketplace [112,365 926x61]
+  La entrega se calcula por distancia. [81,489 918x54]
+  Tu tienda aún no tiene ubicación en el mapa, así que no se puede calcular la distancia y los compradores no ve [81,575 918x159]
+  Marcar mi ubicación [550,681 339x53]
+  Tus precios [42,809 996x61]
+  Usar mis propios precios [82,934 765x54]
+  Si no, tu tienda cobra los precios del marketplace. [82,993 765x96]
+*+ Usar mis propios precios [877,976 122x71]
+  Moneda de los precios [82,1151 556x54]
+*+ USD [668,1121 149x115]
+  USD [707,1153 71x51]
+* CUP [850,1121 150x115]
+  CUP [889,1153 71x51]
+  Precio = base + kilómetros × precio por km. La distancia es en línea recta entre la tienda y el punto que el c [82,1262 918x144]
+  Precio base (USD) [82,1469 545x54]
+*F 0 [658,1433 342x126]
+  Precio por kilómetro (USD) [82,1621 545x54]
+*F 0 [658,1585 342x126]
+  Distancia máxima (km) [82,1774 545x54]
+*F Vacío = sin límite [658,1738 342x126]
+* Guardar [42,1934 252x126]
+  Guardar [91,1968 152x57]
+== distancia
+Plaza de la Revolución sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Plaza de la Revolución con mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Cerro sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Cerro con mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Playa sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Playa con mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+[salida 0]
