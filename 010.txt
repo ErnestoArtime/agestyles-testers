@@ -1,0 +1,47 @@
+*F ana@lab.example [42,450 996x126]
+*F Ana [42,784 483x126]
+*F Prueba [556,784 483x126]
+*F Calle 23 101 [42,941 996x126]
+  Municipio de La Habana [42,1167 996x47]
+* Municipio de La Habana, Cerro [42,1230 996x126]
+*F 52345678 [42,1653 996x126]
+ms=0 fallo=503
+ms=3000 fallo=0
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 2 de 3: Envío [0,275 1080x159]
+  Entrega [166,328 128x51]
+  2 [477,330 20x47]
+  Envío [510,328 92x51]
+  3 [818,330 20x47]
+  Pago [851,328 86x51]
+  Tu pedido [76,510 928x65]
+  1 × Mochila escolar [202,596 598x51]
+  Azul [202,647 598x51]
+  21,00 USD [830,621 173x51]
+  Subtotal [76,757 137x51]
+  21,00 USD [832,757 171x51]
+  Envío [76,862 89x51]
+  Por confirmar [775,862 228x51]
+  Entrega por tienda [42,995 996x71]
+  Demo · Juguetería Arcoíris [110,1119 928x57]
+* Recogida en tienda, Gratis [42,1202 996x208]
+  Recogida en tienda [87,1247 908x57]
+  Gratis [87,1314 908x51]
+* Entrega a domicilio, 4,00 USD [42,1442 996x208]
+  Entrega a domicilio [87,1487 908x57]
+  4,00 USD [87,1554 908x51]
+* Atrás [53,2180 471x126]
+  Atrás [238,2214 101x57]
+*! Ir al pago [556,2180 472x126]
+  Ir al pago [703,2214 176x57]
+ms=0 fallo=0
+06:33:06 GET 200 /store/agestyles/notifications?limit=1&offset=0 
+06:33:13 GET 200 /store/agestyles/maintenance 
+06:33:26 POST 200 /store/agestyles/delivery-location 
+06:33:40 POST 200 /store/carts/cart_01MAV2QMT94NZ2PZBB8T263E8P 
+06:33:43 POST 200 /store/customers/me/addresses 
+06:33:46 GET 200 /store/customers/me/addresses?limit=50 
+06:33:49 GET 200 /store/carts/cart_01MAV2QMT94NZ2PZBB8T263E8P?fields=%2Bitems.%2A 
+06:33:53 GET 200 /store/agestyles/shipping-options?cart_id=cart_01MAV2QMT94NZ2PZBB8T263E8P 
+[salida 0]
