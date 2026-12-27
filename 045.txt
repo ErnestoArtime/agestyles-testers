@@ -1,0 +1,9 @@
+NO ENCONTRADO: Abrir menú
+NO ENCONTRADO: Tiendas
+/sdcard/v.mp4: 1 file pulled, 0 skipped. 107.6 MB/s (1411909 bytes in 0.013s)
+total 1440
+drwxr-xr-x  2 runner runner    4096 Dec 27 12:06 .
+drwxr-xr-x 48 runner runner    4096 Dec 27 12:05 ..
+-rw-r--r--  1 runner runner   52159 Dec 27 12:05 a1.jpg
+-rw-r--r--  1 runner runner 1411909 Dec 27 12:06 v.mp4
+[salida 0]
