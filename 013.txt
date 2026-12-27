@@ -1,0 +1,84 @@
+
+14. Dos productos distintos de una tienda
+  ✔ hay dos productos
+  ✔ la compra termina
+  ✔ reserva 2 y 1, sin cruzarse
+  ✔ se prepara, despacha y entrega
+  ✔ descuenta lo de cada producto
+  ✔ hay dos productos
+  ✔ la compra termina
+  ✔ reserva 2 y 1, sin cruzarse
+  ✔ se prepara, despacha y entrega
+  ✔ descuenta lo de cada producto
+
+17. Tienda recién aprobada, sin almacén
+ERROR:  relation "stock_location_seller" does not exist
+LINE 1: update stock_location_seller set deleted_at=now() where sell...
+               ^
+  ✖ 17. Tienda recién aprobada, sin almacén (se interrumpió) Command failed: docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c update stock_location_seller set deleted_at=now() where seller_id='sel_01MAV7SBX688891Y2H260PX3C0'
+ERROR:  relation "stock_location_seller" does not exist
+LINE 1: update stock_location_seller set deleted_at=now() where sell...
+               ^
+
+
+18. Invitación al equipo
+  ✔ la tienda invita
+  ✔ se ve como pendiente
+  ✔ otra tienda no la ve
+  ✔ crea su acceso
+  ✖ con otro correo no vale 
+  ✖ acepta la invitación {"s":404,"d":{"type":"not_found","message":"MemberInvite with id: meminv_628c74d5-f1b8-4969-9e2e-4efa822b09e5 was not found"}}
+  ✖ entra a su tienda {"s":401,"d":{"type":"unauthorized","message":"You must be authenticated to access seller information."}}
+  ✔ no se acepta dos veces
+
+19. Cupón válido hasta hoy
+  ✔ se crea
+  ✔ descuenta durante todo el día
+
+17 bien, 4 mal
+ ✖ 17. Tienda recién aprobada, sin almacén (se interrumpió)
+ ✖ con otro correo no vale
+ ✖ acepta la invitación
+ ✖ entra a su tienda
+{"card": "horizontal", "layout": "menu"}
+UPDATE 1
+NO ENCONTRADO: Diseño de mi tienda
+* Cerrar menú [0,0 1080x2400]
+  Menú de Negocio [0,0 893x2400]
+  AgeStyles [53,185 286x65]
+  AgeStyles [147,185 192x65]
+* Notificaciones, 24 sin leer [725,160 115x115]
+  24 [790,175 34x39]
+*F Buscar en Negocio [139,311 683x107]
+* Tu tienda [32,459 829x160]
+  Demo · Moda Malecón [171,488 663x54]
+  @demo-moda-malecon [171,547 663x43]
+*+ Resumen [32,656 829x120]
+  Resumen [137,690 699x51]
+* Productos [32,782 829x120]
+  Productos [137,816 699x51]
+* Inventario [32,908 829x120]
+  Inventario [137,942 699x51]
+* Agotados y avisos [32,1034 829x120]
+  Agotados y avisos [137,1068 699x51]
+* Movimientos [32,1160 829x120]
+  Movimientos [137,1194 699x51]
+* Pedidos [32,1286 829x120]
+  Pedidos [137,1320 699x51]
+* Análisis [32,1412 829x120]
+  Análisis [137,1446 699x51]
+* Comisiones [32,1538 829x120]
+  Comisiones [137,1572 699x51]
+  TIENDA [32,1695 829x75]
+* Configurar mi tienda [32,1775 829x121]
+  Configurar mi tienda [137,1809 699x51]
+* Mi plan [32,1901 829x81]
+  Mi plan [137,1935 699x47]
+  M [80,2049 35x54]
+  Marta Demo Moda [169,2025 672x54]
+  Propietario · agestylesdevelop+demo-moda-malecon@gmail.com [169,2084 672x43]
+* Comprar en AgeStyles [32,2154 829x105]
+  Comprar en AgeStyles [137,2181 699x51]
+* Cerrar sesión [32,2264 829x105]
+  Cerrar sesión [137,2291 699x51]
+[salida 0]
