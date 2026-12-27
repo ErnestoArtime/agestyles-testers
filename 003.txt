@@ -1,0 +1,25 @@
+
+8. Movimientos de inventario
+
+9. Producto: alta, revisión, edición y retirada
+    estado: published
+
+10. Tienda solo catálogo y tienda suspendida
+
+11. Seguir tienda, direcciones y permisos
+
+12. Poner a la venta un producto nuevo
+  ✖ cambia el precio 
+  ✖ solo cambia el precio, no las existencias {"variant_id":"variant_01MAVSV9EAGKACPMXB2TKYWJPY","price":20,"available":3}
+  ✖ la Tienda cobra el nuevo 
+
+14. Dos productos distintos de una tienda
+
+13. Borrador con existencias, como las prendas importadas
+    tabla: inventory_inventory_item_seller_seller inventory_item_id,seller_id,id,created_at,updated_at,deleted_at
+
+60 bien, 3 mal
+ ✖ cambia el precio
+ ✖ solo cambia el precio, no las existencias
+ ✖ la Tienda cobra el nuevo
+[salida 0]
