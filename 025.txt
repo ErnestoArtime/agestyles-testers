@@ -1,0 +1,14 @@
+* Cerrar el mensaje [0,0 1080x2400]
+  ¿Cancelar el pedido #4? [63,728 954x943]
+  ¿Cancelar el pedido #4? [256,965 569x69]
+  Se liberarán las reservas de esta tienda y se avisará al comprador. Los pedidos de otras tiendas seguirán acti [117,1055 847x232]
+* Cancelar pedido [117,1340 847x126]
+  Cancelar pedido [387,1374 307x57]
+* Conservar pedido [117,1492 847x126]
+  Conservar pedido [373,1526 334x57]
+* Cerrar [820,170 218x126]
+4|canceled
+DEMO-BODEGA-CAFE-MOLIDO-3|0|2
+DEMO-BODEGA-CAFE-MOLIDO-1|2|30
+DEMO-BODEGA-CAFE-MOLIDO-2|0|12
+[salida 0]
