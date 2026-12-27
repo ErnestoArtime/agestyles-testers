@@ -1,0 +1,43 @@
+### Comisiones
+* Recargar datos [87,531 906x126]
+### Mi plan
+  Solo catálogo y WhatsApp: incluido [82,1712 918x157]
+  Solo catálogo y WhatsApp [156,1712 844x56]
+### Perfil de la tienda
+  Solo quien tenga permiso para editar la tienda puede cambiar el perfil. [42,328 996x96]
+### Información de la tienda
+  Solo el propietario o la administración de la tienda puede cambiar esta información. [42,328 996x106]
+  Los clientes pueden pasar a recoger su pedido. [82,678 765x45]
+* Buscar [82,2289 918x111]
+### Entrega a domicilio
+  Tu tienda aún no tiene ubicación en el mapa, así que no se puede calcular la distancia y los compradores no ve [81,575
+### Moneda y tasa
+* 1 [82,1693 126x126]
+*+ 5 [229,1693 126x126]
+* 10 [376,1693 126x126]
+* 50 [523,1693 126x126]
+* 100 [670,1693 142x126]
+### Compartir mi tienda
+* Compartir enlace [82,1421 426x126]
+* Compartir invitación [82,2000 484x126]
+### Mi dirección web
+  Solo el titular o quien gestiona la tienda puede pedir una dirección. [42,328 996x96]
+### Cupones
+  Solo el titular o quien gestiona la tienda puede crear cupones. [42,624 996x48]
+### Diseño de mi tienda
+### Portada de mi tienda
+  Solo el titular o la administración de la tienda pueden cambiarla. [42,343 995x96]
+* Añadir banner [82,816 918x126]
+  Salen en la fila «Destacados» de tu página, encima de tus productos. Solo puedes destacar productos de tu tien [44,110
+*F Filtrar la lista de productos [81,1359 918x126]
+* Destacar Altavoz portátil resistente al agua [82,1565 918x153]
+* Destacar Auriculares inalámbricos Bluetooth [82,1738 918x152]
+* Destacar Batidora de vaso 1,5 L [82,1912 918x152]
+* Destacar Cargador rápido USB-C 33 W [82,2085 918x152]
+* Destacar Funda antigolpes para móvil [82,2258 918x142]
+### Secciones de mi tienda
+  Solo el titular o la administración de la tienda pueden cambiarlas. [42,343 995x96]
+* ¿Necesitas una categoría en todo el catálogo? Solicítala a la administración. [42,486 996x94]
+### Solicitar categoría
+  Solo el titular o la administración de la tienda pueden solicitar categorías. [42,328 996x96]
+[salida 0]
