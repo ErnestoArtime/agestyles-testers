@@ -1,0 +1,18 @@
+06:34:39 GET 200 /store/agestyles/maintenance 
+06:34:39 GET 200 /store/agestyles/store-info?seller_id=sel_01MAV2FBS1H05N0YW58WD51KMM 
+06:35:39 GET 200 /store/agestyles/maintenance 
+06:35:45 POST 401 /auth/customer/emailpass {"type":"unauthorized","message":"Invalid email or password"}
+06:35:46 POST 200 /store/agestyles/legacy-login 
+* Navigate up | Recuperar contraseña | Recupera tu contraseña | Te enviaremos un enlace para elegir una contraseña nueva. | Correo electrónico | *F malo | * Enviar enlace | Volver a iniciar sesión | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | Introduce el correo electrónico de tu cuenta. | 
+* Navigate up | Recuperar contraseña | Recupera tu contraseña | Revisa tu correo para continuar. | Si existe una cuenta con ese correo, te hemos enviado un enlace para elegir una contraseña nueva. | Revisa también la carpeta de correo no deseado. El enlace caduca pronto. | Volver a iniciar sesión | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+06:35:46 POST 200 /store/agestyles/legacy-login 
+06:36:39 GET 200 /store/agestyles/maintenance 
+06:36:41 POST 201 /auth/customer/emailpass/reset-password 
+* Navigate up | Iniciar sesión | Bienvenido de nuevo | Inicia sesión para ver tus compras y seguir comprando. | Correo electrónico | *F nombre@ejemplo.com | Contraseña | *F Introduce tu contraseña | * Mostrar contraseña | ¿Olvidaste tu contraseña? | ¿Nuevo en AgeStyles? Crear una cuenta | Crear una cuenta | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+* Navigate up | Iniciar sesión | Bienvenido de nuevo | Inicia sesión para ver tus compras y seguir comprando. | Correo electrónico | *F noexiste@lab.example | Contraseña | *F ••••••••••• | * Mostrar contraseña | ¿Olvidaste tu contraseña? | ¿Nuevo en AgeStyles? Crear una cuenta | Crear una cuenta | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | El correo y la contraseña no coinciden. Inténtalo de nuevo. | 
+06:36:41 POST 201 /auth/customer/emailpass/reset-password 
+06:37:10 POST 401 /auth/customer/emailpass {"type":"unauthorized","message":"Invalid email or password"}
+06:37:10 POST 200 /store/agestyles/legacy-login 
+NO ENCONTRADO: Crear una cuenta
+* Navigate up | Iniciar sesión | Bienvenido de nuevo | Inicia sesión para ver tus compras y seguir comprando. | Correo electrónico | *F noexiste@lab.example | Contraseña | *F ••••••••••• | * Mostrar contraseña | ¿Olvidaste tu contraseña? | ¿Nuevo en AgeStyles? Crear una cuenta | Crear una cuenta | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+[salida 0]
