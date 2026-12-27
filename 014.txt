@@ -1,0 +1,56 @@
+* Abrir menú de navegación [11,143 126x126]
+  Productos [158,171 755x71]
+* Notificaciones, 13 sin leer [949,149 115x115]
+  13 [1014,164 34x39]
+  Demo · Moda Malecón [147,359 423x57]
+  Productos cargados [684,364 314x47]
+*+ Todos, 5 [58,464 477x116]
+  Todos [223,498 97x47]
+  5 [339,486 30x71]
+* Publicados, 5 [545,464 477x116]
+  Publicados [672,498 174x47]
+  5 [864,486 30x71]
+*F Buscar por nombre o SKU [149,641 702x107]
+* Acciones del catálogo [912,632 126x126]
+* Abrir menú de navegación [11,143 126x126]
+  Resumen [158,171 755x71]
+* Notificaciones, 13 sin leer [949,149 115x115]
+  13 [1014,164 34x39]
+  Demo · Moda Malecón [94,380 891x92]
+  Propietario · @demo-moda-malecon [94,485 891x47]
+* Pedidos, 0 [58,585 321x241]
+  Pedidos [181,627 128x47]
+  0 [198,689 41x95]
+* Productos, 5 [379,585 322x241]
+06:27:03 GET 200 /negocio/vendor/agestyles/products/prod_01MAV2FQR5H098V2YVS3GR1BKN/specifications 
+06:27:12 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:27:42 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:27:42 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:27:46 GET 200 /negocio/vendor/products/prod_01MAV2FQR5H098V2YVS3GR1BKN?fields=id,thumbnail,*images 
+06:27:46 GET 200 /negocio/vendor/agestyles/products/prod_01MAV2FQR5H098V2YVS3GR1BKN/specifications 
+06:29:04 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:29:04 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:29:05 POST 200 /negocio/vendor/uploads 
+06:30:02 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:31:02 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:31:11 GET 200 /negocio/vendor/products/prod_01MAV2FQR5H098V2YVS3GR1BKN/variants?limit=100&fields=id,title,sku,options.value,options.option.title 
+06:31:30 POST 202 /negocio/vendor/agestyles/products/prod_01MAV2FQR5H098V2YVS3GR1BKN/changes 
+06:31:31 GET 200 /negocio/vendor/products?limit=100&offset=0&fields=id,title,handle,description,status,thumbnail,variants.id,variants.title,variants.sku 
+06:31:31 GET 200 /negocio/vendor/products/prod_01MAV2FQR5H098V2YVS3GR1BKN?fields=id,thumbnail,*images 
+06:31:31 GET 200 /negocio/vendor/agestyles/products/prod_01MAV2FQR5H098V2YVS3GR1BKN/specifications 
+06:31:31 GET 200 /negocio/store/regions 
+06:31:31 GET 200 /negocio/vendor/agestyles/products/prod_01MAV2FQR5H098V2YVS3GR1BKN/changes 
+06:31:31 GET 200 /negocio/store/offers?limit=100&offset=0&region_id=reg_01MAV2FG0NY34880G6FRW2S9DN&seller_id=sel_01MAV2FQGERT03WZM2EQ52FWP5 
+06:32:02 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:32:13 GET 200 /negocio/vendor/agestyles/notifications?limit=20&offset=0 
+06:32:32 GET 200 /negocio/vendor/product-categories?limit=500&fields=id,name,parent_category_id,is_active 
+06:32:32 GET 200 /negocio/vendor/agestyles/ai-studio 
+06:32:32 GET 200 /negocio/vendor/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+06:33:05 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:33:05 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:33:15 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:33:15 POST 200 /negocio/vendor/uploads 
+06:33:29 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:34:04 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+
+[salida 0]
