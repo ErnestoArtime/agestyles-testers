@@ -1,0 +1,20 @@
+Night mode: yes
+* Cerrar [820,170 218x126]
+* Abrir menú de navegación [11,143 126x126]
+* Notificaciones, 8 sin leer [949,149 115x115]
+* Invitar [801,328 237x115]
+*F Nombre, correo o rol [152,477 847x121]
+*! RD, Rosa Demo Juguetes, agestylesdevelop+demo-jugueteria@gmail.com, Propietario [84,680 912x233]
+* LD, Luis Demo Lectura, agestylesdevelop+demo-jugueteria-lectura@gmail.com, Solo lectura [84,994 912x233]
+* Cambiar permisos [84,1261 330x116]
+* Revocar acceso [438,1261 290x116]
+* Resumen [0,2188 216x136]
+* Productos [216,2188 216x136]
+* Inventario [432,2188 216x136]
+* Pedidos [648,2188 216x136]
+* Más [864,2188 216x136]
+NO ENCONTRADO: Quitar
+NO ENCONTRADO: Filtros
+NO ENCONTRADO: Abrir menú
+
+[salida 0]
