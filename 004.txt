@@ -1,0 +1,38 @@
+
+12. Poner a la venta un producto nuevo
+  ✔ admite otro producto con el mismo nombre
+  ✔ empieza sin precio
+  ✔ precio 0 se rechaza
+  ✔ otra tienda no puede ponerle precio
+  ✔ el gestor sin permiso tampoco
+  ✔ doble toque: guarda una sola vez
+  ✔ precio y existencias quedan
+  ✔ las existencias iniciales salen en Movimientos
+  ✔ se ve en la Tienda con su precio
+  ✔ sale en el catálogo
+  ✔ se puede comprar
+  ✔ baja lo disponible
+  ✔ sin existencias no se compra la M
+  ✖ cambia el precio 
+  ✖ solo cambia el precio, no las existencias {"variant_id":"variant_01MAVSXYGXHY1BCFX2NAK1JD9F","price":20,"available":3}
+  ✖ la Tienda cobra el nuevo 
+  ✔ el pedido hecho conserva su precio
+
+14 bien, 3 mal
+ ✖ cambia el precio
+ ✖ solo cambia el precio, no las existencias
+ ✖ la Tienda cobra el nuevo
+[32minfo[39m:    Connection to Redis in "locking-redis" provider established
+
+15. Intento repetido tras perder la respuesta
+
+16. Gestor de pedidos
+
+17. Tienda recién aprobada, sin almacén
+
+18. Invitación al equipo
+
+19. Cupón válido hasta hoy
+
+25 bien, 0 mal
+[salida 0]
