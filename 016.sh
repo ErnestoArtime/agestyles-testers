@@ -1,0 +1,1 @@
+tel abre negocio; tel campo 0 "equipo-nadie@lab.example"; tel campo 1 "mala-clave1"; tel tap Continuar; sleep 6; adb shell input keyevent 4; sleep 1; tel ui | grep -i "coinc\|no se\|conex\|intent"; tail -6 $T/puerta.log | cut -c1-160
