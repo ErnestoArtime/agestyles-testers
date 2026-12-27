@@ -1,0 +1,68 @@
+  Todo guardado. [42,367 246x48]
+*! Guardar portada [628,328 410x126]
+  Guardar portada [677,362 310x57]
+  Banners (0/8) [42,522 996x61]
+  Sin banners, tu página muestra la portada y el logo de la tienda. [44,609 992x170]
+* Añadir banner [82,816 918x126]
+  Añadir banner [408,850 265x57]
+  Destacados (0/24) [42,1018 996x61]
+  Salen en la fila «Destacados» de tu página, encima de tus productos. Solo puedes destacar productos de tu tien [44,1105 992x219]
+*F Filtrar la lista de productos [81,1359 918x126]
+  Pulsa un producto para destacarlo (5 disponibles). [81,1501 918x48]
+* Destacar Blusa de algodón bordada [82,1565 918x153]
+  Blusa de algodón bordada [236,1615 671x51]
+* Destacar Guayabera clásica roja [82,1738 918x152]
+  Guayabera clásica roja [236,1788 671x51]
+* Destacar Pantalón chino [82,1912 918x152]
+  Pantalón chino [236,1962 671x51]
+* Destacar Sombrero de yarey [82,2085 918x152]
+  Sombrero de yarey [236,2135 671x51]
+* Destacar Vestido de lino [82,2258 918x142]
+  Vestido de lino [236,2308 671x51]
+* 90 días [462,328 198x126]
+  90 días [501,365 120x51]
+* Este mes [681,328 231x126]
+  Este mes [720,365 152x51]
+  Ventas totales [95,544 889x51]
+  216,00 USD [95,608 889x123]
+  Sin datos del período anterior [95,744 889x51]
+  En línea [96,846 427x51]
+  En tienda [559,846 427x51]
+  184,00 USD [96,907 427x61]
+  32,00 USD [559,907 427x61]
+  Máximo diario · 27/12 [96,1055 658x47]
+  216,00 USD [96,1109 658x65]
+* Día anterior [754,1057 115x116]
+*! Día siguiente [870,1057 116x116]
+  28/11 [96,1506 94x47]
+  27/12 [891,1506 94x47]
+  Pedidos [80,1631 263x48]
+  Ticket medio [367,1631 346x48]
+  Unidades [739,1631 263x48]
+  6 [80,1689 263x71]
+  36,00 USD [367,1689 346x71]
+  10 [739,1689 263x71]
+  Sin datos del período anterior [80,1771 263x81]
+  En pesos cubanos (CUP) [42,1926 996x61]
+  Cobrado en CUP [79,2048 408x48]
+  0 CUP [79,2107 408x71]
+  0 pedidos · con la tasa fijada en cada uno (0,00 USD) [79,2188 408x144]
+  Resto, equivalente [593,2048 408x48]
+  184.000 CUP [593,2107 408x71]
+  5 pedidos (184,00 USD) a 1000 CUP por USD hoy [593,2188 408x96]
+  Solo pedidos online. Las comisiones y los planes siguen en USD. [42,2370 996x30]
+2|canceled|54
+2|canceled|54
+3|pending|54
+3|pending|54
+4|pending|54
+4|pending|54
+4|pending|54
+4|pending|54
+5|canceled|50
+5|canceled|50
+6|pending|18
+8|pending|39
+9|pending|30
+32|manual|paid
+[salida 0]
