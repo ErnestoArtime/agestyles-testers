@@ -1,0 +1,2 @@
+tel tap Cuenta; tel tap "Iniciar ses"; sleep 1;  tel foto a1; tel atras; sleep 1; tel tap "Crear una cuenta"; sleep 1; tel campo 0 Yanet; tel atras; tel campo 1 Perez; tel atras; tel campo 2 yanet@lab.example; tel atras; tel campo 3 Laboratorio-2026; tel foto a2; tel atras; tel tap "Crear cuenta" 2 || tel tap "Crear cuenta" 1; sleep 1; tel foto a3; sleep 6; tel foto a4; tel ui; tel baja 1; tel foto a5
+hoja h1.jpg a1.jpg a2.jpg a3.jpg a4.jpg a5.jpg
