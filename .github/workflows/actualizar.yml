@@ -1,0 +1,41 @@
+# Comprueba que una APK publicada se instala encima de la anterior y abre. Sin agentes ni secretos.
+name: Actualización de APK
+on:
+  push:
+    branches: [main]
+    paths: [agestyles/actualizar.env]
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: APK publicadas
+        run: |
+          . agestyles/actualizar.env
+          for f in "$ANTERIOR" "$NUEVA"; do
+            curl -fsS --retry 3 -O "https://descargas.eav-labs.com/releases/$f"
+            curl -fsS --retry 3 "https://descargas.eav-labs.com/releases/$f.sha256" | sha256sum -c -
+          done
+          mv "$ANTERIOR" anterior.apk; mv "$NUEVA" nueva.apk
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      # Desde Android 11 estas imágenes traducen las APK ARM64
+      - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash agestyles/actualizar.sh
+      - if: always()
+        run: |
+          git config user.name agestyles-testers; git config user.email testers@users.noreply.github.com
+          git checkout -q --orphan salida-rama && git reset -q && git add -f salida && git commit -qm "Actualización $GITHUB_RUN_ID"
+          git push -q origin "HEAD:refs/heads/actualizacion/$GITHUB_RUN_ID"
