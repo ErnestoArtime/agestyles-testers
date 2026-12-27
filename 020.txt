@@ -1,0 +1,18 @@
+* Cerrar el mensaje [0,0 1080x2400]
+  ¿Borrar «Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga»? [63,525 954x1350]
+  ¿Borrar «Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga»? [117,762 847x480]
+  No tiene productos ni subcategorías. No se puede deshacer. [117,1263 847x228]
+* Borrar categoría [117,1544 847x126]
+  Borrar categoría [307,1564 466x85]
+* Cancelar [117,1696 847x126]
+  Cancelar [414,1716 253x85]
+tras Atras: 1
+tras fuera: 1
+t
+* Cerrar el mensaje [0,0 1080x2400]
+  «Electrónica» no está vacía [63,723 954x954]
+  «Electrónica» no está vacía [117,960 847x160]
+  Antes de borrarla, mueve sus 2 subcategorías a otra categoría. Si solo quieres que no se vea, puedes ocultarla [117,1141 847x304]
+* Entendido [117,1498 847x126]
+  Entendido [397,1518 286x85]
+[salida 0]
