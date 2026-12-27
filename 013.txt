@@ -1,0 +1,92 @@
+reactivar bodega 400 Only suspended sellers can be unsuspended
+
+## ciclo de tienda nueva
+200  200  {"application":{"name":"Tienda Nora RXX9C","description":"Una tienda nueva de prueba","public_email":"nora-1798371473531@lab.example","status":"pending_approval"}} sel_01MAVMNY9PGFRDGA0N8CJ7XQRE
+dueña pendiente entra: ["pending_approval"] 200  pedidos 200 
+aprobar x2 [ '200 ', '200 ' ] open
+producto 201  precio 200 
+venta a mano 201 
+ventas guardadas 1|18
+comprobación de borrado {"store":{"id":"sel_01MAVMNY9PGFRDGA0N8CJ7XQRE","name":"Tienda Nora RXX9C","status":"open"},"orders":0,"offers":1,"can_delete":true,"reason":null}
+borrar {"deleted":true,"name":"Tienda Nora RXX9C","offers":1,"products_drafted":1}
+dueña tras borrar: tiendas 0 su solicitud 200  {"application":{"name":"Tienda Nora RXX9C","description":"Una tienda nueva de prueba","public_email":"nora-1798371473531@lab.example","status":"submitted"}}
+volver a pedir tienda 409 The request conflicted with another request. You may retry the request with the provided Idempotency-Key.
+personas {"email":"nora-1798371473531@lab.example","first_name":"Nora","last_name":"Prueba","customer_id":"cus_01MAVMNY6G9PDXGJRR0A8H9C8E","user_id":null,"has_password":true,"legacy_role":null,"created_at":"2026-12-27T11:37:53.616Z","stores":[]}
+producto draft
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  Miembros · 4 @42,350
+* Invitar @801,328
+  Invitar @895,360
+  Invitaciones sin aceptar · 1 @42,475
+  colado-244pau4y85e@lab.example · Administración @42,556
+*F Nombre, correo o rol @152,730
+*! MD, Marta Demo Moda, agestylesdevelop+demo-moda-malecon@gmail.com, Propietario @84,933
+  Marta Demo Moda @215,933
+  MD @104,1022
+  agestylesdevelop+demo-moda-malecon@gmail.com @215,997
+  Propietario @215,1101
+* JD, Jorge Demo Gestor, agestylesdevelop+demo-moda-gestor@gmail.com, Gestor de pedidos @84,1247
+  Jorge Demo Gestor @215,1247
+  JD @111,1336
+  agestylesdevelop+demo-moda-gestor@gmail.com @215,1311
+  Gestor de pedidos @215,1415
+* AP, Adela Prueba, admin-moda@lab.example, Administración @84,1561
+  Adela Prueba @215,1561
+  AP @108,1630
+  admin-moda@lab.example @215,1625
+  Administración @215,1688
+* CP, Clara Prueba, conta-moda@lab.example, Contabilidad @84,1834
+  Clara Prueba @215,1834
+  CP @109,1903
+  conta-moda@lab.example @215,1898
+  Contabilidad @215,1961
+  Selecciona a una persona para revisar sus permisos. El propietario conserva el control de la tienda. @157,2151
+* Resumen @0,2188
+  Resumen @51,2274
+* Productos @216,2188
+  Productos @262,2274
+* Inventario @432,2188
+  Inventario @479,2274
+* Pedidos @648,2188
+  Pedidos @707,2274
+* Más @864,2188
+  Más @945,2274
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  Miembros · 4 @42,350
+* Cerrar @804,328
+  Cerrar @898,360
+  Invitar a la tienda @42,475
+  Correo electrónico @87,620
+*F nadie @87,688
+  Permisos iniciales @87,864
+*+ Gestor de inventario @87,946
+  Gestor de inventario @197,983
+* Gestor de pedidos @87,1093
+  Gestor de pedidos @197,1130
+* Contabilidad @87,1240
+  Contabilidad @197,1277
+* Solo lectura @87,1387
+  Solo lectura @197,1424
+* Crear invitación @87,1557
+  Crear invitación @409,1594
+  Invitaciones sin aceptar · 1 @42,1780
+  colado-244pau4y85e@lab.example · Administración @42,1861
+*F Nombre, correo o rol @152,2035
+* Resumen @0,2188
+  Resumen @51,2274
+* Productos @216,2188
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  Escribe un correo electrónico válido. @165,394
+* Recargar datos @87,478
+  Recargar datos @395,512
+  Miembros · 4 @42,702
+* Cerrar @804,680
+  Cerrar @898,712
+  Invitar a la tienda @42,827
+  Correo electrónico @87,972
+*F nadie @87,1040
+  Permisos iniciales @87,1216
+[salida 0]
