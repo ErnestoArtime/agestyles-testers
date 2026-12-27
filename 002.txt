@@ -1,0 +1,19 @@
+
+1. Compra en dos tiendas a la vez
+
+2. Pago manual: comprobante, rechazo, reenvío y verificación
+
+3. Preparar, despachar, entregar y seguimiento
+
+4. Última unidad: dos compradores a la vez
+
+5. Cupones
+
+6. Gestor de venta: código, comisión y retiro
+
+23. Añadir una talla de la lista a un producto
+
+24. Cupón con mínimo: bajar la cantidad después
+
+57 bien, 0 mal
+[salida 0]
