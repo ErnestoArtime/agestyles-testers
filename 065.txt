@@ -1,0 +1,7 @@
+DEMO-BODEGA-CAFE-MOLIDO-1 x2 DEMO-BODEGA-CAFE-MOLIDO-2 x1
+Café molido de Sierra Maestra|2|DEMO-BODEGA-CAFE-MOLIDO-1|2
+Café molido de Sierra Maestra|1|DEMO-BODEGA-CAFE-MOLIDO-2|1
+Night mode: yes
+
+Night mode: no
+[salida 0]
