@@ -1,0 +1,14 @@
+* Agregar Champú de coco al carrito [56,1733 320x116]
+  Agregar [178,1767 127x47]
+12:02:48 GET 200 /negocio/vendor/sellers?limit=50 
+12:02:48 GET 200 /negocio/vendor/sellers?limit=50 
+12:02:48 GET 200 /negocio/vendor/sellers?limit=50 
+12:02:48 GET 200 /negocio/vendor/sellers?limit=50 
+* Agregar Champú de coco al carrito [56,1733 320x116]
+* 2, Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+NO ENCONTRADO: Cerrar
+* Aumentar cantidad de mochila escolar [429,627 94x94]
+* Aumentar cantidad de galletas de soda (paquete familiar) [429,1001 94x94]
+Night mode: yes
+[salida 0]
