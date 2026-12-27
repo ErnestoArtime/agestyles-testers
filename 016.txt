@@ -1,0 +1,46 @@
+SIN CAMPO 3 3
+  AgeStyles @42,147
+  Únete al equipo @90,318
+  Te han invitado a una tienda de AgeStyles. Si ya tienes cuenta de Negocio, usa tu contraseña; si no, elige una @90,423
+  La contraseña necesita al menos 8 caracteres. @205,690
+  Nombre @90,870
+*F Nadia @90,942
+  Apellidos @90,1116
+*F Nueva @90,1188
+  Correo @90,1361
+11:40:42 POST 201 /negocio/vendor/sellers/sel_01MAVK7RX6MTZWW87XM4DZ1GE2/members 
+11:40:42 POST 201 /negocio/vendor/sellers/sel_01MAVK7RX6MTZWW87XM4DZ1GE2/members 
+11:40:42 GET 200 /store/agestyles/maintenance 
+11:40:42 GET 200 /store/agestyles/maintenance 
+  Resumen @158,171
+  Demo · Moda Malecón @94,380
+  Contabilidad · @demo-moda-malecon @94,485
+* Pedidos, 3 @58,585
+  Pedidos @261,627
+* Productos, 8 @540,585
+  Productos @727,627
+  Por atender @42,864
+* 1 pedido necesita atención, Revisar pedidos pendientes @45,952
+  1 pedido necesita atención @216,996
+  Revisar pedidos pendientes @216,1060
+*+ Resumen @0,2188
+  Resumen @51,2274
+* Productos @216,2188
+  Productos @262,2274
+* Inventario @432,2188
+  Inventario @479,2274
+* Pedidos @648,2188
+  Pedidos @707,2274
+* Más @864,2188
+  Más @945,2274
+  AgeStyles @42,147
+  Elige una tienda @90,318
+  Tu acceso y tus tareas dependen de la tienda seleccionada. @90,423
+* Demo · Bodega La Esquina, @demo-bodega @90,588
+  Demo · Bodega La Esquina @279,629
+  @demo-bodega @279,696
+* Demo · Moda Malecón, @demo-moda-malecon @90,813
+  Demo · Moda Malecón @279,854
+  @demo-moda-malecon @279,921
+  Los permisos se comprueban en el servidor para cada tienda. @166,1167
+[salida 0]
