@@ -1,0 +1,9 @@
+payment_verified|{"params": {"id": "order_01MAV56HVVRT3JCAFZVS0D5C9S"}, "screen": "order"}
+payment_rejected|{"params": {"id": "order_01MAV56HVVRT3JCAFZVS0D5C9S"}, "screen": "order"}
+order_delivered|{"params": {"id": "order_01MAV56HVVRT3JCAFZVS0D5C9S"}, "screen": "order"}
+order_dispatched|{"params": {"id": "order_01MAV56HVVRT3JCAFZVS0D5C9S"}, "screen": "order"}
+order_ready|{"params": {"id": "order_01MAV56HVVRT3JCAFZVS0D5C9S"}, "screen": "order"}
+order_preparing|{"params": {"id": "order_01MAV56HVVRT3JCAFZVS0D5C9S"}, "screen": "order"}
+order_placed|{"screen": "orders"}
+order_placed|{"screen": "orders"}
+[salida 0]
