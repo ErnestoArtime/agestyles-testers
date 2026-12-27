@@ -1,0 +1,115 @@
+/home/runner/work/_temp/fotos:
+belleza-champu.png
+belleza-crema-hidratante.jpg
+belleza-labial.jpg
+belleza-perfume.jpg
+belleza-protector-solar.jpg
+bodega-aceite.jpg
+bodega-cafe-molido.jpg
+bodega-galletas.jpg
+bodega-miel.jpg
+bodega-ron-anejo.jpg
+electrohogar-altavoz-portatil.jpg
+electrohogar-auriculares-bt.jpg
+electrohogar-batidora.jpg
+electrohogar-cargador-rapido.jpg
+electrohogar-funda-movil.jpg
+electrohogar-olla-arrocera.png
+jugueteria-bloques.jpg
+jugueteria-cuadernos.jpg
+jugueteria-lapices.jpg
+jugueteria-mochila.jpg
+jugueteria-muneca.jpg
+jugueteria-pelota.jpg
+moda-malecon-blusa-algodon.jpg
+moda-malecon-guayabera.jpg
+moda-malecon-pantalon-chino.jpg
+moda-malecon-sombrero-yarey.jpg
+moda-malecon-vestido-lino.jpg
+
+/home/runner/work/_temp/media:
+/sdcard/DCIM:
+
+/sdcard/Download:
+
+/sdcard/Pictures:
+/home/runner
+* Cerrar menú [0,0 1080x2400]
+  Menú de Negocio [0,0 893x2400]
+  AgeStyles [53,185 286x65]
+  AgeStyles [147,185 192x65]
+* Notificaciones, 1 sin leer [725,160 115x115]
+  1 [803,175 17x39]
+*F Buscar en Negocio [139,311 683x107]
+* Tu tienda [32,459 829x160]
+  Demo · Moda Malecón [171,488 663x54]
+  @demo-moda-malecon [171,547 663x43]
+* Mi dirección web [32,640 829x72]
+  Mi dirección web [137,640 699x45]
+* Cupones [32,717 829x105]
+  Cupones [137,744 699x51]
+* Diseño de mi tienda [32,827 829x105]
+  Diseño de mi tienda [137,854 699x51]
+* Portada de mi tienda [32,937 829x105]
+  Portada de mi tienda [137,964 699x51]
+* Secciones de mi tienda [32,1048 829x105]
+  Secciones de mi tienda [137,1075 699x51]
+* Solicitar categoría [32,1158 829x105]
+  Solicitar categoría [137,1185 699x51]
+* Importar catálogo [32,1268 829x105]
+  Importar catálogo [137,1295 699x51]
+* Equipo y permisos [32,1378 829x105]
+  Equipo y permisos [137,1405 699x51]
+* Notificaciones, 1 [32,1489 829x105]
+  Notificaciones [137,1516 615x51]
+  1 [800,1521 17x39]
+* Avisos [32,1599 829x105]
+  Avisos [137,1626 699x51]
+* Más opciones [32,1709 829x105]
+  Más opciones [137,1736 699x51]
+  Versión 1.6.0 [32,1851 829x131]
+  M [80,2049 35x54]
+  Marta Demo Moda [169,2025 672x54]
+  Propietario · agestylesdevelop+demo-moda-malecon@gmail.com [169,2084 672x43]
+* Comprar en AgeStyles [32,2154 829x105]
+  Comprar en AgeStyles [137,2181 699x51]
+* Cerrar sesión [32,2264 829x105]
+  Cerrar sesión [137,2291 699x51]
+NO ENCONTRADO: Productos
+* Abrir menú de navegación [11,143 126x126]
+  Resumen [158,171 755x71]
+* Notificaciones, 1 sin leer [949,149 115x115]
+  1 [1027,164 17x39]
+  Demo · Moda Malecón [94,380 891x92]
+  Propietario · @demo-moda-malecon [94,485 891x47]
+* Pedidos, 0 [58,585 321x241]
+  Pedidos [181,627 128x47]
+  0 [198,689 41x95]
+* Productos, 5 [379,585 322x241]
+  Productos [486,627 160x47]
+  5 [519,689 41x95]
+* Inventario, 19 [701,585 321x241]
+  Inventario [810,627 155x47]
+  19 [820,689 82x95]
+  Por atender [42,864 996x61]
+* 9 artículos con stock bajo, Quedan 2 unidades o menos por artículo. [45,952 990x200]
+  9 artículos con stock bajo [216,996 702x54]
+  Quedan 2 unidades o menos por artículo. [216,1060 702x48]
+  Accesos rápidos [42,1190 996x61]
+* Análisis de ventas [45,1278 990x152]
+  Análisis de ventas [171,1327 748x54]
+* Movimientos de inventario [45,1430 990x152]
+  Movimientos de inventario [171,1479 748x54]
+* Equipo y permisos [45,1582 990x152]
+  Equipo y permisos [171,1631 748x54]
+*+ Resumen [0,2188 216x136]
+  Resumen [51,2274 113x37]
+* Productos [216,2188 216x136]
+  Productos [262,2274 124x37]
+* Inventario [432,2188 216x136]
+  Inventario [479,2274 121x37]
+* Pedidos [648,2188 216x136]
+  Pedidos [707,2274 97x37]
+* Más [864,2188 216x136]
+  Más [945,2274 53x37]
+[salida 0]
