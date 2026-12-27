@@ -1,0 +1,10 @@
+* Cerrar [820,170 218x126]
+* Confirmar entrega [82,1942 918x126]
+NO ENCONTRADO: entregado
+* Cerrar [820,170 218x126]
+* Confirmar entrega [82,1942 918x126]
+* Sin leer. Pedido listo. Tu pedido de Demo · Moda Malecón está listo.. Hace 1 min [37,485 1006x243]
+* Sin leer. Pedido en preparación. Demo · Moda Malecón está preparando tu pedido.. Hace 2 min [37,749 1006x244]
+200 5
+paid|47
+[salida 0]
