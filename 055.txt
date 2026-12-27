@@ -1,0 +1,32 @@
+NO ENCONTRADO: Aplicar
+  Cambiar imagen [385,569 309x57]
+  Título [79,692 924x47]
+*F Rebajas de fin de ano [79,754 924x126]
+  Subtítulo (opcional) [79,912 924x47]
+*F Subtítulo (opcional) [79,974 924x126]
+  ¿A dónde lleva? [78,1132 924x47]
+  Destino del banner [79,1211 922x126]
+* Sin enlace [79,1211 247x126]
+  Sin enlace [118,1248 168x51]
+* Categoría [347,1211 238x126]
+  Categoría [386,1248 160x51]
+*+ Producto [607,1211 231x126]
+ + Producto [646,1248 152x51]
+* Página web [858,1211 143x126]
+  Página web [897,1248 104x51]
+  Elegido: Crema hidratante facial [79,1369 924x47]
+*F Buscar… [79,1431 924x126]
+* Champú de coco [79,1574 922x105]
+  Champú de coco [113,1601 276x51]
+* Crema hidratante facial [79,1694 922x105]
+  Crema hidratante facial [113,1721 383x51]
+* Labial mate de larga duración [79,1815 922x105]
+  Labial mate de larga duración [113,1842 485x51]
+* Perfume floral [79,1936 922x105]
+  Perfume floral [113,1963 234x51]
+* Protector solar FPS 50 [79,2057 922x105]
+NO ENCONTRADO: Guardar portada
+NO ENCONTRADO: Guardar portada
+07:31:11 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+NO ENCONTRADO: Rebajas
+[salida 0]
