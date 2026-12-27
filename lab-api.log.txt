@@ -1,0 +1,101 @@
+Unable to find image 'postgres:17-alpine' locally
+17-alpine: Pulling from library/postgres
+da0a1c98e295: Pulling fs layer
+574f973f7101: Pulling fs layer
+50fae9c942c2: Pulling fs layer
+bb61f8e6075d: Pulling fs layer
+7246a447f5c5: Pulling fs layer
+213527543bc1: Pulling fs layer
+70b1bfeec3f8: Pulling fs layer
+0acea3ff5eef: Pulling fs layer
+eeddd9e6ccef: Pulling fs layer
+574f973f7101: Download complete
+213527543bc1: Download complete
+50fae9c942c2: Download complete
+7246a447f5c5: Download complete
+eeddd9e6ccef: Download complete
+da0a1c98e295: Download complete
+0acea3ff5eef: Download complete
+bb61f8e6075d: Download complete
+da0a1c98e295: Pull complete
+ce171b17a857: Download complete
+7246a447f5c5: Pull complete
+bb61f8e6075d: Pull complete
+67093b58b34e: Download complete
+eeddd9e6ccef: Pull complete
+70b1bfeec3f8: Download complete
+574f973f7101: Pull complete
+213527543bc1: Pull complete
+50fae9c942c2: Pull complete
+0acea3ff5eef: Pull complete
+70b1bfeec3f8: Pull complete
+Digest: sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+Status: Downloaded newer image for postgres:17-alpine
+Unable to find image 'redis:7-alpine' locally
+7-alpine: Pulling from library/redis
+4a603bc2424c: Pulling fs layer
+ad83137ff0b2: Pulling fs layer
+f55179448640: Pulling fs layer
+6c0bde7286d0: Pulling fs layer
+710f3da1112f: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+0e50696bc150: Pulling fs layer
+4f4fb700ef54: Already exists
+6c0bde7286d0: Download complete
+0e50696bc150: Download complete
+4a603bc2424c: Download complete
+ad83137ff0b2: Download complete
+710f3da1112f: Download complete
+f55179448640: Download complete
+dfed3a5d50b9: Download complete
+6c0bde7286d0: Pull complete
+ad83137ff0b2: Pull complete
+710f3da1112f: Pull complete
+5864e364268f: Download complete
+0e50696bc150: Pull complete
+f55179448640: Pull complete
+4f4fb700ef54: Pull complete
+4a603bc2424c: Pull complete
+Digest: sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+Status: Downloaded newer image for redis:7-alpine
+fotos 27
+> @agestyles/notifications@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/notifications
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/category-requests@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/category-requests
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/store-follows@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/store-follows
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/restock-alerts@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/restock-alerts
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/product-events@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/product-events
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/merchant-onboarding@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/merchant-onboarding
+> tsc -p tsconfig.json
+
+[32minfo[39m:    Using flag MEDUSA_FF_CACHING from project config with value true
+[32minfo[39m:    Using flag MEDUSA_FF_INDEX_ENGINE from project config with value false
+[32minfo[39m:    Generating types...
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    Types generated successfully
+[32minfo[39m:    Starting build...
+[32minfo[39m:    Compiling backend source...
+[32minfo[39m:    Removing existing ".medusa/server" folder
+[32minfo[39m:    Skipping admin build, since its disabled inside the medusa-config file
+[96msrc/lib/storefront-catalog.ts[0m:[93m226[0m:[93m22[0m - [91merror[0m[90m TS2339: [0mProperty 'agestyles_sales' does not exist on type 'never'.
+
+[7m226[0m           (metadata?.agestyles_sales as { mode?: string } | undefined)?.mode === "catalog_whatsapp",
+[7m   [0m [91m                     ~~~~~~~~~~~~~~~[0m
+
+[33mwarn[39m:    Backend build completed with errors (8.60s)
+ ELIFECYCLE  Command failed with exit code 1.
