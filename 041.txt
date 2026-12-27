@@ -1,0 +1,39 @@
+ERROR:  column "token" does not exist
+LINE 1: select token from member_invite where email='yanet@lab.examp...
+               ^
+0
+Starting: Intent { act=android.intent.action.VIEW dat=agestyles-business-lab://aceptar-equipo/... }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Únete al equipo [90,318 900x79]
+  Te han invitado a una tienda de AgeStyles. Si ya tienes cuenta de Negocio, usa tu contraseña; si no, elige una [90,423 900x183]
+  Nombre [90,654 900x51]
+*F Nombre [90,726 900x137]
+  Apellidos [90,899 900x51]
+*F Apellidos [90,971 900x138]
+  Correo [90,1145 900x51]
+*F El correo de la invitación [90,1217 900x137]
+  Contraseña [90,1390 900x51]
+*F Al menos 8 caracteres [90,1462 900x137]
+* Mostrar contraseña [869,1462 105x137]
+* Entrar al equipo [90,1635 900x126]
+  Entrar al equipo [391,1669 297x57]
+NO ENCONTRADO: Aceptar
+NO ENCONTRADO: Unirme
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Únete al equipo [90,318 900x79]
+  Te han invitado a una tienda de AgeStyles. Si ya tienes cuenta de Negocio, usa tu contraseña; si no, elige una [90,423 900x183]
+  Nombre [90,654 900x51]
+*F Nombre [90,726 900x137]
+  Apellidos [90,899 900x51]
+*F Apellidos [90,971 900x138]
+  Correo [90,1145 900x51]
+*F El correo de la invitación [90,1217 900x137]
+  Contraseña [90,1390 900x51]
+*F Al menos 8 caracteres [90,1462 900x137]
+* Mostrar contraseña [869,1462 105x137]
+* Entrar al equipo [90,1635 900x126]
+  Entrar al equipo [391,1669 297x57]
+[salida 0]
