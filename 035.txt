@@ -1,0 +1,18 @@
+* Navigate up | Finalizar compra | Paso 2 de 3: Envío | Entrega | 2 | Envío | 3 | Pago | * Ver los 3 productos | Subtotal | 86,00 USD | Descuento | -7,90 USD | Por confirmar | Entrega por tienda | Demo · Moda Malecón | * Recogida en tienda, Gratis | Recogida en tienda | Gratis | *+ Entrega a domicilio, 3,00 USD | Entrega a domicilio | 3,00 USD | Demo · Belleza Vedado | * Atrás | *! Ir al pago | 
+  Paso 2 de 3: Envío [0,275 1080x159]
+  Envío [510,328 92x51]
+  86,00 USD [832,513 171x51]
+  -7,90 USD [840,618 163x51]
+  Envío [76,723 89x51]
+*+ Recogida en tienda, Gratis [42,1063 996x208]
+  Recogida en tienda [87,1108 855x57]
+* Entrega a domicilio, 3,00 USD [42,1303 996x208]
+  Entrega a domicilio [87,1348 908x57]
+  3,00 USD [87,1415 908x51]
+* Recogida en tienda, Gratis [42,1625 996x207]
+  Recogida en tienda [87,1670 908x57]
+* Entrega a domicilio, 3,00 USD [42,1865 996x208]
+  Entrega a domicilio [87,1910 908x57]
+  3,00 USD [87,1977 908x51]
+/home/runner/work/_temp/mando/035.sh: line 13: X: command not found
+[salida 127]
