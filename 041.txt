@@ -1,0 +1,8 @@
+06:57:05 POST 400 /negocio/vendor/agestyles/inventory-movements {"type":"invalid_data","message":"No hay suficiente stock: hay 2 unidades."}
+  Demo · Moda Malecón [147,359 423x57]
+  Registros cargados [694,364 304x47]
+  21 [324,486 60x71]
+  3 [849,486 30x71]
+  8 [359,612 30x71]
+21:*F blusa [149,898 782x107]
+[salida 0]
