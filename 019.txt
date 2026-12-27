@@ -1,0 +1,82 @@
+  Administración de AgeStyles @205,141
+* Pedidos del marketplace. Secciones de Administración @158,184
+  Pedidos del marketplace @158,201
+* Notificaciones, 15 sin leer @949,157
+  Marketplace · Todas las tiendas @42,345
+  Pagos por verificar (1) @42,455
+  Pedido #7 · 1,00 USD @82,595
+  Efectivo · referencia SUSek3m · 27 dic 2026 @82,656
+* Verificar @738,575
+  Verificar @787,609
+* Rechazar @843,722
+  Pedidos (7) @42,844
+*F Buscar por número o correo @189,973
+  Estado del pedido @82,1111
+*+ Todos @82,1111
+  Todos @121,1148
+* Pendientes @285,1111
+  Pendientes @324,1148
+* Completados @569,1111
+  Completados @608,1148
+* Cancelados @888,1111
+  Cancelados @927,1148
+* Ver Pedido #7 @66,1294
+  Pedido #7 @105,1333
+  17,00 USD @805,1333
+  Demo · Belleza Vedado · ana-1798371161458@lab.example · 27 dic 2026 @105,1411
+  Pedido: Pendiente @131,1560
+  Pago: Comprobante en revisión @461,1560
+  En preparación @131,1645
+* Ver Pedido #6 @66,1762
+  Pedido #6 @105,1801
+  3,00 USD @826,1801
+  Demo · Moda Malecón · ana-1798371161458@lab.example · 27 dic 2026 @105,1879
+  Pedido: Pendiente @131,2028
+  Pago: Cobrado @461,2028
+  Entregada @743,2028
+* Ver Pedido #5 @66,2145
+  Pedido #5 @105,2184
+  35,00 USD @805,2184
+  Demo · Moda Malecón · ana-1798371104513@lab.example · 27 dic 2026 @105,2262
+  Administración de AgeStyles @205,141
+* Pedidos del marketplace. Secciones de Administración @158,184
+  Pedidos del marketplace @158,201
+* Notificaciones, 15 sin leer @949,157
+* Ver Pedido #5 @66,303
+  Pedido: Pendiente @131,303
+  Pago: Comprobante rechazado @461,303
+  Sin preparar @131,384
+* Ver Pedido #4 @66,501
+  Pedido #4 @105,540
+  6,50 USD @826,540
+  Demo · Bodega La Esquina · mat-1798370289004@lab.example · 27 dic 2026 @105,618
+  Pedido: Pendiente @131,767
+  Pago: Por cobrar @461,767
+  Sin preparar @131,852
+* Ver Pedido #3 @66,969
+  Pedido #3 @105,1008
+  23,00 USD @805,1008
+  Demo · Juguetería Arcoíris · mat-1798370289004@lab.example · 27 dic 2026 @105,1086
+  Pedido: Pendiente @131,1235
+  Pago: Por cobrar @461,1235
+  Sin preparar @131,1320
+* Ver Pedido #2 @66,1437
+  Pedido #2 @105,1476
+  40,00 USD @805,1476
+  Demo · ElectroHogar Habana · mat-1798370289004@lab.example · 27 dic 2026 @105,1554
+  Pedido: Pendiente @131,1703
+  Pago: Por cobrar @461,1703
+  Sin preparar @131,1788
+* Ver Pedido #1 @66,1905
+  Pedido #1 @105,1944
+  35,00 USD @805,1944
+  Demo · Moda Malecón · mat-1798370289004@lab.example · 27 dic 2026 @105,2022
+  Pedido: Cancelado @131,2171
+  Pago: Cancelado @467,2171
+  Cancelada @778,2171
+11:43:13 GET 401 /store/customers/me {"message":"Unauthorized"}
+11:43:44 POST 500 /negocio/vendor/members/invites/accept {"code":"unknown_error","type":"unknown_error","message":"An unknown error occurred."}
+11:44:07 GET 401 /negocio/vendor/sellers?limit=50 {"type":"unauthorized","message":"You must be authenticated to access seller information."}
+11:44:08 GET 401 /store/customers/me {"message":"Unauthorized"}
+11:45:41 POST 503 /store/carts {"message":"AgeStyles está en mantenimiento. Vuelve a intentarlo en un rato."}
+[salida 0]
