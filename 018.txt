@@ -1,0 +1,55 @@
+*F Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga [42,1041 996x146]
+*F Descripción (opcional) [42,1594 996x146]
+* Crear categoría [42,2180 996x126]
+  Crear categoría [318,2200 443x85]
+ms=0 fallo=503
+*F Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga [42,1041 996x146]
+*F Descripción (opcional) [42,1594 996x146]
+ms=3000 fallo=0
+ms=0 fallo=0
+pcat_01MAV44SB973S6FKN9BWZXDD98|Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga|categoria-con-un-nombre-larguisimo-para-probar-la-letra-gran-my5hm8b7
+06:47:12 GET 200 /admin-app/admin/agestyles/maintenance 
+06:47:16 GET 200 /admin-app/admin/sellers?limit=200&fields=id,name 
+06:47:16 GET 200 /admin-app/admin/agestyles/home 
+06:48:54 POST 200 /admin-app/admin/product-categories 
+06:48:57 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+06:48:57 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterab
+NO ENCONTRADO: Borrar
+* Abrir menú de navegación [11,166 126x126]
+  Administración de AgeStyles [205,141 657x68]
+* Codificadores. Secciones de Administración [158,209 754x109]
+  Codificadores [158,214 455x98]
+* Notificaciones [949,172 115x115]
+*+ Categorías [42,374 371x128]
+  Categorías [81,397 292x81]
+* Tallas [434,374 239x128]
+  Tallas [473,397 160x81]
+* Marcas [694,374 278x128]
+  Marcas [733,397 200x81]
+* Familias [42,523 307x128]
+  Familias [81,546 228x81]
+  «Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga» creada. [42,683 996x292]
+*F Buscar categoría [149,1009 475x137]
+* Nueva categoría [689,1014 349x126]
+  Nueva [807,1034 181x85]
+  Categorías principales (8) [42,1184 996x87]
+* Ver las subcategorías de Electrónica [56,1340 116x126]
+* Electrónica: opciones [171,1298 864x210]
+  Electrónica [171,1324 744x83]
+  0 productos · 2 subcategorías [171,1414 744x67]
+* Electrodomésticos: opciones [171,1509 864x211]
+  Electrodomésticos [171,1535 744x83]
+  2 productos [171,1625 744x67]
+* Ver las subcategorías de Moda [56,1762 116x126]
+* Moda: opciones [171,1720 864x210]
+  Moda [171,1746 744x83]
+  1 producto · 2 subcategorías [171,1836 744x67]
+* Alimentos y bebidas: opciones [171,1932 864x211]
+  Alimentos y bebidas [171,1958 744x83]
+  5 productos [171,2048 744x67]
+* Belleza y cuidado personal: opciones [171,2143 864x210]
+  Belleza y cuidado personal [171,2169 744x83]
+  5 productos [171,2259 744x67]
+* Juguetes: opciones [171,2355 864x45]
+  Juguetes [171,2381 744x19]
+[salida 0]
