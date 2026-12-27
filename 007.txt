@@ -1,0 +1,3 @@
+1 201 {"product":{"id":"prod_01MATYKP8HK1465HQGZWY8WQ8Y","status":"published"}}
+2 400 {"type":"invalid_data","message":"Product with handle: camiseta-repetida, already exists."}
+[salida 0]
