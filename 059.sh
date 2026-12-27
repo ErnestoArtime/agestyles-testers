@@ -1,0 +1,1 @@
+tel atras; tel tap Más; sleep 2; tel tap "Configurar tienda"; sleep 1; tel tap "Operación"; sleep 2; tel ui | grep '^\*'; tel tap "Escaparate y cat"; sleep 1; tel baja 1; tel ui | grep '^\*'; tel foto a1
