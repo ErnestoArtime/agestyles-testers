@@ -1,0 +1,5 @@
+3 Guayabera clásica|1|DEMO-MODA-MALECON-SOMBRERO-YAREY-1|1 || Sombrero de yarey|2|DEMO-MODA-MALECON-GUAYABERA-2|2
+4 Guayabera clásica|1|DEMO-MODA-MALECON-SOMBRERO-YAREY-1|1 || Sombrero de yarey|2|DEMO-MODA-MALECON-GUAYABERA-2|2
+{"s":400,"d":{"code":"insufficient_inventory","type":"not_allowed","message":"Some inventory item linked to an offer does not have sufficient stock"}}
+sombrero { fisico: 9, reservado: 2 } guayabera { fisico: 4, reservado: 4 }
+[salida 0]
