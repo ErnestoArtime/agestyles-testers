@@ -1,0 +1,30 @@
+* Volver a Mi cuenta | Datos personales | * Notificaciones | Datos de contacto para tus pedidos. | Nombre | Apellidos | *F Lopez | Teléfono | Correo electrónico | F! ana@lab.example | * Guardar cambios | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | Escribe tu nombre. | 
+06:40:39 GET 200 /store/agestyles/maintenance 
+06:40:48 GET 200 /store/agestyles/notifications?limit=1&offset=0 
+06:41:13 POST 200 /store/customers/me 
+06:40:48 GET 200 /store/agestyles/notifications?limit=1&offset=0 
+06:41:13 POST 200 /store/customers/me 
+06:41:24 POST 200 /store/customers/me 
+Elena|Demo Cliente|+5351000001|agestylesdevelop+demo-cliente-1@gmail.com
+Raúl|Demo Cliente|+5351000002|agestylesdevelop+demo-cliente-2@gmail.com
+Yaima|Demo Cliente|+5351000003|agestylesdevelop+demo-cliente-3@gmail.com
+Osvaldo|Demo Cliente|+5351000004|agestylesdevelop+demo-cliente-4@gmail.com
+Ana Maria|Lopez|12|ana@lab.example
+* Volver a Mi cuenta [42,143 116x116]
+  Direcciones de entrega [158,165 765x71]
+* Notificaciones [923,143 115x116]
+  Guarda tus direcciones para futuras compras. [42,317 996x53]
+* Añadir dirección [42,386 996x126]
+  Añadir dirección [385,420 309x57]
+  Aún no has guardado ninguna dirección. [180,727 719x58]
+  También puedes guardarla al hacer tu próxima compra. [90,812 899x106]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+* 1, Carrito [278,2181 254x135]
+  1 [404,2186 50x50]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+*+ Cuenta [818,2181 254x135]
+ + Cuenta [894,2267 102x43]
+[salida 0]
