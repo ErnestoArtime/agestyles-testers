@@ -1,0 +1,19 @@
+== store-setup
+== store-profile
+== store-sections
+CHICO * ¿Necesitas una categoría en todo el catálogo? Solicítala a la administración. [42,486 996x94]
+== store-template
+== store-subdomain
+== my-plan
+== agent-sale
+CHICO *+ A mi nombre [82,606 281x105]
+CHICO *F Busca por nombre o SKU [189,987 771x107]
+== store-currency
+CHICO * Fijar mi propia tasa [877,1089 122x71]
+== store-delivery
+== store-share
+== store-coupons
+== cup-prices
+== notifications
+
+[salida 0]
