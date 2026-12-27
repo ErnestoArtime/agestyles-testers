@@ -47,4 +47,8 @@ GATEWAY_PREFIX=/negocio GATEWAY_PORT=19187 UPSTREAM_PORT=19081 nohup node $s/sel
 GATEWAY_PREFIX=/admin-app GATEWAY_PORT=19188 UPSTREAM_PORT=19081 nohup node $s/admin-gateway.mjs > "$T/g3.log" 2>&1 &
 MEDIA_DIR=$T/media nohup node agestyles/lab/puerta.mjs > "$T/puerta.log" 2>&1 &
 for i in $(seq 90); do curl -fs http://127.0.0.1:19081/health && break; sleep 2; done
+nohup node agestyles/lab/ruta.mjs > "$T/ruta.log" 2>&1 &
+sql() { docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c "$1"; }
+for p in moda:vestido-lino bodega:cafe-molido jugu:mochila; do m=$(ls "$T/media" | grep -m1 "${p#*:}"); sql "update seller set logo='https://media.lab.invalid/$m' where handle like '%${p%:*}%'"; done
+sql "update seller set metadata=coalesce(metadata,'{}'::jsonb)||'{\"whatsapp_phone\":\"+5350000002\"}' where handle like '%moda%'"
 curl -s -H "x-publishable-api-key: pk_1ab0000000000000000000000000000000000000000000000000000000000001" "http://127.0.0.1:8787/store/products?limit=2&fields=title,thumbnail" | head -c 500; echo

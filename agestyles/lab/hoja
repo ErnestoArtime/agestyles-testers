@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+"""hoja salida.jpg a.jpg b.jpg …: capturas en fila"""
+import sys
+from PIL import Image
+I = [Image.open(f) for f in sys.argv[2:]]
+o = Image.new("RGB", (sum(i.width for i in I) + 12 * (len(I) - 1), max(i.height for i in I)), "magenta"); x = 0
+for i in I: o.paste(i, (x, 0)); x += i.width + 12
+o.save(sys.argv[1], quality=85)

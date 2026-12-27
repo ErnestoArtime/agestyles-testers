@@ -8,7 +8,7 @@ url=$(git config remote.origin.url)
 auth=$(git config --get-regexp '^http\..*extraheader' | sed -n 1p | cut -d' ' -f2-)
 mkdir -p "$O" "$M"; for d in "$O" "$M"; do git -C "$d" init -q; git -C "$d" remote add origin "$url"; git -C "$d" config http.https://github.com/.extraheader "$auth"; git -C "$d" config user.name lab; git -C "$d" config user.email lab@users.noreply.github.com; done
 subir() { (cd "$O" && git checkout -q -B s && git add -A && git commit -qm "$1" && for i in 1 2 3; do git push -qf origin "s:refs/heads/salida/$R" && break; sleep 2; done); }
-adb install -r buyer.apk; adb install -r business.apk
+adb shell settings put global hide_error_dialogs 1; adb install -r buyer.apk; adb install -r business.apk
 adb shell settings put system accelerometer_rotation 0; adb shell wm size > "$O/000.txt"; cat "$RUNNER_TEMP/cuentas.txt" >> "$O/000.txt"; subir 000
 n=1; visto=$(date +%s)
 while [ $(( $(date +%s) - visto )) -lt 1500 ]; do
