@@ -1,0 +1,18 @@
+*F Calle 29 e/ Calle E y Calle D [82,316 918x126]
+*F La Habana [556,540 444x126]
+*F Al lado del antiguo DHL [82,892 918x126]
+  Toca el mapa para colocar el punto. [103,2110 879x44]
+  Dirección tomada del mapa. Añade el número si falta. [81,2241 918x48]
+* Quitar el punto del mapa [82,2321 408x79]
+  Quitar el punto del mapa [82,2353 408x47]
+--- segundo punto (auto se sustituye)
+*F Calle 29 [82,316 918x126]
+*F La Habana [556,540 444x126]
+*F Al lado del antiguo DHL [82,892 918x126]
+  Dirección tomada del mapa. Añade el número si falta. [81,2241 918x48]
+--- escribir a mano y mover
+*F Calle 29 apto 5 [82,316 918x126]
+*F La Habana [556,540 444x126]
+*F Al lado del antiguo DHL [82,892 918x126]
+* Usar mi ubicación actual [82,1212 918x126]
+[salida 0]
