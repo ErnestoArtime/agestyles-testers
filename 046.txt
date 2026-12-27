@@ -1,0 +1,7 @@
+ms=4000 fallo=0
+/sdcard/v.mp4: 1 file pulled, 0 skipped. 125.6 MB/s (1653281 bytes in 0.013s)
+ms=0 fallo=503
+NO ENCONTRADO: Pedidos
+NO ENCONTRADO: Inventario
+ms=0 fallo=0
+[salida 0]
