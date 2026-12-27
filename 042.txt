@@ -1,0 +1,25 @@
+  Demo · Moda Malecón [147,359 423x57]
+  Búsqueda [842,364 156x47]
+*+ Todos, 0 [58,464 964x116]
+  Todos [467,498 97x47]
+  0 [582,486 30x71]
+* Ver todos los movimientos [42,632 996x116]
+  Ver todos los movimientos [105,664 440x51]
+*F blusa algodon-4 [149,772 782x107]
+* Borrar búsqueda [951,802 48x47]
+  Existencias · 0 [42,921 996x61]
+  Ningún artículo coincide con la búsqueda. [76,1051 928x43]
+* Limpiar filtros [77,1115 928x126]
+NO ENCONTRADO: Ajuste
+SIN CAMPO 1 1
+NO ENCONTRADO: Registrar movimiento
+SIN CAMPO 2 0
+NO ENCONTRADO: Registrar movimiento
+NO ENCONTRADO: Registrar otro movimiento
+SIN CAMPO 1 1
+NO ENCONTRADO: Registrar movimiento
+NO ENCONTRADO: Registrar otro movimiento
+SIN CAMPO 1 0
+NO ENCONTRADO: Registrar movimiento
+06:58:42 GET 200 /negocio/store/offers?region_id=reg_01MAV2FG0NY34880G6FRW2S9DN&seller_id=sel_01MAV2FQGERT03WZM2EQ52FWP5&limit=100&offset=0 
+[salida 0]
