@@ -1,0 +1,20 @@
+* Guardar información [42,2098 945x126]
+  Guardar información [320,2132 389x57]
+  Hay cambios sin guardar. [42,2245 945x45]
+06:35:55 POST 200 /store/agestyles/delivery-location 
+06:36:40 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:37:36 POST 200 /negocio/vendor/agestyles/store-info 
+* Abrir menú de navegación [11,143 126x126]
+  Información de la tienda [158,171 755x71]
+* Notificaciones, 5 sin leer [949,149 115x115]
+  5 [1027,164 17x39]
+  Los clientes verán si la tienda está abierta ahora. [82,286 765x15]
+*+ Publicar el horario [877,286 122x2]
+  Lunes [82,385 221x51]
+*+ lunes: abierto [334,375 122x71]
+*F 09:00 [488,348 222x126]
+  a [729,388 17x45]
+*F 18:00 [767,348 221x126]
+  Martes [82,574 221x51]
+{"agestyles_demo": true, "agestyles_info": {"email": "belleza@lab.example", "hours": [{"day": 0, "open": "09:00", "close": "18:00", "closed": false}, {"day": 1, "open": "09:00", "close": "18:00", "closed": false}, {"day": 2, "open": "09:00", "close": "18:00", "closed": false}, {"day": 3, "open": "09:00", "close": "18:00", "closed": false}, {"day": 4, "open": "09:00", "close": "18:00", "closed": false}, {"day": 5, "open": "09:00", "close": "03:00", "closed": false}, {"day": 6, "open": "00:00", "close": "00:00", "closed": true}], "phones": ["52345678"], "address": {"area": "Plaza de la Revolución", "city": "La Habana", "line": "Infanta", "reference": null}, "socials": {"tiktok": null, "website": null, "youtube": null, "facebook": null, "telegram": null, "instagram": null}, "location": {"lat": 23.142826, "lng": -82.378686}, "timezone": "America/Havana", "whatsapp": "+5352345678", "fulfillment": {"pickup": true, "delivery": true, "delivery_note": "Solo en La Habana"}, "location_public": true}, "whatsapp_phone": "+5352345678"}
+[salida 0]
