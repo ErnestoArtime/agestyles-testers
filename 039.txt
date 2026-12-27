@@ -1,0 +1,9 @@
+07:08:37 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+NO ENCONTRADO: Crema
+* Agregar Protector solar FPS 50 al carrito [56,1522 320x116]
+  Agregar [178,1556 127x47]
+* Agregar Labial mate de larga duración al carrito [575,1522 320x116]
+  Agregar [697,1556 127x47]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+[salida 0]
