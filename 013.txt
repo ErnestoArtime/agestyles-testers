@@ -1,0 +1,5 @@
+*F Ana [42,434 483x32]
+*F Prueba [556,434 483x32]
+*F Calle 13 vedado [42,497 996x126]
+
+[salida 0]
