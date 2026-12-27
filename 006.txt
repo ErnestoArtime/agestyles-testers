@@ -1,0 +1,38 @@
+  Sin portada [450,497 180x48]
+* Cambiar logo [82,1283 352x126]
+  Cambiar logo [131,1317 252x57]
+* Quitar [460,1283 215x126]
+  Quitar [509,1317 115x57]
+* Subir portada [82,1603 358x126]
+  Subir portada [131,1637 258x57]
+* Guardar perfil [82,2126 918x126]
+  Guardar perfil [410,2160 260x57]
+* Abrir menú de navegación [11,143 126x126]
+  Perfil de la tienda [158,171 755x71]
+* Notificaciones, 1 sin leer [949,149 115x115]
+  1 [1027,164 17x39]
+  Vista previa [112,332 926x61]
+  Demo · Belleza Vedado [308,828 692x65]
+  Tienda de demostración: cosmética y cuidado personal. [308,903 692x96]
+  Imágenes y descripción [112,1075 926x61]
+  Logo o foto de la tienda [81,1215 918x51]
+  Cuadrada, al menos 400 × 400 px. [81,1292 918x48]
+* Cambiar logo [82,1367 352x126]
+  Cambiar logo [131,1401 252x57]
+* Quitar [460,1367 215x126]
+  Quitar [509,1401 115x57]
+http://10.0.2.2:8787/media/1798352919350-logo-1798352918624.webp|http://10.0.2.2:8787/media/1798352944682-portada-1798352944061.webp|Tienda de demostración: cosmética y cuidado personal.
+06:28:39 POST 200 /negocio/vendor/uploads 
+06:28:40 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:28:56 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:29:03 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+06:29:04 POST 200 /negocio/vendor/uploads 
+06:29:15 POST 200 /negocio/vendor/sellers/me?fields=id,name,description,logo,banner 
+Traceback (most recent call last):
+  File "/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/hoja", line 5, in <module>
+    I = [Image.open(f) for f in sys.argv[2:]]
+         ~~~~~~~~~~^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'a.jpg'
+[salida 0]
