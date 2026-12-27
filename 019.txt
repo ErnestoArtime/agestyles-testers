@@ -1,0 +1,26 @@
+  «Capacidad» necesita al menos una opción separada por comas. [42,711 996x94]
+  Codificadores [158,201 332x71]
+ + Familias [779,382 141x51]
+  Familia «Equipos Lab» creada y publicada. [42,502 996x53]
+  Las características que comparten los productos de una categoría. Con ellas funcionan los filtros de la Tienda [42,587 996x144]
+* Nueva familia [42,763 428x126]
+  Nueva familia [160,797 260x57]
+* Equipos Lab, Electrodomésticos [45,1013 990x161]
+  Equipos Lab [82,1037 834x54]
+  Electrodomésticos [82,1101 834x48]
+06:50:08 GET 200 /admin-app/admin/catalog-families 
+06:54:08 POST 201 /admin-app/admin/catalog-families 
+06:54:09 POST 200 /admin-app/admin/catalog-families/cafam_01MAV4ECH85ZYWBQFP9FXEAKK5/versions/cafav_01MAV4ECHFJ1JWPXFBA41FJDVH/publish 
+06:54:09 GET 200 /admin-app/admin/catalog-families 
+* Cerrar [0,0 1080x2400]
+  Equipos Lab [42,1786 881x78]
+* Cerrar [923,1768 115x115]
+  Versión 1 publicada [68,1897 283x43]
+  Capacidad [42,1995 996x54]
+  Una opción · 1 L, 2 L · obligatoria · filtro [42,2056 996x48]
+* Editar características [42,2180 996x126]
+  Editar características [339,2214 402x57]
+*F Capacidad [76,493 928x126]
+*F 1 L, 2 L [76,797 928x126]
+*F Característica (p. ej. Material) [76,1386 928x126]
+[salida 0]
