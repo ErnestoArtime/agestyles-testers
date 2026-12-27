@@ -1,0 +1,21 @@
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+detalle {"s":200,"d":{"id":"prodch_LAB17983597182171","status":"pending","changes":[{"label":"Nombre","before":"Blusa de algodón bordada nuevo","after":"Blusa de algodón bordada nuevo corto"},{"label":"Descripción","before":"Tela fresca.","after":"Tela fresca, lavar a mano."},{"label":"Fotos","photos_before":["http://10.0.2.2:8787/media/1798357960803-demo-moda-malecon-blusa-algodon.webp"],"photos_after":["http://10.0.2.2:8787/media/1798357960922-demo-moda-malecon-guayabera.webp"]}],"product":{"title":"Blusa de algodón bordada nuevo","description":"Tela fresca, lavar a mano.","photos":["http://10.0.2.2:8787/media/1798357960803-demo-moda-malecon-blusa-algodon.webp"],"variants":["S / Blanco","M / Blanco","L / Blanco","S / Azul","M / Azul","L / Azul"]}}}
+sin motivo 400 tienda 404
+aprobar {"s":200,"d":{"id":"prodch_LAB17983597182171","status":"confirmed"}}
+NO ENCONTRADO: Guayabera
+NO ENCONTRADO: Blusa
+Cambios no aprobados | Los cambios de «Vestido de lino nuevo» no se han aplicado. Motivo: Faltan fotos
+Cambios aprobados | Los cambios de «Blusa de algodón bordada nuevo corto» ya se ven en la Tienda.
+Stock bajo | «Pantalón chino · XL» tiene pocas unidades (2 unidades).
+Stock bajo | «Pantalón chino · L» tiene pocas unidades (3 unidades).
+Stock bajo | «Pantalón chino · M» tiene pocas unidades (3 unidades).
+Producto agotado | «Pantalón chino · S» se ha quedado sin unidades.
+
+[salida 0]
