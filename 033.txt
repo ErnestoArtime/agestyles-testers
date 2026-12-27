@@ -1,0 +1,25 @@
+  Resumen [136,170 797x71]
+  Nuevo pedido manual [136,170 797x71]
+launcher
+* Sun, Dec 27 [99,292 924x62]
+  Resumen [136,170 797x71]
+  Perfil de la tienda [136,170 797x71]
+tras atras: launcher
+* Sun, Dec 27 [99,292 924x62]
+NO ENCONTRADO: Inventario
+* Gmail [309,1479 210x272]
+* Photos [561,1479 210x272]
+* YouTube [813,1479 210x272]
+* Phone [76,1873 173x195]
+* Messages [328,1873 173x195]
+* Chrome [580,1873 173x195]
+* AgeStyles Negocio [832,1873 172x195]
+* Search [75,2125 929x165]
+* Google app [86,2144 126x126]
+* Voice search [741,2125 126x165]
+* Google Lens [867,2125 126x165]
+NO ENCONTRADO: Registrar alta de una unidad
+ms=4000 fallo=0
+NO ENCONTRADO: Productos
+ms=0 fallo=0
+[salida 0]
