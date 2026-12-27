@@ -1,0 +1,48 @@
+1
+DEMO-JUGUETERIA-PELOTA-1|11|0
+ms=0 fallo=503
+* Sí, registrar [117,1282 847x126]
+  Sí, registrar [431,1316 218x57]
+* Revisar [117,1434 847x126]
+  Revisar [469,1468 142x57]
+ms=3000 fallo=0
+* Confirmar pedido cobrado [82,2126 918x126]
+ms=0 fallo=0
+1
+DEMO-JUGUETERIA-PELOTA-1|11|0
+07:11:04 GET 200 /negocio/vendor/stock-locations?limit=50&fields=id,name 
+07:11:04 GET 200 /negocio/vendor/agestyles/sales-agents 
+07:11:04 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:11:04 GET 200 /negocio/vendor/agestyles/agent-sales?view=catalog 
+07:11:30 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+* Abrir menú de navegación [11,143 126x126]
+  Nuevo pedido manual [158,171 755x71]
+* Notificaciones, 7 sin leer [949,149 115x115]
+  7 [1027,164 17x39]
+*F Busca por nombre o SKU [189,286 771x7]
+* Añadir Bloques de construcción (120 piezas), quedan 5 [45,333 990x187]
+  Bloques de construcción (120 piezas) [239,355 476x101]
+  19,00 USD [745,401 170x51]
+  Quedan 5 · DEMO-JUGUETERIA-BLOQUES-1 [239,456 476x43]
+* Añadir Cuadernos escolares (paquete de 5) · Rayado, quedan 25 [45,520 990x187]
+  Cuadernos escolares (paquete de 5) · Rayado [239,542 497x101]
+  5,00 USD [766,588 149x51]
+  Quedan 25 · DEMO-JUGUETERIA-CUADERNOS-1 [239,643 497x43]
+* Añadir Cuadernos escolares (paquete de 5) · Cuadriculado, quedan 1 [45,707 990x234]
+  Cuadernos escolares (paquete de 5) · Cuadriculado [239,729 497x148]
+  5,00 USD [766,799 149x51]
+  Quedan 1 · DEMO-JUGUETERIA-CUADERNOS-2 [239,877 497x43]
+* Añadir Lápices de colores (24 unidades), quedan 14 [45,941 990x187]
+  Lápices de colores (24 unidades) [239,963 497x101]
+  6,00 USD [766,1009 149x51]
+  Quedan 14 · DEMO-JUGUETERIA-LAPICES-1 [239,1064 497x43]
+* Añadir Mochila escolar · Azul, quedan 2 [45,1128 990x169]
+  Mochila escolar · Azul [239,1165 476x54]
+  Quedan 2 · DEMO-JUGUETERIA-MOCHILA-1 [239,1219 476x43]
+  21,00 USD [745,1187 170x51]
+* Añadir Mochila escolar · Rosa, quedan 2 [45,1297 990x169]
+  Mochila escolar · Rosa [239,1334 476x54]
+  Quedan 2 · DEMO-JUGUETERIA-MOCHILA-2 [239,1388 476x43]
+  21,00 USD [745,1356 170x51]
+  Cobro [42,1505 996x61]
+[salida 0]
