@@ -1,0 +1,27 @@
+marca aún puesta en publicados: Perfume floral|published|{"brand": "Aroma Demo", "agestyles_demo": true, "agestyles_hidden_by_plan": {"at": "2026-12-27T11:50:22.593Z"}}
+Crema hidratante facial|published|{"brand": "Piel Demo", "agestyles_demo": true, "agestyles_hidden_by_plan": {"at": "2026-12-27T11:50:22.593Z"}}
+Labial mate de larga duración|published|{"brand": "Color Demo", "agestyles_demo": true, "agestyles_hidden_by_plan": {"at": "2026-12-27T11:50:22.593Z"}}
+Champú de coco|published|{"brand": "Piel Demo", "agestyles_demo": true, "agestyles_hidden_by_plan": {"at": "2026-12-27T11:50:22.593Z"}}
+la tienda lo pasa a borrador: 400 Invalid request: Unrecognized fields: 'status' published
+tras el repaso del plan (plan al día): Perfume floral|published
+  Administración de AgeStyles @205,141
+* Codificadores. Secciones de Administración @158,184
+  Codificadores @158,201
+* Notificaciones, 16 sin leer @949,157
+  Codificador @42,345
+* Categorías @42,345
+  Categorías @81,382
+*+ Tallas @321,345
+ + Tallas @360,382
+* Marcas @521,345
+  Marcas @560,382
+* Familias @743,345
+  Familias @782,382
+  Las tiendas eligen las tallas de estas listas al dar de alta un producto. Cada talla elegida es una variante. @42,502
+* Nuevo tipo de talla @42,630
+  Nuevo tipo de talla @160,664
+* Añadir los tipos habituales: Talla de calzado, Talla de pullover, Talla de camiseta, Talla de shorts, Talla de @42,782
+  Añadir 5 tipos habituales @91,816
+  Tipos de talla (0) @42,945
+  Todavía no hay tipos de talla. @44,1032
+[salida 0]
