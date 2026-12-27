@@ -1,0 +1,45 @@
+  This app can only access the photos you select @248,1013
+  Recent @0,1262
+* Photo taken on Dec 27, 2026, 11:59:31 AM @0,1409
+* Cancel @0,1104
+ + Photos @267,1115
+* Albums @540,1115
+  Albums @614,1152
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+* Cambiar imagen @79,1299
+  Cambiar imagen @385,1333
+  Título @79,1456
+*F Título @79,1518
+  Subtítulo (opcional) @79,1676
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+* Cambiar imagen @79,1299
+  Cambiar imagen @385,1333
+  Título @79,1456
+*F Título @79,1518
+  Subtítulo (opcional) @79,1676
+*F Subtítulo (opcional) @79,1738
+  ¿A dónde lleva? @78,1896
+  Destino del banner @79,1975
+*+ Sin enlace @79,1975
+  Sin enlace @118,2012
+* Categoría @352,1975
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+* Cambiar imagen @79,1299
+  Cambiar imagen @385,1333
+  Título @79,1456
+*F Título @79,1518
+  Subtítulo (opcional) @79,1676
+*F Subtítulo (opcional) @79,1738
+  ¿A dónde lleva? @78,1896
+  Destino del banner @79,1975
+*+ Sin enlace @79,1975
+12:00:20 GET 200 /admin-app/admin/agestyles/notifications?limit=1&offset=0 
+12:00:20 GET 200 /admin-app/admin/agestyles/notifications?limit=1&offset=0 
+12:00:21 POST 200 /admin-app/admin/uploads 
+[salida 0]
