@@ -1,0 +1,35 @@
+ms=0 fallo=503
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+  Imagen horizontal, al menos 1600 px de ancho. @171,1069
+* Subir imagen @79,1299
+  Subir imagen @415,1333
+  Título @79,1456
+*F Título @79,1518
+  Subtítulo (opcional) @79,1676
+*F Subtítulo (opcional) @79,1738
+ms=0 fallo=0
+  Administración de AgeStyles @205,141
+* Productos en revisión. Secciones de Administración @158,184
+  Productos en revisión @158,201
+* Notificaciones, 20 sin leer @949,157
+  Solicitudes (2) @42,382
+* Vestido de lino: ver qué cambia y decidir @45,470
+  Vestido de lino @260,502
+  Demo · Moda Malecón · Cambios · 27 dic 2026 @260,563
+* Rol R8ITU: ver qué cambia y decidir @45,692
+  Rol R8ITU @260,724
+  Demo · Moda Malecón · Producto nuevo · 27 dic 2026 @260,785
+* Cerrar @0,0
+  Vestido de lino @42,1430
+* Cerrar @923,1412
+  Demo · Moda Malecón · Cambios · 27 dic 2026 @42,1528
+  Fotos @42,1651
+  Vestido fresco de lino, corte midi. Producto de demostración. @42,1929
+  Variantes: S, M, L, XL @42,2057
+* Rechazar @42,2180
+  Rechazar @194,2214
+* Aprobar @556,2180
+  Aprobar @721,2214
+[salida 0]
