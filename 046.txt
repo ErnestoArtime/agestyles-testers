@@ -1,0 +1,9 @@
+{"agestyles_demo": true, "whatsapp_phone": "+5350000003", "agestyles_sales": {"mode": "catalog_whatsapp"}}
+12:07:22 GET 200 /store/agestyles/catalog?region_id=reg_01MAVK8GFT047SFF8PTJ9TWDSC&q=champu&sort=featured&offset=0&limit=24 
+12:07:41 GET 200 /store/agestyles/catalog?region_id=reg_01MAVK8GFT047SFF8PTJ9TWDSC&sort=featured&offset=0&limit=24 
+/store/agestyles/catalog 200 {"search":{"original":"champu","alternatives":[]},"products":[{"id":"prod_01MAVK8VEZ2WCYHFWCKFVATET9","title":"Champú de coco","handle":"demo-belleza-champu","thumbnail":"http://10.0.2.2:8787/media/1798370006655-demo-belleza-champu.webp","images":["http://10.0.2.2:8787/media/1798370006655-demo-belleza-champu.webp"],"created_at":"2026-12-27T11:13:16.256Z","categories":[{"id":"pcat_01MAVK8N6YGK06YM5T9EVDVP3R","name":"Belleza y cuidado personal"}],"colors":[],"sizes":[],"brand":"Piel Demo","variant
+/store/agestyles/storefront/catalog 404 {"message":"Route not available in the buyer lab"}
+947:12:08:22 GET 200 /store/agestyles/catalog?region_id=reg_01MAVK8GFT047SFF8PTJ9TWDSC&q=champu 
+948:12:08:22 GET 404 /store/agestyles/storefront/catalog?region_id=reg_01MAVK8GFT047SFF8PTJ9TWDSC&q=champu {"message":"Route not available in the buyer lab"}
+Night mode: no
+[salida 0]
