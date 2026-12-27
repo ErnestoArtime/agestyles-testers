@@ -1,0 +1,45 @@
+compradora entra como member 200
+aceptar con OTRO correo: 200 
+compradora invitada acepta: 500 An unknown error occurred. 1
+* Codificadores @32,1426
+  Codificadores @137,1460
+* Solicitudes de categoría @32,1552
+  Solicitudes de categoría @137,1586
+* Mantenimiento @32,1678
+  Mantenimiento @137,1712
+  Versión 1.6.0 @32,1835
+  A @84,2049
+  admin@lab.example @169,2025
+  Superadministrador · admin@lab.example @169,2084
+* Comprar en AgeStyles @32,2154
+  Comprar en AgeStyles @137,2181
+* Cerrar sesión @32,2264
+  Cerrar sesión @137,2291
+  Administración de AgeStyles @205,141
+* Mantenimiento. Secciones de Administración @158,184
+  Mantenimiento @158,201
+* Notificaciones, 15 sin leer @949,157
+  Estado @112,382
+  Abierta: la Tienda funciona con normalidad @139,507
+* Activar mantenimiento @82,598
+  Activar mantenimiento @131,632
+  Lo que ven los clientes @112,799
+  Título @82,924
+*F Estamos mejorando AgeStyles @82,990
+  Mensaje @82,1148
+*F La tienda vuelve en un rato. Gracias por tu paciencia. @82,1214
+  Volvemos (opcional) @82,1483
+*F hoy a las 18:00 @82,1549
+  Vista previa @82,1707
+  Estamos mejorando AgeStyles @175,1867
+  La tienda vuelve en un rato. Gracias por tu paciencia. @148,1959
+*! Guardar texto @82,2172
+  Guardar texto @411,2206
+* Cerrar el mensaje @0,0
+  ¿Cerrar la Tienda? @63,757
+  Nadie podrá comprar en ninguna tienda hasta que la vuelvas a abrir. Los pedidos ya hechos no cambian. @117,1084
+* Activar mantenimiento @117,1311
+  Activar mantenimiento @326,1345
+* Cancelar @117,1463
+  Cancelar @457,1497
+[salida 0]
