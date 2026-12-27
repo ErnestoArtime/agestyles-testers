@@ -1,0 +1,96 @@
+* Producto [612,1975 229x126]
+* Tienda [861,1975 140x126]
+* Página web [1073,1975 -72x126]
+* Aplicar [79,2133 234x126]
+* Cancelar [350,2171 147x51]
+NO ENCONTRADO: Añadir banner
+NO ENCONTRADO: Guardar banner
+NO ENCONTRADO: Guardar
+NO ENCONTRADO: Aceptar
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+* Cambiar imagen @79,1299
+  Cambiar imagen @385,1333
+  Título @79,1456
+*F Oferta lab @79,1518
+  Subtítulo (opcional) @79,1676
+*F Subtítulo (opcional) @79,1738
+  ¿A dónde lleva? @78,1896
+  Destino del banner @79,1975
+*+ Sin enlace @79,1975
+NO ENCONTRADO: Guardar portada
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+* Cambiar imagen @79,1299
+  Cambiar imagen @385,1333
+  Título @79,1456
+*F Oferta lab @79,1518
+  Subtítulo (opcional) @79,1676
+*F Subtítulo (opcional) @79,1738
+  ¿A dónde lleva? @78,1896
+  Destino del banner @79,1975
+*+ Sin enlace @79,1975
+  Sin enlace @118,2012
+* Categoría @352,1975
+12:00:21 POST 200 /admin-app/admin/uploads 
+12:01:20 GET 200 /admin-app/admin/agestyles/notifications?limit=1&offset=0 
+NO ENCONTRADO: Productos en revisión
+  Administración de AgeStyles @205,141
+* Portada de la Tienda. Secciones de Administración @158,184
+  Portada de la Tienda @158,201
+* Notificaciones, 20 sin leer @949,157
+*! Subir @82,303
+* Bajar @213,303
+* Quitar @345,303
+  Altavoz portátil resistente al agua @239,446
+* Subir @82,568
+* Bajar @213,568
+* Quitar @345,568
+  Auriculares inalámbricos Bluetooth @239,783
+* Subir @82,905
+*! Bajar @213,905
+* Quitar @345,905
+*F Filtrar la lista de productos @81,1094
+  Pulsa un producto para destacarlo (27 disponibles). @81,1236
+* Destacar Batidora de vaso 1,5 L @82,1300
+  Batidora de vaso 1,5 L @236,1350
+* Destacar Bloques de construcción (120 piezas) @82,1473
+  Bloques de construcción (120 piezas) @236,1523
+* Destacar Blusa de algodón bordada @82,1647
+  Blusa de algodón bordada @236,1697
+* Destacar Café molido de Sierra Maestra @82,1820
+  Café molido de Sierra Maestra @236,1870
+NO ENCONTRADO: Vestido de lino
+  Administración de AgeStyles @205,141
+* Portada de la Tienda. Secciones de Administración @158,184
+  Portada de la Tienda @158,201
+* Notificaciones, 20 sin leer @949,157
+*! Subir @82,303
+* Bajar @213,303
+* Quitar @345,303
+  Altavoz portátil resistente al agua @239,446
+* Subir @82,568
+* Bajar @213,568
+* Quitar @345,568
+  Auriculares inalámbricos Bluetooth @239,783
+* Subir @82,905
+*! Bajar @213,905
+* Quitar @345,905
+*F Filtrar la lista de productos @81,1094
+  Pulsa un producto para destacarlo (27 disponibles). @81,1236
+* Destacar Batidora de vaso 1,5 L @82,1300
+  Batidora de vaso 1,5 L @236,1350
+* Destacar Bloques de construcción (120 piezas) @82,1473
+  Bloques de construcción (120 piezas) @236,1523
+* Destacar Blusa de algodón bordada @82,1647
+  Blusa de algodón bordada @236,1697
+* Destacar Café molido de Sierra Maestra @82,1820
+  Café molido de Sierra Maestra @236,1870
+* Destacar Cargador rápido USB-C 33 W @82,1993
+  Cargador rápido USB-C 33 W @236,2043
+* Destacar Champú de coco @82,2166
+  Champú de coco @236,2216
+* Destacar Crema hidratante facial @82,2340
+[salida 0]
