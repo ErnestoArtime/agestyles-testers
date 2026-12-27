@@ -1,0 +1,18 @@
+{"options":{"changed":5,"skipped":[],"total":5,"calculated":5,"fixed":0}}
+*F — [658,1968 342x126]
+  Playa [82,1851 545x54]
+*F 5 [658,1815 342x126]
+  Plaza de la Revolución [82,2004 545x54]
+*F 2,5 [658,1968 342x126]
+06:53:56 POST 200 /negocio/vendor/agestyles/delivery 
+  Playa [82,1516 545x54]
+*F 5 [658,1480 342x126]
+  Plaza de la Revolución [82,1669 545x54]
+*F 2,5 [658,1633 342x126]
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 1 de 3: Entrega [0,275 1080x159]
+  1 [122,330 20x47]
+  Entrega [155,328 128x51]
+  2 [477,330 20x47]
+[salida 0]
