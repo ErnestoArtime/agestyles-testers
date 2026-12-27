@@ -1,0 +1,9 @@
+OK api
+
+Success
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 1691 ms
+[salida 0]
