@@ -1,0 +1,48 @@
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  Permisos actualizados para Nadia Nueva. @152,364
+  Miembros · 7 @42,476
+* Invitar @801,454
+  Invitar @895,486
+  Invitaciones sin aceptar · 4 @42,601
+  cad@lab.example · Solo lectura · caducada: invítale otra vez @42,682
+  intrusa-1798371824396@lab.example · Solo lectura @42,865
+  nuevo1@lab.example · Gestor de pedidos @42,1006
+  colado-244pau4y85e@lab.example · Administración @42,1146
+*F Nombre, correo o rol @152,1320
+*! MD, Marta Demo Moda, agestylesdevelop+demo-moda-malecon@gmail.com, Propietario @84,1523
+  Marta Demo Moda @215,1523
+* Cerrar el mensaje @0,0
+  ¿Quitar a Nadia Nueva del equipo? @63,786
+  Perderá el acceso a Demo · Moda Malecón desde ahora. @117,1113
+* Quitar del equipo @117,1282
+  Quitar del equipo @379,1316
+* Cancelar @117,1434
+  Cancelar @457,1468
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  Se revocó el acceso de Nadia Nueva. @152,364
+  Miembros · 6 @42,476
+* Invitar @801,454
+  Invitar @895,486
+* Cerrar @0,0
+  Eliminar Tienda Zoila @42,1559
+* Cerrar @923,1541
+  Se borra la tienda y su equipo pierde el acceso. Sus 0 ofertas dejan de venderse y sus productos propios queda @84,1709
+  Escribe «Tienda Zoila» para confirmar. @84,1890
+*F Tienda Zoila @84,1964
+* Cancelar @84,2127
+  Cancelar @133,2161
+*! Eliminar definitivamente @377,2127
+  Eliminar definitivamente @426,2161
+  Administración de AgeStyles @205,141
+* Tiendas del marketplace. Secciones de Administración @158,184
+  Tiendas del marketplace @158,201
+* Notificaciones, 22 sin leer @949,157
+  Tienda Tienda Zoila eliminada. @42,345
+*F Buscar tienda @149,434
+*+ Todas · 6 @42,577
+  Todas · 6 @81,614
+* Abiertas · 5 @294,577
+  Abiertas · 5 @333,614
+[salida 0]
