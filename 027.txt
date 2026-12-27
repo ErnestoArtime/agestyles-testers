@@ -1,0 +1,13 @@
+*F playa [74,359 933x122]
+NO ENCONTRADO: Continuar
+* (sin nombre) [0,0 1080x2400]
+  Elige un municipio [100,241 765x67]
+* Cerrar [865,217 115x116]
+*F playa51234567 [74,359 933x122]
+  No hay coincidencias. [74,501 933x135]
+06:54:41 GET 200 /store/agestyles/maintenance 
+06:54:41 GET 200 /store/agestyles/maintenance 
+06:55:13 POST 200 /store/agestyles/delivery-location 
+06:55:40 GET 200 /store/agestyles/maintenance 
+06:56:40 GET 200 /store/agestyles/maintenance 
+[salida 0]
