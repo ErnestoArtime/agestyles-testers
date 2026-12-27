@@ -1,0 +1,92 @@
+1457:[31merror[39m:   Key user_id already exists in app metadata
+1459:  message: 'Key user_id already exists in app metadata',
+1461:  stack: 'Error: Key user_id already exists in app metadata\n' +
+1480:[31merror[39m:   Key user_id already exists in app metadata
+1482:  message: 'Key user_id already exists in app metadata',
+1484:  stack: 'Error: Key user_id already exists in app metadata\n' +
+commission_rule
+commission_rate
+commission_rate_value
+commission_line
+agestyles_order_quote
+agestyles_catalog_family
+agestyles_catalog_family_version
+agestyles_inventory_movement
+agestyles_manual_payment
+agestyles_sales_agent
+agestyles_supplier
+agestyles_purchase
+agestyles_commission_rule
+agestyles_commission_entry
+agestyles_commission_withdrawal
+agestyles_agent_sale
+agestyles_ai_request
+agestyles_notification_delivery
+agestyles_category_request
+agestyles_event_outbox
+agestyles_store_application
+agestyles_device_token
+agestyles_notification
+agestyles_notification_preference
+agestyles_store_follow
+agestyles_restock_request
+agestyles_restock_watch
+agestyles_product_event
+prodch_01MAVKHZ7G0GMEK368M67C3H42|pending|f|f|Vestido de lino|Vestido fresco de lino, corte midi. Producto de demostración.
+prodch_01MAVMB5SGAG3KEGWW7TH4CRVR|canceled|t|t|Guayabera clásica|cambio approve,reject
+
+## escritura con token de admin quitado
+quitar 200 
+suspende bodega: 200  suspended reactiva: 200 
+se vuelve a dar a otra persona suya: 200   (revertido: 200 )
+exp del token h: 24
+identidad {"user_id": null, "customer_id": "cus_01MAVMCDQQZQHMFK03AQKC9N9F"} user_01MAVK87C6393Y2BNT08Z47G62|admin@lab.example|
+user_01MAVMAP06W89CTKSB3B6YVPKM|admin2@lab.example|2026-12-27 11:31:44.887+00
+user_01MAVMCDRJRSS9SNY2ABM6K07A|admin3@lab.example|2026-12-27 11:32:41.97+00
+user_01MAVMCDZJRWXM9YF39HSV8KBD|ana-1798371161458@lab.example|2026-12-27 11:32:42.128+00
+
+## devolución completa y comisión
+entrega [ 201, 200, 200, 200 ] stock [{"fisico":6,"reservado":2},{"fisico":4,"reservado":0}]
+dos admin a la vez, 2 uds cada uno [ '400 Cantidad no disponible. Actualiza el pedido.', '200 ' ] stock {"fisico":6,"reservado":0} historial [{"id":"return_01MAVMCSQEZNHF0T39ERCPXNSM","status":"received","reason":"Defecto","quantity":2}]
+comisión antes/después/tras devolver [0,5.12,5.12]
+tienda ve {"id":"order_01MAVMCF1C08NZB9PWE2SJSVCH","total":3,"status":"pending","summary":{"paid_total":0,"raw_paid_total":{"value":"0","precision":20},"refunded_total":0,"accounting_total":3,"credit_line_total":0,"transaction_total":0,"pending_difference":3,"raw_refunded_total":{"value":"0","precision":20},"current_order_total":3,"original_order_total":67,"raw_accounting_total":{"value":"3","precision":20},"raw_credit_line_total":{"value":"0","precision":20},"raw_transaction_total":{"value":"0","precisio {"order_payments":[{"order_id":"order_01MAVMCF1C08NZB9PWE2SJSVCH","status":"verified"}]}
+comprador ve {"message":"Route not available in the buyer lab"} {"tracking":{"order_id":"order_01MAVMCF1C08NZB9PWE2SJSVCH","status":"delivered","lines":[{"line_item_id":"ordli_01MAVMCF1CMVDMHAWY5EJM61T0","title":"Vestido de lino","quantity":2,"preparing_quantity":0,"ready_quantity":0,"shipped_quantity":2,"delivered_quantity":2,"status":"delivered","shipments":[{"fulfillment_id":"ful_01MAVMCSB5F2MCW9K5G1M5W6SX","quantity":2,"shipped_at":"2026-12-27T11:32:53.917Z","delivered_at":"2026-12-27T11:32:53.987Z","tracking":[]}]}]}}
+ID order_01MAVMCF1C08NZB9PWE2SJSVCH
+
+## suspender: lo que queda abierto
+suspender x2 a la vez [ '200 ', '200 ' ]
+  dueña sellers 200  ["suspended"]
+  dueña pedidos 403 This seller account is suspended 
+  dueña edita perfil 403 This seller account is suspended 
+  dueña crea producto 403 This seller account is suspended 
+  dueña me 403 This seller account is suspended 
+  comprador ve su pedido 404 Route not available in the buyer lab 
+  comprador envía pago 201  
+  info pública 200  {"seller_id":null,"info":null,"template":null}
+  ofertas 200  n=0
+  directorio 200  aparece=false
+  producto suelto 200  {"product":{"id":"prod_01MAVK7VVXJ5E8NJMKPBZYZMDV","title":"Crema hidratante facial","subtitle":null,"status":"published
+  seguir 404 Tienda no encontrada. 
+  añadir al carrito 400 Offer offer_01MAVK7VYHE2AG4SWTR0Q9SSPC is not available: its seller is not accepting orders 
+carrito de antes, comprar:
+  envíos 200  {"shipping_options":{"sel_01MAVK7VS95YMDS7QB8T24R2J5":[{"id":"so_01MAVK7VV0PSHRJZ9ESQ5YH9CF","name":"Recogida en tienda","price_type":"flat","service_zone_id":"serzo_01MAVK7VTE0FY7R37JBJGEQ31C","shipp
+  completar 400 Some cart items belong to sellers that are not accepting orders: cali_01MAVMD0KN5D7WPTJ5WMT0KKKJ invalid_data ""
+administración avanza un pedido de tienda suspendida 201 
+
+REACTIVAR 200  CERRAR 400 Cannot terminate an open seller. Suspend or close first.
+  dueña sellers 200  ["open"]
+  dueña pedidos 200  
+  dueña edita perfil 200  
+  dueña crea producto 201  
+  dueña me 200  
+  comprador ve su pedido 404 Route not available in the buyer lab 
+  comprador envía pago 422 Order order_01MAVMD09WBW8DKYB4D5W0A1SG already has a pending or verified payment proof. 
+  info pública 200  {"seller_id":null,"info":null,"template":{"structure":"vitrina","accent":"azul","card":"vertical","header":"izquierda"}}
+  ofertas 200  n=5
+  directorio 200  aparece=true
+  producto suelto 200  {"product":{"id":"prod_01MAVK7VVXJ5E8NJMKPBZYZMDV","title":"Crema hidratante facial","subtitle":null,"status":"published
+  seguir 200  
+  añadir al carrito 200  
+REABRIR 400 Only terminated sellers can be unterminated open
+borrar 400 Tiene 1 pedido: si se elimina se pierde su historial. Ciérrala definitivamente.
+[salida 0]
