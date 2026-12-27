@@ -1,0 +1,4 @@
+tel atras; sleep 2; tel ui | sed -n 1,3p
+adb shell "am start -a android.intent.action.VIEW -d 'agestyles-business-lab://aceptar-equipo?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Im1lbWludl9kZTFiNzY5OS03ZDg5LTQ5NTAtYTQ5OS0zNjlhZGEzYjdkZjkiLCJlbWFpbCI6InlhbmV0QGxhYi5leGFtcGxlIiwic2VsbGVyX25hbWUiOiJEZW1vIMK3IE1vZGEgTWFsZWPDs24iLCJleGlzdGluZ19tZW1iZXIiOnRydWUsImlhdCI6MTc5ODM3MTg3NSwiZXhwIjoxNzk4OTc2Njc1LCJqdGkiOiI2YjRmMzVlMS1mYmU2LTQ1ODUtOGZhMy03MTFiY2Q3MjU1MDUifQ.-RNEEZVeNsXf7e0Phd-etjPh5371GSDrc7j2XDIwW4c'" ; sleep 5
+tel campo 0 Yanet; bash $T/kb.sh; tel campo 1 Perez; bash $T/kb.sh; tel campo 2 yanet@lab.example; bash $T/kb.sh; tel campo 3 cortaClave-2026; bash $T/kb.sh; tel tap "Entrar al equipo"; sleep 9; tel foto a1; tel ui; tel abre negocio; tel ui | head -30; tel foto a2
+hoja a.jpg a1.jpg a2.jpg
