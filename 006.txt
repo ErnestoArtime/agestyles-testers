@@ -1,0 +1,7 @@
+ana-1798358278316@lab.example [200,{"orders":[{"id":"order_01MAV83ACABR46DZBFQ56BACPS","status":"delivered"},{"id":"order_01MAV83ACAKQW2PNVXHZC1Z23J","status":"not_fulfilled"}]}] 401
+[["Mochila escolar",21,null,[],["Azul","Rosa"]],["Lápices de colores (24 unidades)",6,null,[],[]],["Cuadernos escolares (paquete de 5)",5,null,[],[]],["Pelota de fútbol talla 5",14,null,[],[]],["Bloques de construcción (120 piezas)",19,null,[],[]],["Protector solar FPS 50",16,null,[],[]],["Labial mate de larga duración",9,null,[],[]],["Champú de coco",7,null,[],[]],["Perfume floral",30,true,[],[]],["Crema hidratante facial",14,null,[],[]],["Miel de abeja natural",6,null,[],[]],["Galletas de soda (paquete familiar)",2.5,null,[],[]],["Ron añejo 7 años",22,null,[],[]],["Café molido de Sierra Maestra",4.5,true,[],[]],["Sombrero de yarey",15,null,[],[]],["Pantalón chino",27,null,["M","L","XL"],[]],["Guayabera clásica",40,null,["S","M","L","XL"],[]],["Blusa de algodón bordada",18,null,["S","M","L"],["Blanco","Azul"]],["Vestido de lino",32,null,["S","M","L"],[]],["Batidora de vaso 1,5 L",45,null,[],[]],["Funda antigolpes para móvil",6,true,[],[]],["Cargador rápido USB-C 33 W",12,null,[],[]],["Altavoz portátil resistente al agua",28,null,[],[]],["Auriculares inalámbricos Bluetooth",35,null,[],["Negro","Blanco"]]]
+[["Demo · ElectroHogar Habana",true,true],["Demo · Moda Malecón",true,true],["Demo · Bodega La Esquina",true,true],["Demo · Belleza Vedado",true,true],["Demo · Juguetería Arcoíris",true,true]]
+
+ms=0 fallo=503
+ms=0 fallo=0
+[salida 0]
