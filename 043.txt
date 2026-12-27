@@ -1,0 +1,20 @@
+UPDATE 1
+200 {"mode":"catalog_whatsapp","handle":"demo-belleza","has_whatsapp":true,"can_edit":true}
+* Agregar Champú de coco al carrito [56,1733 320x116]
+  Agregar [178,1767 127x47]
+  Welcome to Chrome [0,994 1080x73]
+* Add account to device [63,1904 954x126]
+* Use without an account [63,2030 954x126]
+  By continuing, you agree to the Terms of Service. To help improve the app, Chrome sends usage and crash data t [63,2188 954x86]
+* Cerrar [0,0 1080x2400]
+* Cerrar [923,300 115x115]
+  Cantidad de Mochila escolar [269,624 257x100]
+* Reducir cantidad de mochila escolar [272,627 95x94]
+  2 [366,643 63x61]
+* Aumentar cantidad de mochila escolar [429,627 94x94]
+--
+  Subtotal [42,1688 137x51]
+  42,00 USD [867,1688 171x51]
+  Total [73,1792 89x54]
+  42,00 USD [777,1785 229x67]
+[salida 0]
