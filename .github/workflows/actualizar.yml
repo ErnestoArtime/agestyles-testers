@@ -3,7 +3,7 @@ name: Actualización de APK
 on:
   push:
     branches: [main]
-    paths: [agestyles/actualizar.env]
+    paths: [agestyles/actualizar.env, agestyles/actualizar.sh]
 permissions:
   contents: write
 jobs:
