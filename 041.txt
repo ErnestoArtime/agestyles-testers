@@ -1,0 +1,94 @@
+200 
+  Nuevo pedido manual @158,171
+  Tu rol no permite hacer esta operación. @165,394
+* Recargar datos @87,478
+  Recargar datos @395,512
+* Volver @42,680
+  Volver @105,712
+  Pedido a nombre de @42,833
+*+ A mi nombre @82,958
+  A mi nombre @121,992
+  Almacén · Sin seleccionar @81,1094
+  Productos @42,1220
+*F Busca por nombre o SKU @189,1349
+  No quedan más productos con existencias en este almacén. @81,1481
+  Cobro @42,1600
+*+ Efectivo @82,1725
+  Efectivo @121,1759
+  Comisiones @158,171
+  Mi saldo @112,365
+  Disponible @82,490
+  Saldo @398,490
+  Solicitado @715,490
+  0,00 USD @82,538
+* Registrar venta @82,613
+  Registrar venta @430,647
+  Tu código de gestor @116,794
+  CLARA26 @116,837
+  Las compras online con tu código suman comisión cuando se confirma el pago. @116,915
+* Compartir enlace @471,870
+  Compartir enlace @589,904
+  Retirar en efectivo (USD) @81,1137
+*F 0,00 @82,1206
+* Solicitar @813,1211
+  Solicitar @839,1243
+  Mis ventas @112,1407
+  No hay ventas para mostrar. @44,1494
+  Mis retiros @42,1650
+  Resumen @158,171
+  Tienda Zoila @94,380
+  Propietario · @tienda-zoila-01mavp5vs7tb9qvd0hzt05t3hy @94,485
+* Pedidos, 0 @58,626
+  Pedidos @181,668
+* Productos, 0 @379,626
+  Productos @486,668
+* Inventario, 0 @701,626
+  Inventario @810,668
+  No hay avisos urgentes para esta tienda. @154,955
+  Accesos rápidos @42,1081
+* Análisis de ventas @45,1169
+  Análisis de ventas @171,1218
+* Movimientos de inventario @45,1321
+  Movimientos de inventario @171,1370
+* Equipo y permisos @45,1473
+  Equipo y permisos @171,1522
+*+ Resumen @0,2188
+  Resumen @51,2274
+* Productos @216,2188
+  Productos @262,2274
+* Inventario @432,2188
+  Inventario @479,2274
+* Pedidos @648,2188
+  Pedidos @707,2274
+  Mi plan @158,171
+* Notificaciones, 14 sin leer @949,149
+  Tu plan @112,365
+  Pro @81,489
+  Lab @81,594
+  10 USD al mes @81,668
+  Vigente hasta el 1 jun 2027. @81,748
+  El catálogo, los pedidos, el inventario, la información de la tienda, el equipo y compartir tu tienda están si @81,822
+  Pagar mi plan @112,1042
+  Plan @81,1166
+  Plan a pagar @82,1247
+*+ Mini @82,1247
+  Mini @121,1284
+* Pro @255,1247
+  Pro @294,1284
+  Lab @81,1399
+  Periodo @81,1473
+*+ Mensual @82,1554
+  Mensual @121,1591
+* Anual (2 meses gratis) @325,1554
+  Anual (2 meses gratis) @364,1591
+  Moneda @81,1706
+*+ CUP @82,1786
+  CUP @121,1823
+* USD @254,1786
+  USD @293,1823
+  4.850 CUP · tasa 970 CUP por USD @81,1938
+  Transfermovil @81,2035
+  Referencia del pago @82,2118
+*F Número de la transferencia @82,2187
+  Nota (opcional) @82,2340
+[salida 0]
