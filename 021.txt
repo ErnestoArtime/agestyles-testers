@@ -1,0 +1,6 @@
+NO ENCONTRADO: Add
+NO ENCONTRADO: Done
+  Confirma con esta tienda cómo pagar. Después, adjunta aquí el comprobante del importe indicado. [81,316 918x94]
+  Escribe la referencia que te dio el banco o la tienda. [81,1506 918x11]
+200 {"order_payments":[{"order_id":"order_01MAVMCPA0QD9E7CFTGBKVPXHF","status":"pending"}]}
+[salida 0]
