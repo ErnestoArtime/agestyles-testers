@@ -1,0 +1,70 @@
+# Tienda y Negocio en un emulador contra una API propia con tiendas ficticias. Nada llega a producción.
+name: Laboratorio de las apps
+on:
+  push:
+    branches: [main]
+    paths: [agestyles/lab.txt]
+permissions:
+  contents: write
+concurrency: { group: laboratorio, cancel-in-progress: true }
+jobs:
+  apk:
+    strategy: { matrix: { app: [buyer, business] } }
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: echo "ref=$(cat agestyles/lab.txt)" >> "$GITHUB_ENV"
+      - id: c
+        uses: actions/cache@v4
+        with: { path: "${{ matrix.app }}.apk", key: "lab-${{ matrix.app }}-${{ env.ref }}-${{ hashFiles('agestyles/lab/apk.sh') }}" }
+      - if: steps.c.outputs.cache-hit != 'true'
+        uses: actions/checkout@v4
+        with: { repository: ErnestoArtime/monorepo-agestyles, ref: "${{ env.ref }}", path: src, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24.18.0 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          npm install -g --silent pnpm@10.34.9
+          (cd src && pnpm install --frozen-lockfile --prod=false --filter @agestyles/${{ matrix.app }}-app... --filter monorepo-agestyles)
+          bash agestyles/lab/apk.sh ${{ matrix.app }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ matrix.app }}", path: "${{ matrix.app }}.apk", retention-days: 3 }
+  lab:
+    needs: apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "ref=$(cat agestyles/lab.txt)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with: { repository: ErnestoArtime/monorepo-agestyles, ref: "${{ env.ref }}", path: src, persist-credentials: false }
+      - uses: actions/download-artifact@v4
+        with: { merge-multiple: true }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24.18.0 }
+      - run: |
+          pip install -q pillow; npm install -g --silent pnpm@10.34.9
+          (cd src && pnpm install --frozen-lockfile --prod=false --filter @agestyles/commerce-api... --filter monorepo-agestyles)
+      - name: API de laboratorio
+        run: bash agestyles/lab/api.sh
+      - name: Sin salida a los servicios reales desde el teléfono
+        run: |
+          sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq dnsmasq dnsutils >/dev/null; }
+          printf 'listen-address=127.0.0.1\nbind-interfaces\nno-resolv\nserver=8.8.8.8\naddress=/eav-labs.com/0.0.0.0\naddress=/eav-labs.com/::\n' | sudo tee /etc/dnsmasq.d/lab.conf >/dev/null
+          sudo systemctl restart dnsmasq; test "$(dig +short A agestyles-api.eav-labs.com @127.0.0.1)" = 0.0.0.0
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -dns-server 127.0.0.1
+          script: bash agestyles/lab/mando.sh
