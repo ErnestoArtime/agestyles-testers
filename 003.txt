@@ -1,0 +1,81 @@
+/home/runner/work/_temp/salida/003
+000.txt
+001
+001.txt
+002
+002.txt
+003
+003.txt
+* Abrir menú de navegación [53,143 115x116]
+  AgeStyles [168,168 870x65]
+  AgeStyles [262,168 192x65]
+*F lapices [149,324 496x107]
+* Borrar búsqueda [665,354 47x47]
+* Filtros [778,317 260x121]
+  Filtros [885,350 113x54]
+  Categorías [42,511 1038x126]
+*+ Todos los productos [42,511 417x126]
+  Todos los productos [81,548 338x51]
+* Alimentos y bebidas [480,511 412x126]
+  Alimentos y bebidas [519,548 333x51]
+* Audio [913,511 167x126]
+  Audio [952,548 95x51]
+  Resultados del catálogo [42,719 569x142]
+  1 producto [42,866 569x43]
+* Ordenar por: Recomendados [643,756 395x116]
+  Recomendados [682,788 259x51]
+* Lápices de colores (24 unidades), 6,00 USD [38,971 485x730]
+* Guardar Lápices de colores (24 unidades) en favoritos [398,992 105x105]
+  Lápices de colores (24 unidades) [56,1472 449x100]
+  Demo · Juguetería Arcoíris [98,1588 379x43]
+  6,00 USD [56,1646 449x54]
+* Agregar Lápices de colores (24 unidades) al carrito [56,1724 320x115]
+  Agregar [178,1758 127x47]
+* Compartir Lápices de colores (24 unidades) [390,1724 116x115]
+*+ Catálogo [8,2181 254x135]
+ + Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+* Cuenta [818,2181 254x135]
+  Cuenta [894,2267 102x43]
+* Abrir menú de navegación | AgeStyles | *F zapatiya | * Borrar búsqueda | * Filtros | Categorías | *+ Todos los productos | * Alimentos y bebidas | * Audio | Resultados del catálogo | 0 productos | * Ordenar por: Recomendados | Recomendados | No encontramos resultados para «zapatiya» | * Ayúdame a buscar en todas las tiendas | Explora otras categorías | * Belleza y cuidado personal | * Papelería | * Juguetes | * Quitar la búsqueda | *+ Catálogo | * Carrito | * Favoritos | * Cuenta | 
+* Abrir menú de navegación | AgeStyles | *F mochla | * Borrar búsqueda | * Filtros | Categorías | *+ Todos los productos | * Alimentos y bebidas | * Audio | Resultados para «Mochila» | * Buscar «mochla» sin corregir | Resultados del catálogo | 1 producto | * Ordenar por: Recomendados | Recomendados | * Mochila escolar, 21,00 USD | * Guardar Mochila escolar en favoritos | Mochila escolar | Demo · Juguetería Arcoíris | 21,00 USD | * Agregar Mochila escolar al carrito | Agregar | * Compartir Mochila escolar | *+ Catálogo | * Carrito | * Favoritos | * Cuenta | 
+* Abrir menú de navegación | AgeStyles | *F xyzqw | * Borrar búsqueda | * Filtros | Categorías | *+ Todos los productos | * Alimentos y bebidas | * Audio | Resultados del catálogo | 0 productos | * Ordenar por: Recomendados | Recomendados | No encontramos resultados para «xyzqw» | * Ayúdame a buscar en todas las tiendas | Explora otras categorías | * Belleza y cuidado personal | * Papelería | * Juguetes | * Quitar la búsqueda | *+ Catálogo | * Carrito | * Favoritos | * Cuenta | 
+Cargador rápido USB-C 33 W|demo-electrohogar-cargador-rapido
+Funda antigolpes para móvil|demo-electrohogar-funda-movil
+Batidora de vaso 1,5 L|demo-electrohogar-batidora
+Olla arrocera eléctrica|demo-electrohogar-olla-arrocera
+Vestido de lino|demo-moda-malecon-vestido-lino
+Guayabera clásica|demo-moda-malecon-guayabera
+Pantalón chino|demo-moda-malecon-pantalon-chino
+Sombrero de yarey|demo-moda-malecon-sombrero-yarey
+Café molido de Sierra Maestra|demo-bodega-cafe-molido
+Ron añejo 7 años|demo-bodega-ron-anejo
+Aceite de girasol 1 L|demo-bodega-aceite
+Miel de abeja natural|demo-bodega-miel
+Crema hidratante facial|demo-belleza-crema-hidratante
+Perfume floral|demo-belleza-perfume
+Blusa de algodón bordada|demo-moda-malecon-blusa-algodon
+Labial mate de larga duración|demo-belleza-labial
+Protector solar FPS 50|demo-belleza-protector-solar
+Bloques de construcción (120 piezas)|demo-jugueteria-bloques
+Muñeca de trapo artesanal|demo-jugueteria-muneca
+Cuadernos escolares (paquete de 5)|demo-jugueteria-cuadernos
+Lápices de colores (24 unidades)|demo-jugueteria-lapices
+Auriculares inalámbricos Bluetooth|demo-electrohogar-auriculares-bt
+Altavoz portátil resistente al agua|demo-electrohogar-altavoz-portatil
+Galletas de soda (paquete familiar)|demo-bodega-galletas
+Champú de coco|demo-belleza-champu
+Pelota de fútbol talla 5|demo-jugueteria-pelota
+Mochila escolar|demo-jugueteria-mochila
+ERROR:  column "display_name" does not exist
+LINE 1: select display_name,amount,currency_code,count(*) from produ...
+               ^
+Demo · ElectroHogar Habana|demo-electrohogar||open
+Demo · Belleza Vedado|demo-belleza||open
+Demo · Bodega La Esquina|demo-bodega|https://media.lab.invalid/1798352396271-demo-bodega-cafe-molido.webp|open
+Demo · Juguetería Arcoíris|demo-jugueteria|https://media.lab.invalid/1798352398488-demo-jugueteria-mochila.webp|open
+Demo · Moda Malecón|demo-moda-malecon|https://media.lab.invalid/1798352395513-demo-moda-malecon-vestido-lino.webp|open
+[salida 0]
