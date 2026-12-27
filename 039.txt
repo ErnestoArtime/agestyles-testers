@@ -1,0 +1,18 @@
+* Navigate up | Finalizar compra | Paso 1 de 3: Entrega | 1 | Entrega | 2 | Envío | 3 | Pago | Tu pedido | 1 × Sombrero de yarey | 13,50 USD | * Ver los 3 productos | Subtotal | 86,00 USD | Descuento | -7,90 USD | Por confirmar | Información de contacto | *F pepe@lab.example | Dirección de envío | *F Pepe | *F Invitado | *F San Rafael 5 | Sin coincidencias. Puedes marcar el punto. | Municipio de La Habana | * Continuar | 
+* Navigate up | Finalizar compra | Paso 2 de 3: Envío | Entrega | 2 | Envío | 3 | Pago | Tu pedido | 1 × Sombrero de yarey | 13,50 USD | * Ver los 3 productos | Subtotal | 86,00 USD | Descuento | -7,90 USD | Por confirmar | Entrega por tienda | Demo · Moda Malecón | * Recogida en tienda, Gratis | Recogida en tienda | Gratis | * Entrega a domicilio, 3,00 USD | Entrega a domicilio | 3,00 USD | Demo · Belleza Vedado | * Atrás | *! Ir al pago | 
+* Recogida en tienda, Gratis [42,1436 996x208]
+  Recogida en tienda [87,1481 908x57]
+* Entrega a domicilio, 3,00 USD [42,1676 996x208]
+  Entrega a domicilio [87,1721 908x57]
+* Recogida en tienda, Gratis [42,1998 996x147]
+  Recogida en tienda [87,2043 908x57]
+* Recogida en tienda, Gratis [42,1063 996x208]
+*+ Entrega a domicilio, 3,00 USD [42,1303 996x208]
+* Recogida en tienda, Gratis [42,1625 996x207]
+* Entrega a domicilio, 3,00 USD [42,1865 996x208]
+NO ENCONTRADO: Recogida en tienda
+* Recogida en tienda, Gratis [42,1063 996x208]
+*+ Entrega a domicilio, 3,00 USD [42,1303 996x208]
+* Recogida en tienda, Gratis [42,1625 996x207]
+* Entrega a domicilio, 3,00 USD [42,1865 996x208]
+[salida 0]
