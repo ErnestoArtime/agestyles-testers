@@ -1,0 +1,30 @@
+  Precio por municipio [42,303 996x20]
+  Precio de la entrega a cada municipio, en USD. Déjalo vacío si no se entrega allí. [82,518 918x96]
+  Pon el precio de al menos un municipio. [165,411 828x53]
+* Recargar datos [87,495 906x126]
+  Recargar datos [395,529 289x57]
+* Cerrar el mensaje [0,0 1080x2400]
+  ¿Aplicar estas reglas a todas las tiendas? [63,723 954x954]
+  ¿Aplicar estas reglas a todas las tiendas? [117,960 847x138]
+  Todas las entregas a domicilio pasarán a calcularse con ellas. Las opciones de recogida no cambian. [117,1119 847x174]
+* Aplicar reglas [117,1346 847x126]
+  Aplicar reglas [409,1380 262x57]
+*F — [658,1338 342x126]
+* Guardar [42,1534 252x126]
+  Guardar [91,1568 152x57]
+  Entregas de las tiendas [112,1728 926x61]
+  5 de 5 entregas a domicilio usan estas reglas. [81,1852 918x54]
+  Para que el modo elegido se use, las entregas a domicilio de las tiendas deben aplicarse a estas reglas. Tambi [81,1938 918x240]
+* Volver a precios fijos [82,2210 496x126]
+  Volver a precios fijos [131,2244 396x57]
+envio: [["Recogida en tienda",0,"flat",false],["Entrega a domicilio",5,"calculated",false]] total envío 5 
+07:22:17 GET 200 /admin-app/admin/agestyles/delivery 
+07:22:18 GET 200 /admin-app/admin/agestyles/delivery 
+07:22:20 GET 200 /admin-app/admin/agestyles/delivery 
+07:23:13 POST 400 /admin-app/admin/agestyles/delivery {"type":"invalid_data","message":"Pon el precio de al menos un municipio."}
+07:23:39 POST 200 /admin-app/admin/agestyles/delivery 
+07:23:53 POST 200 /admin-app/admin/agestyles/delivery/options 
+  Aplicado a 5 entregas a domicilio. [42,345 996x53]
+  Cómo se calcula [42,466 996x61]
+  Cálculo de la entrega [82,591 918x126]
+[salida 0]
