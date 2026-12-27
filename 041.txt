@@ -1,0 +1,27 @@
+* Agregar Protector solar FPS 50 al carrito [56,1591 320x116]
+  Agregar [178,1625 127x47]
+* Agregar Labial mate de larga duración al carrito [575,1591 320x116]
+07:11:31 GET 200 /store/agestyles/home?region_id=reg_01MAV2F4YH6JFKB1AV2SSE81YR&seller_id=sel_01MAV2FGEPW3TBBFDZBDNQW8KK 
+07:11:32 GET 200 /store/agestyles/store-info?seller_id=sel_01MAV2FGEPW3TBBFDZBDNQW8KK 
+07:11:44 POST 400 /store/carts/cart_01MAV4R108B7618TAZ606TH6XN/line-items?fields=%2Bitems.%2A {"type":"not_allowed","message":"Esta tienda recibe los pedidos por WhatsApp. Escríbele desde su ficha."}
+  ≈ 8.730 CUP [575,1524 449x43]
+* Agregar Labial mate de larga duración al carrito [575,1591 320x115]
+  Agregar [697,1625 127x47]
+* Compartir Labial mate de larga duración [909,1591 116x115]
+* Champú de coco, 7,00 USD [38,1759 485x400]
+* Guardar Champú de coco en favoritos [398,1780 105x105]
+* Perfume floral, 30,00 USD [557,1759 485x400]
+* Guardar Perfume floral en favoritos [917,1780 105x105]
+*+ Catálogo [8,2181 254x135]
+ + Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+* Cuenta [818,2181 254x135]
+  Cuenta [894,2267 102x43]
+07:11:52 POST 200 /store/carts 
+07:11:52 POST 400 /store/carts/cart_01MAV5ETWKV9A0R3GDFKV9D8X8/line-items {"type":"not_allowed","message":"Esta tienda recibe los pedidos por WhatsApp. Escríbele desde su ficha."}
+07:11:52 POST 200 /store/carts/cart_01MAV5ETWKV9A0R3GDFKV9D8X8 
+07:11:52 GET 200 /store/agestyles/shipping-options?cart_id=cart_01MAV5ETWKV9A0R3GDFKV9D8X8 
+[salida 0]
