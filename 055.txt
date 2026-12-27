@@ -1,0 +1,43 @@
+[{"id":"basico-lab","name":"Basico Lab","description":"","modules":["whatsapp_catalog"],"limits":{"products":null,"images_per_product":10,"members":null},"monthly":{"usd":10,"cup":9700},"annual":{"usd":100,"cup":97000}}]
+[
+  'access',
+  'payable',
+  'cup_rate',
+  'billing',
+  'payments',
+  'credit_months',
+  'hidden_products',
+  'keep',
+  'can_edit'
+] basico-lab
+PL-1 200 
+PL-2 200 
+[{"id":"basico-lab","name":"Basico Lab","description":"","modules":["whatsapp_catalog"],"limits":{"products":null,"images_per_product":10,"members":null},"monthly":{"usd":10,"cup":9700},"annual":{"usd":100,"cup":97000}}]
+[
+  'access',
+  'payable',
+  'cup_rate',
+  'billing',
+  'payments',
+  'credit_months',
+  'hidden_products',
+  'keep',
+  'can_edit'
+] basico-lab
+PL-1 400 Ya tienes un pago por revisar. Espera a que AgeStyles lo confirme.
+PL-2 400 Ya tienes un pago por revisar. Espera a que AgeStyles lo confirme.
+[{"id":"basico-lab","name":"Basico Lab","description":"","modules":["whatsapp_catalog"],"limits":{"products":null,"images_per_product":10,"members":null},"monthly":{"usd":10,"cup":9700},"annual":{"usd":100,"cup":97000}}]
+[
+  'access',
+  'payable',
+  'cup_rate',
+  'billing',
+  'payments',
+  'credit_months',
+  'hidden_products',
+  'keep',
+  'can_edit'
+] basico-lab
+PL-1 400 Ya tienes un pago por revisar. Espera a que AgeStyles lo confirme.
+PL-2 400 Ya tienes un pago por revisar. Espera a que AgeStyles lo confirme.
+[salida 0]
