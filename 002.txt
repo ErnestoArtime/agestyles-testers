@@ -1,0 +1,103 @@
+sel_01MAVK8NB9FMYVW3EKVA2RXMAF|Demo · ElectroHogar Habana|demo-electrohogar|open
+sel_01MAVK8TZ84T98X2863F26AYHQ|Demo · Belleza Vedado|demo-belleza|open
+sel_01MAVK8STQDZ9H1RBGTVDGC7W2|Demo · Bodega La Esquina|demo-bodega|open
+sel_01MAVK8W67H43TYSGCVDE9QYZ1|Demo · Juguetería Arcoíris|demo-jugueteria|open
+sel_01MAVK8QD4SR0J2GDP0RMPGFX7|Demo · Moda Malecón|demo-moda-malecon|open
+Aceite de girasol 1 L|1|1|Default
+Altavoz portátil resistente al agua|1|1|Default
+Auriculares inalámbricos Bluetooth|2|1|Blanco,Negro
+Batidora de vaso 1,5 L|1|1|Default
+Bloques de construcción (120 piezas)|1|1|Default
+Blusa de algodón bordada|6|1|L / Azul,L / Blanco,M / Azul,M / Blanco,S / Azul,S / Blanco
+Café molido de Sierra Maestra|3|1|1 kg,250 g,500 g
+Cargador rápido USB-C 33 W|1|1|Default
+Champú de coco|1|1|Default
+Crema hidratante facial|1|1|Default
+Cuadernos escolares (paquete de 5)|2|1|Cuadriculado,Rayado
+Funda antigolpes para móvil|3|1|Redmi Note 13,Samsung A15,iPhone 13
+Galletas de soda (paquete familiar)|1|1|Default
+Guayabera clásica|4|1|L,M,S,XL
+Labial mate de larga duración|3|1|Coral,Nude,Rojo
+Lápices de colores (24 unidades)|1|1|Default
+Miel de abeja natural|1|1|Default
+Mochila escolar|3|1|Azul,Rosa,Verde
+Muñeca de trapo artesanal|1|1|Default
+Olla arrocera eléctrica|1|1|Default
+Pantalón chino|4|1|L,M,S,XL
+Pelota de fútbol talla 5|1|1|Default
+Perfume floral|2|1|100 ml,50 ml
+Protector solar FPS 50|1|1|Default
+Ron añejo 7 años|1|1|Default
+Sombrero de yarey|1|1|Default
+Vestido de lino|4|1|L,M,S,XL
+Recogida en tienda|flat|so_01MAVK8NMAYJY2XTQHBBQG5CSH|sel_01MAVK8NB9FMYVW3EKVA2RXMAF
+Entrega a domicilio|flat|so_01MAVK8NMB9MB5VTK3PVWQR83F|sel_01MAVK8NB9FMYVW3EKVA2RXMAF
+Entrega a domicilio|flat|so_01MAVK8QK9DDN2D4VTH58NA7RY|sel_01MAVK8QD4SR0J2GDP0RMPGFX7
+Recogida en tienda|flat|so_01MAVK8QK82TFGTZCS44KHSXPX|sel_01MAVK8QD4SR0J2GDP0RMPGFX7
+Recogida en tienda|flat|so_01MAVK8SX2DVA1TXZVGCTSQF6N|sel_01MAVK8STQDZ9H1RBGTVDGC7W2
+Entrega a domicilio|flat|so_01MAVK8SX2E698YRSMZ50DBEEH|sel_01MAVK8STQDZ9H1RBGTVDGC7W2
+Entrega a domicilio|flat|so_01MAVK8V1BG7AXTAHWDQFWG0E7|sel_01MAVK8TZ84T98X2863F26AYHQ
+Recogida en tienda|flat|so_01MAVK8V1BNQ4SNF620CXFP6Z3|sel_01MAVK8TZ84T98X2863F26AYHQ
+Recogida en tienda|flat|so_01MAVK8WBW79PEBMBVN624PW13|sel_01MAVK8W67H43TYSGCVDE9QYZ1
+Entrega a domicilio|flat|so_01MAVK8WBXFXK4SEEJ255S41A6|sel_01MAVK8W67H43TYSGCVDE9QYZ1
+sagent_01MAVK8QHG3CAWGQ3RGCXTDJ0D|sel_01MAVK8QD4SR0J2GDP0RMPGFX7|mem_01MAVK8QGZSS0X62GZW6EBHM5G|agestylesdevelop+demo-moda-gestor@gmail.com|DEMOMODA|t|2026-12-27 11:13:12.24+00|2026-12-27 11:13:12.24+00|
+id|text||not null|
+product_id|text||not null|
+created_by|text|||
+created_at|timestamp with time zone||not null|now()
+updated_at|timestamp with time zone||not null|now()
+deleted_at|timestamp with time zone|||
+seller_id|text|||
+Aceite de girasol 1 L|Default|DEMO-BODEGA-ACEITE-1|0|0
+Altavoz portátil resistente al agua|Default|DEMO-ELECTROHOGAR-ALTAVOZ-PORTATIL-1|7|0
+Auriculares inalámbricos Bluetooth|Blanco|DEMO-ELECTROHOGAR-AURICULARES-BT-2|2|0
+Auriculares inalámbricos Bluetooth|Negro|DEMO-ELECTROHOGAR-AURICULARES-BT-1|12|0
+Batidora de vaso 1,5 L|Default|DEMO-ELECTROHOGAR-BATIDORA-1|3|0
+Bloques de construcción (120 piezas)|Default|DEMO-JUGUETERIA-BLOQUES-1|5|0
+Blusa de algodón bordada|L / Azul|DEMO-MODA-MALECON-BLUSA-ALGODON-6|3|0
+Blusa de algodón bordada|L / Blanco|DEMO-MODA-MALECON-BLUSA-ALGODON-3|1|0
+Blusa de algodón bordada|M / Azul|DEMO-MODA-MALECON-BLUSA-ALGODON-5|0|0
+Blusa de algodón bordada|M / Blanco|DEMO-MODA-MALECON-BLUSA-ALGODON-2|6|0
+Blusa de algodón bordada|S / Azul|DEMO-MODA-MALECON-BLUSA-ALGODON-4|2|0
+Blusa de algodón bordada|S / Blanco|DEMO-MODA-MALECON-BLUSA-ALGODON-1|4|0
+Café molido de Sierra Maestra|1 kg|DEMO-BODEGA-CAFE-MOLIDO-3|2|0
+Café molido de Sierra Maestra|250 g|DEMO-BODEGA-CAFE-MOLIDO-1|30|0
+Café molido de Sierra Maestra|500 g|DEMO-BODEGA-CAFE-MOLIDO-2|12|0
+Cargador rápido USB-C 33 W|Default|DEMO-ELECTROHOGAR-CARGADOR-RAPIDO-1|40|0
+Champú de coco|Default|DEMO-BELLEZA-CHAMPU-1|18|0
+Crema hidratante facial|Default|DEMO-BELLEZA-CREMA-HIDRATANTE-1|10|0
+Cuadernos escolares (paquete de 5)|Cuadriculado|DEMO-JUGUETERIA-CUADERNOS-2|1|0
+Cuadernos escolares (paquete de 5)|Rayado|DEMO-JUGUETERIA-CUADERNOS-1|25|0
+Funda antigolpes para móvil|Redmi Note 13|DEMO-ELECTROHOGAR-FUNDA-MOVIL-2|0|0
+Funda antigolpes para móvil|Samsung A15|DEMO-ELECTROHOGAR-FUNDA-MOVIL-1|15|0
+Funda antigolpes para móvil|iPhone 13|DEMO-ELECTROHOGAR-FUNDA-MOVIL-3|4|0
+Galletas de soda (paquete familiar)|Default|DEMO-BODEGA-GALLETAS-1|50|0
+Guayabera clásica|L|DEMO-MODA-MALECON-GUAYABERA-3|4|0
+Guayabera clásica|M|DEMO-MODA-MALECON-GUAYABERA-2|4|0
+Guayabera clásica|S|DEMO-MODA-MALECON-GUAYABERA-1|2|0
+Guayabera clásica|XL|DEMO-MODA-MALECON-GUAYABERA-4|1|0
+Labial mate de larga duración|Coral|DEMO-BELLEZA-LABIAL-3|3|0
+Labial mate de larga duración|Nude|DEMO-BELLEZA-LABIAL-2|0|0
+Labial mate de larga duración|Rojo|DEMO-BELLEZA-LABIAL-1|6|0
+Lápices de colores (24 unidades)|Default|DEMO-JUGUETERIA-LAPICES-1|14|0
+Miel de abeja natural|Default|DEMO-BODEGA-MIEL-1|1|0
+Mochila escolar|Azul|DEMO-JUGUETERIA-MOCHILA-1|3|0
+Mochila escolar|Rosa|DEMO-JUGUETERIA-MOCHILA-2|2|0
+Mochila escolar|Verde|DEMO-JUGUETERIA-MOCHILA-3|0|0
+Muñeca de trapo artesanal|Default|DEMO-JUGUETERIA-MUNECA-1|0|0
+Olla arrocera eléctrica|Default|DEMO-ELECTROHOGAR-OLLA-ARROCERA-1|0|0
+Pantalón chino|L|DEMO-MODA-MALECON-PANTALON-CHINO-3|5|0
+Pantalón chino|M|DEMO-MODA-MALECON-PANTALON-CHINO-2|3|0
+Pantalón chino|S|DEMO-MODA-MALECON-PANTALON-CHINO-1|0|0
+Pantalón chino|XL|DEMO-MODA-MALECON-PANTALON-CHINO-4|2|0
+Pelota de fútbol talla 5|Default|DEMO-JUGUETERIA-PELOTA-1|11|0
+Perfume floral|100 ml|DEMO-BELLEZA-PERFUME-2|2|0
+Perfume floral|50 ml|DEMO-BELLEZA-PERFUME-1|4|0
+Protector solar FPS 50|Default|DEMO-BELLEZA-PROTECTOR-SOLAR-1|2|0
+Ron añejo 7 años|Default|DEMO-BODEGA-RON-ANEJO-1|8|0
+Sombrero de yarey|Default|DEMO-MODA-MALECON-SOMBRERO-YAREY-1|9|0
+Vestido de lino|L|DEMO-MODA-MALECON-VESTIDO-LINO-3|2|0
+Vestido de lino|M|DEMO-MODA-MALECON-VESTIDO-LINO-2|5|0
+Vestido de lino|S|DEMO-MODA-MALECON-VESTIDO-LINO-1|3|0
+Vestido de lino|XL|DEMO-MODA-MALECON-VESTIDO-LINO-4|0|0
+[salida 0]
