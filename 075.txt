@@ -1,0 +1,32 @@
+agent_commission_earned|commissions|2
+seller_product_approved|products|1
+seller_order_canceled|orders|4
+seller_low_stock|inventory|48
+seller_store_approved|home|6
+seller_order_placed|orders|13
+commission_withdrawal_requested|commissions|2
+* Abrir menú de navegación [11,143 126x126]
+* Notificaciones, 25 sin leer [949,149 115x115]
+* Marcar todo como leído [37,318 1006x126]
+* Sin leer. Pedido nuevo. Ha entrado un pedido nuevo en Demo · Moda Malecón.. Hace 10 min [37,496 1006x243]
+* Sin leer. Pedido nuevo. Ha entrado un pedido nuevo en Demo · Moda Malecón.. Hace 10 min [37,760 1006x243]
+* Sin leer. Stock bajo. «Blusa de algodón bordada · M / Blanco» tiene pocas unidades (2 unidades).. Hace 18 min [37,1025 1006x244]
+* Sin leer. Stock bajo. «Blusa de algodón bordada · S / Blanco» tiene pocas unidades (3 unidades).. Hace 18 min [37,1289 1006x243]
+* Sin leer. Pedido cancelado. Se ha cancelado un pedido de Demo · Moda Malecón. No lo prepares.. Hace 19 min [37,1554 1006x243]
+* Sin leer. Retiro solicitado. Un gestor ha solicitado un retiro de comisiones.. Hace 21 min [37,1818 1006x244]
+* Sin leer. Pedido nuevo. Ha entrado un pedido nuevo en Demo · Moda Malecón.. Hace 21 min [37,2082 1006x243]
+* Sin leer. Pedido nuevo. Ha entrado un pedido nuevo en Demo · Moda Malecón.. Hace 21 min [37,2347 1006x53]
+* Abrir menú de navegación [53,143 115x116]
+*F vestido [149,324 496x107]
+* Borrar búsqueda [665,354 47x47]
+* Filtros [778,317 260x121]
+*+ Todos los productos [42,511 417x126]
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Starting: Intent { act=android.intent.action.VIEW dat=agestyles-buyer-lab://tiendas/... }
+  Esta página no existe [263,1036 555x78]
+  Puede que el enlace esté mal escrito o que el producto ya no esté disponible. [106,1146 
+  Ir al inicio [396,1305 290x117]
+  Ir al inicio [453,1336 116x54]
+  Ver todos los productos [343,1454 394x83]
+  Ver todos los productos [343,1469 393x51]
+[salida 0]
