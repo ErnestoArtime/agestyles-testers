@@ -1,0 +1,11 @@
+  (límite de peticiones: espero)
+compras 20
+22
+*F nombre@ejemplo.com [96,870 889x126]
+*F Introduce tu contraseña [96,1102 889x126]
+12:11:51 GET 200 /store/order-groups?offset=0&limit=3&order=-created_at&fields=id%2Cdisplay_id%2Ccreated_at%2Cseller_cou
+12:11:58 GET 200 /store/order-groups?offset=0&limit=20&order=-created_at&fields=id%2Cdisplay_id%2Ccreated_at%2Cseller_co
+  Pedido #7 [81,1481 204x61]
+* Pedido #6, Pendiente, 2,50 USD [42,1791 996x326]
+  Pedido #6 [81,1834 204x61]
+[salida 0]
