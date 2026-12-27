@@ -1,0 +1,9 @@
+*F #17283D [223,1620 525x126]
+  Vista previa: Vitrina, color Color de mi marca, tarjeta vertical, logo a la izquierda [82,286 918x224]
+  Color [82,1186 918x54]
+*+ Color de mi marca [82,1398 385x115]
+ + Color de mi marca [124,1430 301x51]
+  Código del color [82,1545 918x54]
+  Ese color es demasiado claro: no se leería sobre el fondo blanco. Elige un tono más oscuro. [82,1767 918x96]
+07:15:32 POST 200 /negocio/vendor/agestyles/store-template 
+[salida 0]
