@@ -1,0 +1,7 @@
+* Navigate up | Crear cuenta | Crea tu cuenta | Guarda y consulta tus pedidos desde tu cuenta. | Nombre | *F Ana | Apellido | *F Lopez | Correo electrónico | *F ana@lab.example | Contraseña | *F ••••• | * Mostrar contraseña | ¿Ya tienes una cuenta? Iniciar sesión | Iniciar sesión | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+* Abrir menú de navegación | Mi cuenta | * Notificaciones | AL | Ana Lopez | ana@lab.example | Pedidos recientes | * Ver todos los pedidos | Ver todos | Todavía no has hecho ninguna compra. | * Explorar catálogo | * Dirección de entrega, Añadir dirección | Dirección de entrega | Añadir dirección | * Datos personales | * Preferencias de avisos | * Cerrar sesión | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+06:39:49 GET 200 /store/agestyles/notifications?limit=1&offset=0 
+06:39:49 GET 200 /store/agestyles/store-follows 
+06:39:49 GET 200 /store/customers/me/addresses?limit=50 
+06:39:49 GET 200 /store/order-groups?offset=0&limit=3&order=-created_at&fields=id%2Cdisplay_id%2Ccreated_at%2Cseller_count%2Ctotal%2Corders.id%2Corders.display_id%2Corders.curre 
+[salida 0]
