@@ -1,0 +1,12 @@
+*+ Pedidos: por correo [852,822 122x71]
+* Pagos: por correo [852,1142 122x71]
+06:48:23 GET 200 /store/agestyles/notification-preferences 
+06:48:28 POST 200 /store/agestyles/notification-preferences 
+ms=0 fallo=503
+* Navigate up | Avisos | Elige dónde recibir cada aviso. | Avisos en este dispositivo | Los avisos aún no están disponibles en esta versión. | Pedidos | Pedido recibido, preparación, envío y entrega. | Móvil | *+ Pedidos: en el móvil | Correo | *+ Pedidos: por correo | Pagos | Comprobantes de pago verificados o rechazados. | *+ Pagos: en el móvil | * Pagos: por correo | Tiendas que sigues | Productos nuevos de las tiendas con el aviso activado. | *+ Tiendas que sigues: en el móvil | No se pudo guardar el cambio. Inténtalo de nuevo. | 
+ms=0 fallo=0
+*+ Pedidos: por correo [852,822 122x71]
+* Pagos: por correo [852,1142 122x71]
+* Abrir menú de navegación | Mi cuenta | Tu cuenta de AgeStyles | Guarda tus direcciones y sigue tus pedidos desde un solo lugar. | * Iniciar sesión | * Crear una cuenta | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | 
+* Abrir menú de navegación | Carrito | Tu carrito está vacío | Añade productos desde el catálogo para empezar. | * Explorar productos | * Catálogo | * Favoritos | * Cuenta | 
+[salida 0]
