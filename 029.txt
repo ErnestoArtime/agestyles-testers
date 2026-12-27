@@ -1,0 +1,54 @@
+  Administración de AgeStyles @205,141
+* Entregas. Secciones de Administración @158,184
+  Entregas @158,201
+* Notificaciones, 20 sin leer @949,157
+  Cómo se calcula @42,382
+  Cálculo de la entrega @82,507
+* Precio fijo @82,507
+  Precio fijo @121,544
+* Por municipio @347,507
+  Por municipio @386,544
+*+ Por distancia @673,507
+ + Por distancia @712,544
+  El precio depende de los kilómetros entre la tienda y el punto marcado en el mapa. @81,664
+  Las tiendas pueden poner sus propios precios @82,792
+  Si lo permites, cada tienda puede sustituir estos importes por los suyos desde Negocio. @82,898
+* Las tiendas pueden poner sus propios precios @877,857
+  Precio por distancia @42,1069
+  Moneda de los precios @82,1224
+*+ USD @668,1194
+  USD @707,1226
+* CUP @850,1194
+  CUP @889,1226
+  Precio = base + kilómetros × precio por km. La distancia es en línea recta entre la tienda y el punto que el c @82,1335
+  Precio base (USD) @82,1542
+*F 0 @658,1506
+  Precio por kilómetro (USD) @82,1694
+*F 0 @658,1658
+  Distancia máxima (km) @82,1847
+*F Vacío = sin límite @658,1811
+* Guardar @42,2007
+  Guardar @91,2041
+  Entregas de las tiendas @112,2201
+  0 de 5 entregas a domicilio usan estas reglas. @81,2325
+* Cerrar el mensaje @0,0
+  ¿Recargar y perder los cambios? @63,786
+  Lo que has escrito en esta pantalla todavía no está guardado. @117,1113
+* Recargar @117,1282
+  Recargar @454,1316
+* Seguir editando @117,1434
+  Seguir editando @391,1468
+  Administración de AgeStyles @205,141
+* Moneda. Secciones de Administración @158,184
+  Moneda @158,201
+* Notificaciones, 20 sin leer @949,157
+  Tasa de la plataforma @112,345
+  970 CUP por USD @81,469
+  Fuente: elTOQUE (web). Actualizada el 27/12/2026, 11:30:02. Se sincroniza sola con elTOQUE; el USD sigue siend @81,593
+  Tasa propia de cada tienda @112,813
+  Las tiendas pueden fijar su tasa @82,938
+  Cada tienda puede usar la tasa de la plataforma con un ajuste, o una tasa propia dentro de ±25 % de la de la p @82,997
+*+ Las tiendas pueden fijar su tasa @877,1052
+* Guardar @42,1307
+  Guardar @91,1341
+[salida 0]
