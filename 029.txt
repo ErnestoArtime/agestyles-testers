@@ -1,0 +1,25 @@
+ms=0 fallo=503
+  Publicar el horario [82,2046 765x51]
+  Los clientes verán si la tienda está abierta ahora. [82,2097 765x45]
+* Publicar el horario [877,2058 122x71]
+  Redes sociales y web [112,2218 926x61]
+  Instagram [82,2343 918x51]
+ms=3000 fallo=0
+NO ENCONTRADO: Guardar información
+NO ENCONTRADO: Guardar información
+ms=0 fallo=0
+07:09:31 GET 200 /negocio/vendor/inventory-items?fields=id,location_levels.stocked_quantity&limit=100&offset=0 
+07:09:31 GET 200 /negocio/vendor/orders?order=-created_at&fields=id,status,fulfillment_status,fulfillments.delivered_at,
+07:09:31 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:09:37 GET 200 /negocio/vendor/agestyles/store-info 
+07:09:37 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+*F +53 5 123 4567 [82,979 918x126]
+*F +53 5 123 4567 [82,1361 918x126]
+*F tienda@ejemplo.com [82,1691 918x126]
+*F Calle 26 #102A e/ 1ra y 3ra [82,2084 918x126]
+*F +53 5 123 4567 [82,979 918x126]
+*F +53 5 123 4567 [82,1361 918x126]
+*F tienda@ejemplo.com [82,1691 918x126]
+*F Calle 26 #102A e/ 1ra y 3ra [82,2084 918x126]
+{"agestyles_demo": true}
+[salida 0]
