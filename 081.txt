@@ -1,0 +1,3 @@
+opciones|0
+almacenes|0
+[salida 0]
