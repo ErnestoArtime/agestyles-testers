@@ -1,0 +1,42 @@
+b.png: 1 file pushed, 0 skipped. 19.6 MB/s (661761 bytes in 0.032s)
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+  Imagen horizontal, al menos 1600 px de ancho. @171,1069
+* Subir imagen @79,1299
+  Subir imagen @415,1333
+  Título @79,1456
+*F Título @79,1518
+  Subtítulo (opcional) @79,1676
+*F Subtítulo (opcional) @79,1738
+  ¿A dónde lleva? @78,1896
+  Destino del banner @79,1975
+*+ Sin enlace @79,1975
+  Sin enlace @118,2012
+* Categoría @352,1975
+  Categoría @391,2012
+* Producto @612,1975
+  Producto @651,2012
+* Tienda @861,1975
+  Tienda @900,2012
+* Cerrar @0,0
+  Nuevo banner @42,701
+* Cerrar @923,683
+  Imagen horizontal, al menos 1600 px de ancho. @171,1069
+* Subir imagen @79,1299
+  Subir imagen @415,1333
+  Título @79,1456
+*F Título @79,1518
+  Subtítulo (opcional) @79,1676
+*F Subtítulo (opcional) @79,1738
+  ¿A dónde lleva? @78,1896
+  Destino del banner @79,1975
+*+ Sin enlace @79,1975
+  Sin enlace @118,2012
+* Categoría @352,1975
+  Categoría @391,2012
+* Producto @612,1975
+  Producto @651,2012
+* Tienda @861,1975
+  Tienda @900,2012
+[salida 0]
