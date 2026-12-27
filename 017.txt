@@ -1,0 +1,40 @@
+* Categoría: Elegir categoría [87,959 906x115]
+  Elegir categoría [121,989 765x54]
+*F pantal [87,1090 908x126]
+  No hay categorías que coincidan. [87,1232 906x93]
+  Descripción [87,1451 237x61]
+*F Material, medidas, uso, cuidados… Solo datos que puedas confirmar. [86,1543 908x368]
+  Ayuda para escribir [182,1974 325x51]
+  Estilo del texto [119,2051 844x48]
+*+ Comercial [119,2051 248x48]
+  Comercial [158,2088 169x11]
+* Técnico [388,2051 208x48]
+  Técnico [427,2088 129x11]
+* Directo [617,2051 196x48]
+  Directo [656,2088 118x11]
+  Portada [289,2126 115x43]
+  Nombre [478,2126 116x43]
+  Descripción [667,2126 170x43]
+* Publicar ficha [42,2190 996x126]
+  Publicar ficha [410,2224 259x57]
+*F Pantalon vaquero azul [87,734 908x126]
+*F pantal [87,1090 908x126]
+pcat_01MAVK8H7XRW0BRY1V58B8HP5V|Audio|pcat_01MAVK8H7EVB4V5JKJJWVVHVSV
+pcat_01MAVK8H8F8Z41H1EGTC5H3VWV|Telefonía|pcat_01MAVK8H7EVB4V5JKJJWVVHVSV
+pcat_01MAVK8H923RG843AR99ZXWY6T|Moda mujer|pcat_01MAVK8H8WH1T282TGE8WR554Q
+pcat_01MAVK8H99M5H1F4EAPN4GQMT0|Moda hombre|pcat_01MAVK8H8WH1T282TGE8WR554Q
+pcat_01MAVK8H7EVB4V5JKJJWVVHVSV|Electrónica|
+pcat_01MAVK8H8P98AVHZ3XXTQYJDVN|Electrodomésticos|
+pcat_01MAVK8H8WH1T282TGE8WR554Q|Moda|
+pcat_01MAVK8H9FB71GDM50P3ZXBK1W|Alimentos y bebidas|
+pcat_01MAVK8H9N87ZJ3FZPCQZKTF94|Belleza y cuidado personal|
+pcat_01MAVK8H9VZMDT01N7RZPRGYFM|Juguetes|
+pcat_01MAVK8HA0HCDV9H8DXQ7SWHSS|Papelería|
+Talla|15|L|XL
+Modelo|3|Redmi Note 13|iPhone 13
+Tamaño|5|1 kg|500 g
+Tono|3|Coral|Rojo
+Color|7|Azul|Verde
+Marca|27|Aroma Demo|VoltDemo
+Tipo|2|Cuadriculado|Rayado
+[salida 0]
