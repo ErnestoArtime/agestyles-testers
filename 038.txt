@@ -1,0 +1,74 @@
+otro admin rechaza 404 Route not available
+cat 201 
+dir 200 
+alta 200 
+* Cerrar @0,0
+  Rol R8ITU @42,1666
+* Cerrar @923,1648
+  Demo · Moda Malecón · Producto nuevo · 27 dic 2026 @42,1764
+  No se pudo guardar la decisión. @42,1854
+  Otro cambio @42,1979
+  PRODUCT_ADD @42,2049
+* Rechazar @42,2180
+  Rechazar @194,2214
+* Aprobar @556,2180
+  Aprobar @721,2214
+  Administración de AgeStyles @205,141
+* Solicitudes de categoría. Secciones de Administración @158,184
+  Solicitudes de categoría @158,201
+* Notificaciones, 22 sin leer @949,157
+*+ Pendientes @42,345
+  Pendientes @81,382
+* Todas @330,345
+  Todas @369,382
+  Solicitudes (1) @42,539
+  Sombreros @82,666
+  Pendiente @828,672
+  Demo · Moda Malecón · 27 dic 2026 · Propone como principal @81,738
+* Decidir @82,866
+  Decidir @131,900
+  Administración de AgeStyles @205,141
+* Direcciones web. Secciones de Administración @158,184
+  Direcciones web @158,201
+* Notificaciones, 22 sin leer @949,157
+  Todavía no hay un dominio configurado. Al aprobar una solicitud se reserva el nombre. La dirección estará disp @42,345
+  Peticiones (1) @42,526
+  malecon @116,685
+  Demo · Moda Malecón · En revisión @116,767
+  Nombre libre. @116,836
+*F Motivo (solo si rechazas) @116,904
+* Aprobar @116,1051
+  Aprobar @165,1085
+* Rechazar @394,1051
+  Rechazar @443,1085
+  Administración de AgeStyles @205,141
+* Avisos de Administración. Secciones de Administración @158,184
+  Avisos de Administración @158,201
+* Notificaciones, 22 sin leer @949,157
+* Marcar todo como leído @37,335
+  Marcar todo como leído @315,369
+* Sin leer. Tienda nueva por aprobar. Tienda Zoila se ha registrado y espera aprobación.. Ahora @37,513
+  Tienda nueva por aprobar @211,551
+  Ahora @862,556
+  Tienda Zoila se ha registrado y espera aprobación. @211,612
+* Sin leer. Solicitud de categoría. Demo · Moda Malecón pide la categoría «Sombreros».. Ahora @37,777
+  Solicitud de categoría @211,815
+  Ahora @862,820
+  Demo · Moda Malecón pide la categoría «Sombreros». @211,876
+* Sin leer. Pago de plan por revisar. Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o rec @37,1042
+  Pago de plan por revisar @211,1080
+  Hace 14 min @767,1085
+  Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o recházalo. @211,1141
+* Sin leer. Pago de plan por revisar. Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o rec @37,1306
+  Pago de plan por revisar @211,1344
+  Hace 14 min @767,1349
+  Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o recházalo. @211,1405
+* Sin leer. Pago de plan por revisar. Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o rec @37,1571
+  Pago de plan por revisar @211,1609
+  Hace 14 min @767,1614
+  Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o recházalo. @211,1670
+* Sin leer. Pago de plan por revisar. Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o rec @37,1835
+  Pago de plan por revisar @211,1873
+  Hace 14 min @767,1878
+  Demo · Belleza Vedado dice que pagó su plan. Compruébalo y apruébalo o recházalo. @211,1934
+[salida 0]
