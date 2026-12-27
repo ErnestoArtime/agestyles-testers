@@ -1,0 +1,22 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: Request with GET/HEAD method cannot have body.]
+
+Node.js v24.18.0
+NO ENCONTRADO: ver qué cambia
+NO ENCONTRADO: Rechazar
+NO ENCONTRADO: Rechazar
+NO ENCONTRADO: Rechazar
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: Request with GET/HEAD method cannot have body.]
+
+Node.js v24.18.0
+--------- beginning of main
+12-27 08:09:22.539  7061  7087 E ReactNativeJS: 'No se pudieron cargar las regiones:', { [Error: lab] statusText: '', status: 503 }
+
+[salida 0]
