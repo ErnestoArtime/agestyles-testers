@@ -1,0 +1,12 @@
+* (sin nombre) | Elige un municipio | * Cerrar | *F plaza | * Plaza de la Revolución | 
+* (sin nombre) | Elige un municipio | * Cerrar | *F plaza | * Plaza de la Revolución | 
+NO ENCONTRADO: Guardar dir
+* (sin nombre) | Elige un municipio | * Cerrar | *F plaza | * Plaza de la Revolución | 
+NO ENCONTRADO: Marcar en el mapa
+* (sin nombre) [0,0 1080x2400]
+  Elige un municipio [100,241 765x67]
+* Cerrar [865,217 115x115]
+*F plaza [74,359 933x122]
+* Plaza de la Revolución [74,501 933x126]
+  Plaza de la Revolución [100,535 882x57]
+[salida 0]
