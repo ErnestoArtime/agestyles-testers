@@ -1,0 +1,21 @@
+producto creado y su oferta:
+Camisa editada|published|M||0|0
+Camisa editada|published|S|LAB-S|0|0
+id|text||not null|
+seller_id|text||not null|
+variant_id|text||not null|
+shipping_profile_id|text||not null|
+sku|text||not null|
+ean|text|||
+upc|text|||
+created_by|text||not null|
+metadata|jsonb|||
+created_at|timestamp with time zone||not null|now()
+updated_at|timestamp with time zone||not null|now()
+deleted_at|timestamp with time zone|||
+product_id|text||not null|''::text
+manage_inventory|boolean||not null|true
+allow_backorder|boolean||not null|false
+leadtime_to_ship|integer|||
+condition_id|text|||
+[salida 0]
