@@ -1,0 +1,27 @@
+ms=0 fallo=503
+  Al confirmar, el pedido quedará cobrado y se descontará el stock del almacén elegido. [81,1902 918x94]
+  Total: 14,00 USD [81,2033 918x61]
+* Confirmar pedido cobrado [82,2241 918x126]
+  Confirmar pedido cobrado [305,2277 471x54]
+ms=3000 fallo=0
+ms=0 fallo=0
+1
+DEMO-JUGUETERIA-PELOTA-1|10|0
+07:11:30 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:12:50 POST 201 /negocio/vendor/agestyles/agent-sales 
+07:12:53 GET 200 /negocio/vendor/agestyles/sales-agents 
+07:12:53 GET 200 /negocio/vendor/agestyles/agent-sales?view=catalog 
+07:12:53 GET 200 /negocio/vendor/stock-locations?limit=50&fields=id,name 
+* Abrir menú de navegación [11,143 126x126]
+  Nuevo pedido manual [158,171 755x71]
+* Notificaciones, 7 sin leer [949,149 115x115]
+  7 [1027,164 17x39]
+* Añadir Bloques de construcción (120 piezas), quedan 5 [45,286 990x65]
+  Bloques de construcción (120 piezas) [239,286 476x1]
+  Quedan 5 · DEMO-JUGUETERIA-BLOQUES-1 [239,287 476x43]
+* Añadir Pelota de fútbol talla 5, quedan 10 [45,351 990x169]
+  Pelota de fútbol talla 5 [239,388 476x54]
+  Quedan 10 · DEMO-JUGUETERIA-PELOTA-1 [239,442 476x43]
+  14,00 USD [745,410 170x51]
+* Añadir Cuadernos escolares (paquete de 5) · Rayado, quedan 25 [45,520 990x187]
+[salida 0]
