@@ -1,0 +1,8 @@
+5. Cupones
+9. Producto: alta, revisión, edición y retirada
+  ✔ edita nombre, SKU y retira una talla a la vez
+  ✔ un SKU repetido se rechaza al enviarlo
+12. Poner a la venta un producto nuevo
+13. Borrador con existencias, como las prendas importadas
+44 bien, 0 mal
+[salida 0]
