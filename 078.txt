@@ -1,0 +1,5 @@
+��••••••••• | * Mostrar contraseña | ¿Ya tienes una cuenta? Iniciar sesión | Iniciar sesión | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | Ya existe una cuenta con este correo electrónico. Inicia sesión en su lugar. | 
+* Abrir menú de navegación | Favoritos | *+ Productos, 1 | Productos | 1 | * Tiendas | * Café molido de Sierra Maestra, 5.820 CUP | *+ Quitar Café molido de Sierra Maestra de favoritos | Café molido de Sierra Maestra | Demo · Bodega La Esquina | 5.820 CUP | ≈ 6,00 USD | * Agregar Café molido de Sierra Maestra al carrito | Agregar | * Compartir Café molido de Sierra Maestra | * Catálogo | * Carrito
+* Abrir menú de navegación | Favoritos | * Productos, 1 | Productos | 1 | *+ Tiendas | Sigue a tus tiendas | Inicia sesión para seguir tiendas y recibir un aviso cuando publiquen productos nuevos. | * Iniciar sesión | * Catálogo | * Carrito | * Cuenta | 
+
+[salida 0]
