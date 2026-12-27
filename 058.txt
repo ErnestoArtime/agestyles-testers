@@ -1,0 +1,7 @@
+* Abrir menú de navegación | Mis pedidos | * Compra 3, En proceso, 17,00 USD | Compra #3 | En proceso | Demo · Bodega La Esquina | 27 dic 2026 | 17,00
+* Abrir menú de navegación | Mis pedidos | * Compra 3, En proceso, 17,00 USD | Compra #3 | En proceso | Demo · Bodega La Esquina | 27 dic 2026 | 17,00
+* Cerrar menú | * Abrir menú de navegación | Mis pedidos | * Compra 3, En proceso, 17,00 USD | Compra #3 | En proceso | Demo · Bodega La Esquina | 27 dic 2026 | 17,00 USD | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | Menú | Tema | *+ Tema del sistema | * Tema claro | * Tema oscuro | *F Buscar productos | * Inicio | * Todos los productos | * Novedades | * Tiendas | * Categorías | Tu cuenta | * Ayuda de compra | * Mi cuenta | Moneda | Moneda de los precios | *+ Ver precios en dólares | USD | * Ver precios en pesos cubanos | CUP | Versión 1.7.1 | 
+* Abrir menú de navegación | Mi cuenta | * Notificaciones, 7 sin leer | 7 | AM | Ana Maria Lopez | ana@lab.example | Pedidos recientes | * Ver todos los pedidos | Ver todos | * Compra 3, En proceso, 2
+* Abrir menú de navegación | AgeStyles | * Notificaciones, 7 sin leer | 7 | *F Buscar productos | * Filtros | AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. | Explora 
+    topResumedActivity=ActivityRecord{87eeadb u0 com.eavlabs.agestyles.buyerlab/.MainActivity t9}
+[salida 0]
