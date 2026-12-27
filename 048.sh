@@ -1,0 +1,2 @@
+tel tap Cerrar; sleep 1; tel tap "Ver Pedido #4"; sleep 4; tel baja 3; for i in 1; do tel tap "Iniciar preparación"; sleep 6; tel tap "Marcar como listo"; sleep 5; tel tap "Marcar como despachado"; sleep 5; tel tap "Confirmar entrega"; sleep 6; done; tel ui | tail -20; bash $T/st.sh; tel tap Cerrar; sleep 2; tel tap "Más"; sleep 2; tel tap "Comisiones"; sleep 5; tel foto a1; tel ui; tel baja 2; tel foto a2
+hoja a.jpg a1.jpg a2.jpg
