@@ -1,0 +1,7 @@
+*+ Menú [821,719 176x116]
+*+ Granate [560,1068 214x116]
+*+ Cuadrada [82,1427 243x115]
+*+ Logo centrado [82,1728 322x115]
+07:17:01 POST 200 /negocio/vendor/agestyles/store-template 
+{"card": "cuadrada", "accent": "verde", "header": "texto", "structure": "menu"}
+[salida 0]
