@@ -1,0 +1,140 @@
+  Administración de AgeStyles @205,141
+* Resumen del marketplace. Secciones de Administración @158,184
+  Resumen del marketplace @158,201
+* Notificaciones, 13 sin leer @949,157
+  Período @42,345
+* 7 días @42,345
+  7 días @81,382
+*+ 30 días @241,345
+  30 días @280,382
+* 90 días @462,345
+  90 días @501,382
+  Ventas · 30 días @157,545
+  168,50 USD @84,621
+  Nuevo @84,728
+  6 pedidos @154,837
+  Nuevo @364,841
+  Pagos por verificar @76,1088
+  Tiendas aprobadas sin ventas @587,1088
+  Tiendas que más venden @42,1254
+  Demo · Moda Malecón @192,1368
+  2 pedidos @192,1427
+  96,00 USD @812,1394
+  Demo · ElectroHogar Habana @192,1528
+  1 pedido @192,1587
+  35,00 USD @812,1554
+  Demo · Juguetería Arcoíris @192,1689
+  1 pedido @192,1748
+  19,00 USD @812,1715
+  Demo · Belleza Vedado @192,1850
+  1 pedido @192,1909
+  14,00 USD @812,1876
+  Demo · Bodega La Esquina @192,2011
+  1 pedido @192,2070
+  4,50 USD @835,2037
+  Tiendas · 5 @42,2184
+  Abiertas: 5 @108,2322
+* Cerrar menú @0,0
+  Menú de Negocio @0,0
+  AgeStyles @53,185
+  Administración de AgeStyles @179,339
+  Afecta a todas las tiendas @179,398
+*+ Resumen @32,509
+  Resumen @137,543
+* Avisos @32,635
+  Avisos @137,669
+* Usuarios @32,761
+  Usuarios @137,795
+* Tiendas @32,887
+  Tiendas @137,921
+* Pedidos del marketplace @32,1013
+  Pedidos del marketplace @137,1047
+* Direcciones @32,1139
+  Direcciones @137,1173
+* Planes @32,1265
+  Planes @137,1299
+* Entregas @32,1391
+  Entregas @137,1425
+* Moneda @32,1517
+  Moneda @137,1551
+* Productos en revisión @32,1643
+  Productos en revisión @137,1677
+* Portada de la Tienda @32,1769
+  Portada de la Tienda @137,1803
+* Codificadores @32,1895
+  Codificadores @137,1929
+  A @84,2049
+  admin@lab.example @169,2025
+  Superadministrador · admin@lab.example @169,2084
+* Comprar en AgeStyles @32,2154
+  Comprar en AgeStyles @137,2181
+* Cerrar sesión @32,2264
+  Cerrar sesión @137,2291
+  Administración de AgeStyles @205,141
+* Tiendas del marketplace. Secciones de Administración @158,184
+  Tiendas del marketplace @158,201
+* Notificaciones, 13 sin leer @949,157
+*F Buscar tienda @149,349
+*+ Todas · 5 @42,492
+  Todas · 5 @81,529
+* Abiertas · 5 @294,492
+  Abiertas · 5 @333,529
+* Demo · Juguetería Arcoíris, Abierta @42,655
+  Demo · Juguetería Arcoíris @210,694
+  @demo-jugueteria @210,766
+  Desde 27 dic 2026 @210,830
+  Abierta @107,907
+* Demo · Belleza Vedado, Abierta @42,1035
+  BV @107,1139
+  Demo · Belleza Vedado @210,1074
+  @demo-belleza @210,1146
+  Desde 27 dic 2026 @210,1210
+  Abierta @107,1287
+* Demo · Bodega La Esquina, Abierta @42,1415
+  Demo · Bodega La Esquina @210,1454
+  @demo-bodega @210,1526
+  Desde 27 dic 2026 @210,1590
+  Abierta @107,1667
+* Demo · Moda Malecón, Abierta @42,1794
+  Demo · Moda Malecón @210,1833
+  @demo-moda-malecon @210,1905
+  Desde 27 dic 2026 @210,1969
+  Abierta @107,2046
+* Cerrar @0,0
+  Demo · Bodega La Esquina @42,442
+* Cerrar @923,424
+  Abierta @110,595
+  @demo-bodega · agestylesdevelop+demo-bodega@gmail.com · +5350000003 @84,688
+  Tienda de demostración: alimentos y bebidas. @84,820
+* Suspender @84,906
+  Suspender @133,940
+* Cerrar definitivamente @413,906
+  Cerrar definitivamente @462,940
+* Eliminar tienda @84,1058
+  Eliminar tienda @133,1092
+* Editar información pública @84,1210
+  Editar información pública @292,1244
+  Equipo @84,1399
+  Pedro Demo Bodega @84,1498
+  agestylesdevelop+demo-bodega@gmail.com @84,1565
+  Propietario @810,1511
+  Invitar a la tienda @84,1740
+*F correo@ejemplo.com @84,1823
+  Rol en la tienda @84,1976
+*+ Administración @84,1976
+  Administración @123,2013
+* Gestor de inventario @438,1976
+  Gestor de inventario @477,2013
+* Gestor de pedidos @869,1976
+  Gestor de pedidos @908,2013
+* Invitar a la tienda @84,2128
+  Invitar a la tienda @378,2162
+* Cerrar @0,0
+  Cerrar definitivamente @42,1796
+* Cerrar @923,1778
+  Demo · Bodega La Esquina: La tienda deja de vender y su equipo pierde el acceso. Sus pedidos y su historial se @84,1946
+* Cancelar @84,2127
+  Cancelar @133,2161
+* Confirmar @377,2127
+  Confirmar @426,2161
+[salida 0]
