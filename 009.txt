@@ -1,0 +1,29 @@
+* Cerrar [0,0 1080x2400]
+  Vestido de lino [42,252 881x78]
+* Cerrar [923,234 115x115]
+  Publicado [68,363 143x43]
+  Hay cambios en revisión. Podrás editar otra vez cuando AgeStyles los revise. [147,492 860x116]
+  Foto del producto [120,682 840x665]
+* Descargar foto [687,1210 116x116]
+* Compartir foto [824,1210 115x116]
+  Información [42,1426 996x61]
+  Vestido fresco de lino, corte midi. Producto de demostración. [42,1508 996x116]
+  Variantes (4) [42,1703 996x61]
+  S [42,1802 996x54]
+  DEMO-MODA-MALECON-VESTIDO-LINO-1 [42,1856 996x50]
+  M [42,1959 996x54]
+  DEMO-MODA-MALECON-VESTIDO-LINO-2 [42,2013 996x50]
+  L [42,2117 996x54]
+  DEMO-MODA-MALECON-VESTIDO-LINO-3 [42,2171 996x50]
+  XL [42,2274 996x54]
+  DEMO-MODA-MALECON-VESTIDO-LINO-4 [42,2328 996x50]
+pending|UPDATE|{"field": "title", "value": "Vestido de lino verde", "previous_value": "Vestido de lino"}
+pending|VARIANT_REMOVE|{"variant_id": "variant_01MATSH0A3T553S2ED74SB456Y"}
+03:48:39 GET 200 /negocio/vendor/agestyles/products/prod_01MATSH07X2VJEWJ5BVBQGD8EB/changes 
+03:51:31 GET 200 /negocio/vendor/agestyles/products/prod_01MATSH07X2VJEWJ5BVBQGD8EB/changes 
+03:54:30 POST 202 /negocio/vendor/agestyles/products/prod_01MATSH07X2VJEWJ5BVBQGD8EB/changes 
+{"id":"prodch_01MATT5EYZV4F9ASPQCX7EF2JS","object":"product_change","deleted":true}
+Vestido de lino verde|S|
+Vestido de lino verde|M|
+Vestido de lino verde|L|
+[salida 0]
