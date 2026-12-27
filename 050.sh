@@ -1,0 +1,3 @@
+tel sube 3; tel tap "agestylesdevelop+demo-moda-gestor"; tel tap "Añadir Vestido de lino · M"; sleep 1; tel tap "Añadir Blusa de algodón bordada · S / Blanco"; sleep 1; tel foto a1; tel baja 4; tel foto a2; tel tap "Confirmar pedido cobrado"; sleep 2; tel ui | tail -8; tel foto a3; tel tap "Confirmar" || tel tap "Registrar"; sleep 6; tel ui | head -14; tel foto a4
+docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c "select to_jsonb(s) from agestyles_agent_sale s order by created_at desc limit 2; select kind,amount,status from agestyles_commission_entry" 
+hoja a.jpg a1.jpg a2.jpg a3.jpg a4.jpg
