@@ -1,0 +1,71 @@
+* Cerrar el mensaje @0,0
+  Verificar pago @63,786
+  Confirmas que llegaron 1,00 USD del pedido #7 (referencia SUSek3m). @117,1113
+* Sí, verificar @117,1282
+  Sí, verificar @434,1316
+* Cancelar @117,1434
+  Administración de AgeStyles @205,141
+* Pedidos del marketplace. Secciones de Administración @158,184
+  Pedidos del marketplace @158,201
+* Notificaciones, 15 sin leer @949,157
+  Marketplace · Todas las tiendas @42,345
+  No se pudo verificar: comprueba que el importe coincide con el pedido. @165,484
+* Recargar datos @87,621
+  Recargar datos @395,655
+  Pagos por verificar (1) @42,860
+  Pedido #6 @42,194
+* Cerrar @820,170
+  Cerrar @869,204
+  Demo · Moda Malecón · 27 dic 2026 @42,380
+  Pedido @42,442
+  Pago @276,442
+  Entrega @488,442
+  Pendiente @68,519
+  Cobrado @302,519
+  Entregada @514,519
+  Artículos @42,622
+  Vestido de lino @82,734
+  M · 2 unidades · 2 entregadas · 0 pendientes @82,798
+  0,00 USD @849,764
+  Comprador y entrega @42,920
+  Ana Prueba @82,1032
+  ana-1798371161458@lab.example · 51234567 @82,1096
+  Entrega a domicilio @82,1214
+  Dirección de entrega @82,1339
+  Calle 13 #51, Plaza de la Revolución, La Habana @82,1403
+  Importes del pedido @42,1526
+  Subtotal @82,1660
+  0,00 USD @849,1661
+  Envío @82,1807
+  3,00 USD @849,1808
+  Total @82,1954
+  3,00 USD @849,1955
+  Seguimiento de entrega @42,2104
+  Entregado @82,2216
+  Envío 1 · 27 dic 2026 @82,2280
+  Pedido #6 @42,194
+* Cerrar @820,170
+  Cerrar @869,204
+  Dirección de entrega @82,379
+  Calle 13 #51, Plaza de la Revolución, La Habana @82,443
+  Importes del pedido @42,566
+  Subtotal @82,700
+  0,00 USD @849,701
+  Envío @82,847
+  3,00 USD @849,848
+  Total @82,994
+  3,00 USD @849,995
+  Seguimiento de entrega @42,1144
+  Entregado @82,1256
+  Envío 1 · 27 dic 2026 @82,1320
+  Despachado @82,1416
+  Envío 1 · 27 dic 2026 @82,1480
+  Listo para envío @82,1577
+  Envío 1 · 27 dic 2026 @82,1641
+  Preparación iniciada @82,1738
+  Envío 1 · 27 dic 2026 @82,1802
+* Cerrar devoluciones @42,1961
+  Cerrar devoluciones @351,1995
+  Recibida · 2 uds. · Defecto @42,2118
+  No hay unidades disponibles para devolución en un único almacén. @42,2201
+[salida 0]
