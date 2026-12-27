@@ -1,0 +1,60 @@
+id|text||not null|
+seller_id|text||not null|
+agent_id|text||not null|
+source|text||not null|
+order_id|text|||
+payment_method|text||not null|
+status|text||not null|
+currency_code|text||not null|
+total|numeric||not null|
+raw_total|jsonb||not null|
+lines|jsonb||not null|
+note|text|||
+created_at|timestamp with time zone||not null|now()
+updated_at|timestamp with time zone||not null|now()
+deleted_at|timestamp with time zone|||
+request_id|text|||
+ERROR:  column "commission_amount" does not exist
+LINE 1: select commission_amount, product_amount from agestyles_agen...
+               ^
+comp.jpg: 1 file pushed, 0 skipped. 2.7 MB/s (70236 bytes in 0.025s)
+  Seguimiento: Pedido recibido, paso 1 de 5. La tienda empezará a preparar tu pedido. [81,275 918x47]
+  La tienda empezará a preparar tu pedido. [112,275 856x15]
+  Pago del pedido [81,386 918x57]
+  Importe de esta tienda [81,485 371x51]
+  42,30 USD [827,485 171x51]
+  Moneda de pago [81,580 918x126]
+* Pagar en USD [81,580 304x126]
+  Pagar en USD [120,617 225x51]
+*+ Pagar en CUP [406,580 308x126]
+ + Pagar en CUP [445,617 229x51]
+  Importe a pagar [81,748 263x51]
+  41.030 CUP [802,748 196x51]
+  Tasa fijada: 970 CUP por USD. El importe no cambia aunque la tasa varíe; válido hasta 28/12/2026, 11:33:43. [81,842 918x137]
+  Confirma con esta tienda cómo pagar. Después, adjunta aquí el comprobante del importe indicado. [81,1005 918x94]
+* Consultar el pago por WhatsApp [81,1126 918x126]
+  Consultar el pago por WhatsApp [235,1160 609x57]
+* Adjuntar comprobante [81,1278 918x126]
+  Adjuntar comprobante [328,1312 423x57]
+  Vestido de lino [81,1457 521x54]
+  M [627,1459 32x51]
+  Cant. 1 [686,1459 116x51]
+  28,80 USD [828,1459 170x51]
+  Seguimiento del artículo [81,1548 918x47]
+  Sin preparar [81,1606 918x51]
+  Sombrero de yarey [81,1709 580x54]
+  Cant. 1 [686,1711 116x51]
+  13,50 USD [828,1711 170x51]
+  Seguimiento del artículo [81,1800 918x47]
+  Sin preparar [81,1858 918x51]
+  Total [81,1979 83x51]
+  42,30 USD [827,1979 171x51]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+*+ Cuenta [818,2181 254x135]
+  Cuenta [894,2267 102x43]
+[salida 0]
