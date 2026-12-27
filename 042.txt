@@ -1,0 +1,13 @@
+cart_01MAV4QMRFZ2WE9TGZQ91ETXC3|cus_01MAV3M31QC05DG09JETJPMR4F|ana@lab.example||0
+cart_01MAV44V7CAV66DWH17GW5NY34|cus_01MAV4HAH87VCRW0GCANMBJTDQ|pepe@lab.example|2026-12-27 06:59:07.215+00|3
+cart_01MAV2QN7P7M1946G6BYDZZEAC|cus_01MAV3M31QC05DG09JETJPMR4F|ana@lab.example||1
+* Guardar Vestido de lino en favoritos [398,992 105x105]
+NO ENCONTRADO: Guardar Mochila
+NO ENCONTRADO: Guardar Café
+NO ENCONTRADO: Agregar
+* Abrir menú de navegación | AgeStyles | * Notificaciones | *F vestidocafe | * Borrar búsqueda | * Filtros | Categorías | *+ Todos los productos | * Alimentos y bebidas | * Audio | Resultados del catálogo | 0 productos | * Ordenar por: Recomendados | Recomendados | No encontramos resultados para «vestidocafe» | * Ayúdame a buscar en todas las tiendas | Explora otras categorías | * Belleza y cuidado personal | * Papelería | * Juguetes | * Quitar la búsqueda | *+ Catálogo | * Carrito | * Favoritos | * Cuenta | 
+NO ENCONTRADO: 1 kg
+NO ENCONTRADO: Aumentar cantidad
+NO ENCONTRADO: Agregar al carrito
+* Abrir menú de navegación | Favoritos | *+ Productos, 0 | Productos | 0 | * Tiendas, 0 | Tiendas | Guarda tus favoritos | Toca el corazón de un producto para encontrarlo aquí. | * Explorar productos | * Catálogo | * Carrito | * Cuenta | 
+[salida 0]
