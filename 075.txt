@@ -1,0 +1,7 @@
+Night mode: no
+* Abrir menú de navegación | Carrito | Tu carrito está vacío | Añade productos desde el catálogo para empezar. | * Explorar productos | * Catálogo | * Favoritos | * Cuenta | Quitado del carrito | 
+--------- beginning of main
+12-27 07:05:38.487  8804  8836 E ReactNativeJS: 'Failed to complete order:', { [Error: Not enough stock available for item iitem_01MAV2FEGXRA4TQJB4KY6D9VFG at location sloc_01MAV2FE7N1QRQM0Z122A390GV] statusText: '', status: 400 }
+12-27 07:26:19.008 22641 22670 E ReactNativeJS: 'Failed to complete order:', { [Error: lab] statusText: '', status: 503 }
+
+[salida 0]
