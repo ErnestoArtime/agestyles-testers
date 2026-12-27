@@ -1,0 +1,11 @@
+* Abrir menú de navegación [53,143 115x116]
+* Iniciar sesión [101,1274 878x126]
+* Crear una cuenta [101,1437 878x126]
+* Catálogo [8,2181 254x135]
+* Carrito [278,2181 254x135]
+* Favoritos [548,2181 254x135]
+*+ Cuenta [818,2181 254x135]
+Night mode: yes
+Night mode: no
+
+[salida 0]
