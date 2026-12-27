@@ -1,0 +1,28 @@
+* Volver a Mi cuenta | Direcciones de entrega | * Notificaciones | *F Casa, trabajo, casa de mamá… | *F Ana Maria | *F Lopez | *F Calle 23 no 456 entre F y G | Sin coincidencias. Puedes marcar el punto. | Municipio de La Habana | * Municipio de La Habana, Plaza de la Revolución | Plaza de la Revolución | Ubicación en el mapa (opcional). Algunas tiendas calculan la entrega por distancia. | * Marcar en el mapa | * Usar mi ubicación | *F 12 | Usar como dirección principal | *+ (sin nombre) | * Cancelar | * Guardar dirección | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+* Volver a Mi cuenta | Direcciones de entrega | * Notificaciones | Guarda tus direcciones para futuras compras. | * Añadir dirección | Calle 23 no 456 entre F y G | Principal | Ana Maria Lopez | Calle 23 no 456 entre F y G, Plaza de la Revolución | Tel. 12 | * Editar | * Eliminar | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+06:44:07 POST 200 /store/customers/me/addresses 
+06:44:07 GET 200 /store/customers/me/addresses?limit=50 
+NO ENCONTRADO: Marcar en el mapa
+* Volver a Mi cuenta [42,143 116x116]
+  Direcciones de entrega [158,165 765x71]
+* Notificaciones [923,143 115x116]
+  Guarda tus direcciones para futuras compras. [42,317 996x53]
+* Añadir dirección [42,386 996x126]
+  Añadir dirección [385,420 309x57]
+  Calle 23 no 456 entre F y G [210,613 481x54]
+  Principal [836,619 127x43]
+  Ana Maria Lopez [90,717 900x58]
+  Calle 23 no 456 entre F y G, Plaza de la Revolución [90,801 900x53]
+  Tel. 12 [90,880 900x53]
+* Editar [90,993 97x51]
+* Eliminar [234,993 137x51]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+* 1, Carrito [278,2181 254x135]
+  1 [404,2186 50x50]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+*+ Cuenta [818,2181 254x135]
+ + Cuenta [894,2267 102x43]
+[salida 0]
