@@ -1,0 +1,91 @@
+  Administración de AgeStyles @205,141
+* Planes. Secciones de Administración @158,184
+  Planes @158,201
+* Notificaciones, 15 sin leer @949,157
+  Qué ver @42,345
+*+ Tiendas (6) @42,345
+  Tiendas (6) @81,382
+* Pagos por revisar (0) @332,345
+  Pagos por revisar (0) @371,382
+* Planes (1) @777,345
+  Planes (1) @816,382
+* Cómo pagan [1043,345 -5x126]
+*F Buscar tienda @149,512
+  Estado del plan @42,655
+*+ Todas (6) @42,655
+  Todas (6) @81,692
+* Al día (0) @300,655
+  Al día (0) @339,692
+* Vencen pronto (0) @548,655
+  Vencen pronto (0) @587,692
+* Vencidas (0) @942,655
+  Vencidas (0) @981,692
+* Demo · Belleza Vedado, Todo incluido, Sin plan @42,818
+  Demo · Belleza Vedado @81,857
+  Sin plan @857,870
+  Todo incluido @81,963
+* Demo · Bodega La Esquina, Todo incluido, Sin plan @42,1082
+  Demo · Bodega La Esquina @81,1121
+  Sin plan @857,1134
+  Todo incluido @81,1227
+* Demo · ElectroHogar Habana, Todo incluido, Sin plan @42,1347
+  Demo · ElectroHogar Habana @81,1386
+  Sin plan @857,1399
+  Todo incluido @81,1492
+* Demo · Juguetería Arcoíris, Todo incluido, Sin plan @42,1611
+  Demo · Juguetería Arcoíris @81,1650
+  Sin plan @857,1663
+  Todo incluido @81,1756
+* Demo · Moda Malecón, Todo incluido, Sin plan @42,1875
+  Demo · Moda Malecón @81,1914
+  Sin plan @857,1927
+  Todo incluido @81,2020
+* Tienda Nora RXIZR, Todo incluido, Sin plan @42,2139
+  Tienda Nora RXIZR @81,2178
+  Sin plan @857,2191
+  Todo incluido @81,2284
+  Planes @158,201
+* Notificaciones, 15 sin leer @949,157
+  Qué ver @42,303
+*+ Tiendas (6) @42,303
+  Tiendas (6) @81,303
+* Pagos por revisar (0) @332,303
+  Pagos por revisar (0) @371,303
+* Planes (1) @777,303
+  Planes (1) @816,303
+* Cómo pagan [1043,303 -5x86]
+*F Buscar tienda @149,430
+  Estado del plan @42,573
+*+ Todas (6) @42,573
+  Todas (6) @81,610
+* Al día (0) @300,573
+  Al día (0) @339,610
+* Vencen pronto (0) @548,573
+  Vencen pronto (0) @587,610
+* Vencidas (0) @942,573
+  Vencidas (0) @981,610
+* Demo · Belleza Vedado, Todo incluido, Sin plan @42,736
+  Demo · Belleza Vedado @81,775
+  Sin plan @857,788
+  Todo incluido @81,881
+* Demo · Bodega La Esquina, Todo incluido, Sin plan @42,1000
+  Demo · Bodega La Esquina @81,1039
+  Sin plan @857,1052
+  Todo incluido @81,1145
+* Demo · ElectroHogar Habana, Todo incluido, Sin plan @42,1265
+  Demo · ElectroHogar Habana @81,1304
+  Sin plan @857,1317
+  Todo incluido @81,1410
+* Demo · Juguetería Arcoíris, Todo incluido, Sin plan @42,1529
+  Demo · Juguetería Arcoíris @81,1568
+  Sin plan @857,1581
+  Todo incluido @81,1674
+* Demo · Moda Malecón, Todo incluido, Sin plan @42,1793
+  Demo · Moda Malecón @81,1832
+  Sin plan @857,1845
+  Todo incluido @81,1938
+* Tienda Nora RXIZR, Todo incluido, Sin plan @42,2057
+  Tienda Nora RXIZR @81,2096
+  Sin plan @857,2109
+  Todo incluido @81,2202
+[salida 0]
