@@ -1,0 +1,36 @@
+NO ENCONTRADO: Ver los productos de Demo · Bodega
+NO ENCONTRADO: Seguir
+* Abrir menú de navegación | Tiendas | *F malecon | * Cerca de mí | * Con envío | * Recogida | * Ver los productos de Demo · Moda Malecón | Demo · Moda Malecón | Tienda de demostración: ropa de mujer y de hombre. | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | * Cuenta | 
+NO ENCONTRADO: Información de la tienda
+* Abrir menú de navegación | Tiendas | *F malecon | * Cerca de mí | * Con envío | * Recogida | * Ver los productos de Demo · Moda Malecón | Demo · Moda Malecón | Tienda de demostración: ropa de mujer y de hombre. | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | * Cuenta | 
+* Abrir menú de navegación | Favoritos | * Productos, 1 | Productos | 1 | *+ Tiendas, 0 | + Tiendas | + 0 | Todavía no sigues ninguna tienda. Síguelas para encontrarlas aquí y, si quieres, enterarte de sus productos nu | * Ver tiendas | * Catálogo | * 1, Carrito | Carrito | * Cuenta | 
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 1 de 3: Entrega [0,275 1080x159]
+  1 [122,330 20x47]
+  Entrega [155,328 128x51]
+  2 [477,330 20x47]
+  Envío [510,328 92x51]
+  3 [818,330 20x47]
+  Pago [851,328 86x51]
+  Tu pedido [76,510 928x65]
+  2 × Café molido de Sierra Maestra [202,596 598x51]
+  1 kg [202,647 598x51]
+  30,00 USD [830,621 173x51]
+  Subtotal [76,757 137x51]
+  30,00 USD [832,757 171x51]
+  Envío [76,862 89x51]
+  Por confirmar [775,862 228x51]
+  Información de contacto [42,1038 996x71]
+*F ana@lab.example [42,1161 996x126]
+  Dirección de envío [42,1371 996x71]
+*+ ● Trabajo, Obispo 12 · Centro Habana · Ana Maria Lopez [42,1495 996x182]
+  ● Trabajo [77,1530 926x55]
+  Obispo 12 · Centro Habana · Ana Maria Lopez [77,1590 926x51]
+* + Usar otra dirección [42,1698 996x125]
+  + Usar otra dirección [77,1733 926x54]
+  Usar misma dirección para facturación [42,1904 874x57]
+*+ Usar misma dirección para facturación [916,1897 122x71]
+* Continuar [53,2180 975x126]
+  Continuar [449,2214 183x57]
+[salida 0]
