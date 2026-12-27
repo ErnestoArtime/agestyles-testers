@@ -1,0 +1,12 @@
+UPDATE 1
+UPDATE 1
+*F Motivo (lo verá el equipo de la tienda) [84,1964 912x126]
+* Confirmar [377,2128 288x126]
+  Confirmar [426,2162 188x57]
+NO ENCONTRADO: Confirmar
+Demo · Bodega La Esquina|open|
+Demo · Juguetería Arcoíris|open|
+Demo · Belleza Vedado|open|
+Demo · Moda Malecón|open|
+Demo · ElectroHogar Habana|open|
+[salida 0]
