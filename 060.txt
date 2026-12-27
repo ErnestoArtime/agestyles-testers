@@ -1,0 +1,5 @@
+/store/order-groups?offset=0&limit=20&order=-created_at&fields=id%2Cdisplay_id%2Ccreated_at%2Cseller_count%2Ctotal%2Corders.id%2Corders.display_id%2Corders.curr 
+{"order_groups":[{"id":"og_01MAV56HVJNDTTQ9WSGMPRYZ8E","display_id":3,"total":2,"orders":[{"id":"order_01MAV56HVVRT3JCAFZVS0D5C9S","display_id":4,"status":"pending"}]}],"count":1,"offset":0,"limit":20}
+ Detalles de compra | Compra no disponible | Puede que se haya eliminado o pertenezca a otra cuenta. | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | 
+NO ENCONTRADO: Marcar todo
+[salida 0]
