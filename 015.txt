@@ -1,0 +1,13 @@
+*F Al lado del antiguo DHL [82,410 918x126]
+* Quitar el punto del mapa [82,1839 408x116]
+  Quitar el punto del mapa [82,1871 408x51]
+  Mostrar la ubicación exacta a los clientes [82,2019 765x51]
+  Ven tu dirección, el botón «Cómo llegar» y a qué distancia estás. [82,2070 765x96]
+*+ Mostrar la ubicación exacta a los clientes [877,2056 122x71]
+Demo · Moda Malecón {'address': {'area': 'Plaza de la Revolución', 'city': 'La Habana', 'line': 'Calle 23', 'reference': None}, 'location': {'lat': 23.131099, 'lng': -82.394448}, 'location_public': False}
+Demo · ElectroHogar Habana None None False
+Demo · Moda Malecón Plaza de la Revolución {'lat': 23.131099, 'lng': -82.394448} True
+Demo · Bodega La Esquina None None True
+Demo · Belleza Vedado None None False
+Demo · Juguetería Arcoíris None None True
+[salida 0]
