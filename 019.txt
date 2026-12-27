@@ -1,0 +1,20 @@
+{"agestyles_cup_per_usd": {"rate": 970, "source": "elTOQUE (web)", "updated_at": "2026-12-27T11:30:05.329Z", "base_currency": "usd", "currency_code": "cup", "source_updated_at": "2026-12-27T06:26:56.000Z"}}
+ERROR:  column "seller_id" does not exist
+LINE 1: select id,seller_id,rate,currency_code,* from agestyles_orde...
+                  ^
+HINT:  Perhaps you meant to reference the column "agestyles_order_quote.seller_ids".
+4 10 ["id","display_id","status","currency_code","total","subtotal","item_total","shipping_total","tax_total","shipping_address","items","seller"] {"id":"ordaddr_01MAVMCPA31ETJF7S7KB8JRDTR"} undefined
+3 42.3 ["id","display_id","status","currency_code","total","subtotal","item_total","shipping_total","tax_total","shipping_address","items","seller"] {"id":"ordaddr_01MAVMCPA331GWS7CFS8ZT371B"} undefined
+11:33:14 GET 200 /store/order-groups/og_01MAVMCP9KNG84V8MH7127KSFQ?fields=id%2Cdisplay_id%2Ccreated_at%2Cseller_count%2Ctotal%2Corders.id%2Corders.display_id%2Corders.currency_c 
+11:34:11 GET 200 /store/order-groups/og_01MAVMCP9KNG84V8MH7127KSFQ 
+1798370003404-demo-electrohogar-auriculares-bt.webp
+1798370003404-demo-electrohogar-auriculares-bt__w400.webp
+1798370003404-demo-electrohogar-auriculares-bt__w800.webp
+1798370003609-demo-electrohogar-altavoz-portatil.webp
+1798370003609-demo-electrohogar-altavoz-portatil__w400.webp
+1798370003609-demo-electrohogar-altavoz-portatil__w800.webp
+1798370003777-demo-electrohogar-cargador-rapido.webp
+1798370003777-demo-electrohogar-cargador-rapido__w400.webp
+1798370003777-demo-electrohogar-cargador-rapido__w800.webp
+1798370003955-demo-electrohogar-funda-movil.webp
+[salida 0]
