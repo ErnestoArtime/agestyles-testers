@@ -1,0 +1,41 @@
+id email token_hash accepted expires_at role_id seller_id metadata created_at updated_at deleted_at meminv_8edc7ed1-ed3d-48f8-b009-4a5841ebf0e9|nuevo1@lab.example|ffcabcd7c20509a8663a5d686cc4000a63d2899a7caf41e3c8a5ff233be3ff57|f|2027-01-03 11:39:39.813+00|role_seller_order_management|sel_01MAVK7RX6MTZWW87XM4DZ1GE2||2026-12-27 11:39:39.813+00|2026-12-27 11:39:39.813+00|
+2068:[32minfo[39m:    Member invite with email: nuevo1@lab.example, seller_id: sel_01MAVK7RX6MTZWW87XM4DZ1GE2, already exists.
+201  [
+  'id',
+  'email',
+  'accepted',
+  'expires_at',
+  'role_id',
+  'seller_id',
+  'token'
+] 373
+volver a invitar a la caducada: 400 Member invite with email: cad@lab.example, seller_id: sel_01MAVK7RX6MTZWW87XM4DZ1GE2, already exists.
+bodega 201  TOK eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Im1lbWludl82Yzc5MjkyZS03OTk0LTQ2NGUtODFlNS0yMjAzOTc1ZGVlN2YiLCJlbWFpbCI6ImFnZXN0eWxlc2RldmVsb3ArZGVtby1ib2RlZ2FAZ21haWwuY29tIiwic2VsbGVyX25hbWUiOiJEZW1vIMK3IE1vZGEgTWFsZWPDs24iLCJleGlzdGluZ19tZW1iZXIiOnRydWUsImlhdCI6MTc5ODM3MTY0MiwiZXhwIjoxNzk4OTc2NDQyLCJqdGkiOiJlMmNhNzVlMi02NmQxLTRmOTYtYjMyMC00OWYzZGYxNTRhZjQifQ.ATwMfkkH-6w7NK6o1sbhgwJbXblDp9FZ0fB9G1CRaVE
+TOK2 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Im1lbWludl80Nzc2NjA5OC01MGMzLTQyYTMtYmEwMi0wNzc5MzE3NzY1MDEiLCJlbWFpbCI6Im51ZXZvMkBsYWIuZXhhbXBsZSIsInNlbGxlcl9uYW1lIjoiRGVtbyDCtyBNb2RhIE1hbGVjw7NuIiwiZXhpc3RpbmdfbWVtYmVyIjpmYWxzZSwiaWF0IjoxNzk4MzcxNjQyLCJleHAiOjE3OTg5NzY0NDIsImp0aSI6IjkzMzRlMWVkLWQzMTQtNDMwNy1hYWRlLWVmZTJlMjM0MjJiNiJ9.JbAsSzWPE3jzJtMdyhaW6tE3qg2M9X8BneQRjVKnHAw
+Starting: Intent { act=android.intent.action.VIEW dat=agestyles-business-lab://aceptar-equipo/... }
+NO ENCONTRADO: Don
+  AgeStyles @42,147
+  Únete al equipo @90,318
+  Te han invitado a una tienda de AgeStyles. Si ya tienes cuenta de Negocio, usa tu contraseña; si no, elige una @90,423
+  Nombre @90,654
+*F Nombre @90,726
+  Apellidos @90,899
+*F Apellidos @90,971
+  Correo @90,1145
+*F El correo de la invitación @90,1217
+  Contraseña @90,1390
+*F Al menos 8 caracteres @90,1462
+* Mostrar contraseña @869,1462
+* Entrar al equipo @90,1635
+  Entrar al equipo @391,1669
+  AgeStyles @42,147
+  Únete al equipo @90,318
+  Te han invitado a una tienda de AgeStyles. Si ya tienes cuenta de Negocio, usa tu contraseña; si no, elige una @90,423
+  Escribe tu nombre. @205,690
+  Nombre @90,817
+*F Nombre @90,889
+  Apellidos @90,1063
+*F Apellidos @90,1135
+  Correo @90,1308
+*F El correo de la invitación @90,1380
+[salida 0]
