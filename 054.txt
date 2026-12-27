@@ -1,0 +1,34 @@
+07:11:07 POST 201 /negocio/vendor/agestyles/commission-rules 
+{ message: 'Route not available in the seller lab' }
+99 400 {"type":"invalid_data","message":"El saldo disponible es 2.80; no se puede retirar más."}
+-1 400 {"type":"invalid_data","message":"Indica un importe a retirar mayor que cero."}
+0 400 {"type":"invalid_data","message":"Indica un importe a retirar mayor que cero."}
+1.5 201 {"commission_withdrawal":{"id":"cwdraw_01MAV5DPGC4Y8WDM8H16HXF3AE","seller_id":"sel_01MAV2FQGERT03WZM2EQ52FWP5","agent_id":"sagent_01MAV2FQN3A4FG1CZ49DK9C27S","
+1 201 {"commission_withdrawal":{"id":"cwdraw_01MAV5DPHTWBEF7XB5J17MJRGP","seller_id":"sel_01MAV2FQGERT03WZM2EQ52FWP5","agent_id":"sagent_01MAV2FQN3A4FG1CZ49DK9C27S","
+  Retiros pendientes (2) [42,365 996x61]
+  1,00 USD [82,479 436x51]
+  agestylesdevelop+demo-moda-gestor@gmail.com · 27 dic 2026 [82,530 436x119]
+* Confirmar entrega de 1,00 USD [543,507 223x116]
+  Entregado [569,539 170x51]
+* Rechazar retiro de 1,00 USD [792,507 208x116]
+  Rechazar [818,539 155x51]
+  1,50 USD [82,702 436x51]
+  agestylesdevelop+demo-moda-gestor@gmail.com · 27 dic 2026 [82,753 436x119]
+* Confirmar entrega de 1,50 USD [543,730 223x115]
+  Entregado [569,762 170x51]
+* Rechazar retiro de 1,50 USD [792,730 208x115]
+  Rechazar [818,762 155x51]
+  Ventas de la tienda [42,938 996x61]
+  2 × L / Blanco [82,1072 720x51]
+  +2,80 USD [828,1052 171x51]
+  Entrega en efectivo confirmada. [42,328 996x53]
+  Retiros pendientes (0) [42,449 996x61]
+  No hay retiros pendientes. [44,536 992x117]
+  Ventas de la tienda [42,692 996x61]
+  2 × L / Blanco [82,826 720x51]
+  +2,80 USD [828,806 171x51]
+  27 dic 2026 · Efectivo · 35,00 USD · agestylesdevelop+demo-moda-gestor@gmail.com [82,877 720x81]
+* Anular venta [838,862 162x115]
+  Anular [864,894 109x51]
+  Informe de ventas [42,1044 996x61]
+[salida 0]
