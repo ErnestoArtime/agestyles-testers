@@ -1,0 +1,42 @@
+*F Ramo de rosas [42,1095 996x126]
+*F Doce rosas rojas frescas [42,1309 996x294]
+*F 12 [42,1989 483x126]
+*F 0 [556,1989 482x126]
+*F Ramo de rosas [42,1095 996x126]
+*F Doce rosas rojas frescas [42,1309 996x294]
+*F 12 [42,1989 483x126]
+*F 5 [556,1989 482x126]
+* Cerrar [0,0 1080x2400]
+* Volver a la vista rápida [42,149 116x115]
+  Editar producto [157,167 881x78]
+  Publicado [68,278 143x43]
+  AgeStyles revisa el nombre, las fotos y las variantes antes de publicarlos. Los precios y las características  [42,376 996x150]
+  Sin fotos. [42,568 996x51]
+* Añadir fotos [42,645 147x147]
+  0 de 6 fotos. [42,818 996x48]
+  Información [42,946 996x61]
+  Nombre [42,1029 996x51]
+*F Ramo de rosas [42,1095 996x126]
+  Descripción [42,1243 996x51]
+*F Doce rosas rojas frescas [42,1309 996x294]
+  Variantes [42,1682 996x61]
+08:31:13 GET 200 /negocio/store/offers?limit=100&offset=0&region_id=reg_01MAV2F4YH6JFKB1AV2SSE81YR&seller_id=sel_01MAV9H9BQGRC0TMWE7QDJPJSR 
+08:31:19 GET 200 /negocio/vendor/products/prod_01MAV9ZE5AZ5C6SCS06VEZCYRW?fields=id,thumbnail,*images 
+08:31:19 GET 200 /negocio/vendor/agestyles/products/prod_01MAV9ZE5AZ5C6SCS06VEZCYRW/changes 
+08:31:19 GET 404 /negocio/vendor/agestyles/products/prod_01MAV9ZE5AZ5C6SCS06VEZCYRW/specifications {"type":"not_found","message":"Producto no encontrado en esta tienda."}
+08:31:44 GET 200 /negocio/vendor/products/prod_01MAV9ZE5AZ5C6SCS06VEZCYRW?fields=id,thumbnail,*images 
+08:31:44 GET 404 /negocio/vendor/agestyles/products/prod_01MAV9ZE5AZ5C6SCS06VEZCYRW/specifications {"type":"not_found","message":"Producto no encontrado en esta tienda."}
+08:32:05 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+08:32:27 POST 400 /negocio/vendor/agestyles/products/prod_01MAV9ZE5AZ5C6SCS06VEZCYRW/changes {"type":"invalid_data","message":"Tu tienda aún no tiene almacén. Pide a AgeStyles que lo active para poder vender."}
+opciones|0
+almacenes|0
+file:///home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/envio.mjs:7
+const c=(await j("/store/carts",{region_id:region})).cart; await j(`/store/carts/${c.id}/line-items`,{offer_id:o.id,quantity:1});
+                                                                                                                 ^
+
+TypeError: Cannot read properties of undefined (reading 'id')
+    at file:///home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/envio.mjs:7:114
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.18.0
+[salida 0]
