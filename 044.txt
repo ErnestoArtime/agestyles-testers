@@ -1,0 +1,51 @@
+200 
+comisión de la persona ya quitada: paid|32|2.56 | miembro: 0
+  Administración de AgeStyles @205,141
+* Solicitudes de categoría. Secciones de Administración @158,184
+  Solicitudes de categoría @158,201
+* Notificaciones, 23 sin leer @949,157
+*+ Pendientes @42,345
+  Pendientes @81,382
+* Todas @330,345
+  Todas @369,382
+  Solicitudes (1) @42,539
+  Sombreros @82,666
+  Pendiente @828,672
+  Demo · Moda Malecón · 27 dic 2026 · Propone como principal @81,738
+  Decisión @82,871
+*+ Crear categoría @82,871
+  Crear categoría @121,908
+* Usar una existente @437,871
+  Usar una existente @476,908
+* Rechazar @841,871
+  Rechazar @880,908
+  Nombre definitivo @82,1023
+*F Sombreros @82,1100
+  Dónde va @82,1253
+* Dónde va: Categoría principal (general) @82,1320
+  Categoría principal (general) @116,1350
+  Nota para la tienda (opcional) @82,1461
+  Envío 1 · 27 dic 2026 @82,1566
+  Preparación iniciada @82,1663
+  Envío 1 · 27 dic 2026 @82,1727
+* Cerrar devoluciones @42,1886
+  Cerrar devoluciones @351,1920
+  Registra solo mercancía recibida y apta para volver al inventario. El reembolso se gestiona por separado. @42,2043
+* Crema hidratante facial · Default · 1 disponibles @42,2169
+  Crema hidratante facial · Default · 1 disponibles @93,2203
+* Crema hidratante facial · Default · 1 disponibles [42,2169 996x126]
+  Pedido #7 @42,194
+* Cerrar @820,170
+  Cerrar @869,204
+  Demo · Belleza Vedado · 27 dic 2026 @42,380
+  Pedido @42,442
+  Pago @276,442
+  Entrega @726,442
+  Pendiente @68,519
+  Comprobante en revisión @302,519
+  Entregada @752,519
+  Artículos @42,622
+  Crema hidratante facial @82,734
+  Default · 1 unidad · 1 entregada · 0 pendientes @82,798
+  0,00 USD @849,764
+[salida 0]
