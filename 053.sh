@@ -1,0 +1,2 @@
+. $T/f.sh
+tel baja 3; I=$(tel ui | grep '^\*F' | grep -n "500\|Ej.: 5" | cut -d: -f1); echo idx $I; tel campo $((I-1)) ""; tel borra 4; nt; tel ui | grep -n "Guardar\b"; tel tap Guardar; sleep 4; grep commission-rules $T/puerta.log | grep POST | tail -1; tel foto a; tel baja 3; tel ui | grep '^\*F'; docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c "select tablename from pg_tables where tablename like '%commission%'"
