@@ -1,0 +1,21 @@
+* Reducir cantidad de blusa de algodón bordada · l / blanco [82,1284 116x116]
+  2 [197,1311 96x61]
+*! Aumentar cantidad de blusa de algodón bordada · l / blanco [292,1284 116x116]
+  USD c/u [588,1320 117x43]
+*F Nota (opcional): cliente, referencia… [81,1755 918x126]
+  Al confirmar, el pedido quedará cobrado y se descontará el stock del almacén elegido. [81,1902 918x94]
+  Total: Pendiente de precio [81,2033 918x61]
+* Confirmar pedido cobrado [82,2126 918x126]
+  Confirmar pedido cobrado [305,2162 471x54]
+* Cerrar el mensaje [0,0 1080x2400]
+  ¿Registrar la venta de 35,00 USD? [63,757 954x885]
+  ¿Registrar la venta de 35,00 USD? [139,994 802x69]
+  2 × Blusa de algodón bordada · L / Blanco. Quedará cobrada en efectivo y se descontarán las existencias. [117,1084 847x174]
+* Sí, registrar [117,1311 847x126]
+  Sí, registrar [431,1345 218x57]
+* Revisar [117,1463 847x126]
+  Revisar [469,1497 142x57]
+07:06:08 GET 200 /negocio/vendor/agestyles/agent-sales?view=catalog 
+07:06:48 GET 200 /negocio/vendor/agestyles/agent-sales?view=catalog 
+07:07:23 GET 200 /negocio/vendor/agestyles/agent-sales?view=catalog 
+[salida 0]
