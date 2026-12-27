@@ -1,0 +1,76 @@
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"Propietario","email":"agestylesdevelop+demo-electrohogar@gmail.com","password":"Demo-_Ax3L7RFgkK2"}
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"role_seller_inventory_management","email":"agestylesdevelop+demo-electrohogar-almacen@gmail.com","password":"Demo-14NPxfhC3sjR"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"Propietario","email":"agestylesdevelop+demo-moda-malecon@gmail.com","password":"Demo-7l8edDZpG89w"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"role_seller_order_management","email":"agestylesdevelop+demo-moda-gestor@gmail.com","password":"Demo-d1cFRbS1mibC"}
+DEMO_CREDENTIAL {"store":"Demo · Bodega La Esquina","role":"Propietario","email":"agestylesdevelop+demo-bodega@gmail.com","password":"Demo-_nq84Yz4NDYR"}
+DEMO_CREDENTIAL {"store":"Demo · Belleza Vedado","role":"Propietario","email":"agestylesdevelop+demo-belleza@gmail.com","password":"Demo-5VgbwdLa-Dnd"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"Propietario","email":"agestylesdevelop+demo-jugueteria@gmail.com","password":"Demo-kgAYqEr013Gc"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-71e5Hft37_QT"}
+178c0cbc-e793-41cc-9ff4-b391c37c0cd0
+3d954401-9a8c-4bef-acc9-e566b0efd5f3
+84494dcd-cc1d-4f52-8ddc-2fddcad07c4a.sh
+_github_workflow
+_runner_file_commands
+api.env
+api.log
+build.log
+c5c9b49f-fe83-4578-9432-319049fec227.sh
+c5d99b06-0a86-4ac0-8914-b4b39b9239f3.sh
+cuentas.txt
+ea609aac-7954-4c8f-b4d4-61a6f6c6b958.sh
+fotos
+g1.log
+g2.log
+g3.log
+lab-api.log
+mando
+media
+migrate.log
+p.json
+puerta.log
+ruta.log
+salida
+seed.log
+/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/entra.sh
+#!/usr/bin/env bash
+# entra.sh <tienda>: inicia sesión en Negocio con la cuenta ficticia de esa tienda
+P=$(grep "demo-$1@" "$T/cuentas.txt" | grep -oE '"password":"[^"]+' | cut -d'"' -f4)
+adb shell pm clear com.eavlabs.agestyles.businesslab >/dev/null
+tel abre negocio; tel campo 0 "agestylesdevelop+demo-$1@gmail.com"; tel campo 1 "$P"; tel tap Continuar; sleep 7
+* Abrir menú de navegación [11,143 126x126]
+  Resumen [158,171 755x71]
+* Notificaciones, 1 sin leer [949,149 115x115]
+  1 [1027,164 17x39]
+  Demo · Moda Malecón [94,380 891x92]
+  Propietario · @demo-moda-malecon [94,485 891x47]
+* Pedidos, 0 [58,585 321x241]
+  Pedidos [181,627 128x47]
+  0 [198,689 41x95]
+* Productos, 5 [379,585 322x241]
+  Productos [486,627 160x47]
+  5 [519,689 41x95]
+* Inventario, 19 [701,585 321x241]
+  Inventario [810,627 155x47]
+  19 [820,689 82x95]
+  Por atender [42,864 996x61]
+* 9 artículos con stock bajo, Quedan 2 unidades o menos por artículo. [45,952 990x200]
+  9 artículos con stock bajo [216,996 702x54]
+  Quedan 2 unidades o menos por artículo. [216,1060 702x48]
+  Accesos rápidos [42,1190 996x61]
+* Análisis de ventas [45,1278 990x152]
+  Análisis de ventas [171,1327 748x54]
+* Movimientos de inventario [45,1430 990x152]
+  Movimientos de inventario [171,1479 748x54]
+* Equipo y permisos [45,1582 990x152]
+  Equipo y permisos [171,1631 748x54]
+*+ Resumen [0,2188 216x136]
+  Resumen [51,2274 113x37]
+* Productos [216,2188 216x136]
+  Productos [262,2274 124x37]
+* Inventario [432,2188 216x136]
+  Inventario [479,2274 121x37]
+* Pedidos [648,2188 216x136]
+  Pedidos [707,2274 97x37]
+* Más [864,2188 216x136]
+  Más [945,2274 53x37]
+[salida 0]
