@@ -1,0 +1,53 @@
+* Cerrar @0,0
+  Adela Prueba @42,252
+* Cerrar @923,234
+  ADMINISTRACIÓN DEL MARKETPLACE @89,510
+  No administra el marketplace. @89,584
+* Dar administración @89,658
+  Dar administración @138,692
+  TIENDAS @89,826
+  Demo · Bodega La Esquina @123,933
+* Quitar de la tienda @652,935
+* Administración @123,1008
+  Administración @162,1045
+* Cerrar @0,0
+  Tere Tres @42,969
+* Cerrar @923,951
+  admin3@lab.example @78,1103
+  No se pudo completar la acción. El servicio no responde en este momento. Inténtalo en unos minutos. @78,1178
+  ADMINISTRACIÓN DEL MARKETPLACE @89,1403
+  No administra el marketplace. @89,1477
+* Dar administración @89,1551
+  Dar administración @138,1585
+  TIENDAS @89,1719
+  No forma parte del equipo de ninguna tienda. @89,1792
+  Añadir a una tienda @123,1901
+  Tienda @123,1976
+* Demo · Belleza Vedado @123,1976
+  Administración de AgeStyles @205,141
+* Portada de la Tienda. Secciones de Administración @158,184
+  Portada de la Tienda @158,201
+* Notificaciones, 20 sin leer @949,157
+  Todo guardado. @42,384
+*! Guardar portada @628,345
+  Guardar portada @677,379
+  Banners (0/8) @42,539
+  Sin banners, la Tienda muestra su presentación habitual. @44,626
+* Añadir banner @82,785
+  Añadir banner @408,819
+  Destacados (3/24) @42,987
+  Salen en la fila «Destacados» de la página inicial y primero en el catálogo. Los que no tengan existencias se  @44,1074
+  Aceite de girasol 1 L @239,1354
+*! Subir @82,1476
+* Bajar @213,1476
+* Quitar @345,1476
+  Altavoz portátil resistente al agua @239,1691
+* Subir @82,1813
+* Bajar @213,1813
+* Quitar @345,1813
+  Auriculares inalámbricos Bluetooth @239,2028
+* Subir @82,2150
+*! Bajar @213,2150
+* Quitar @345,2150
+*F Filtrar la lista de productos @81,2339
+[salida 0]
