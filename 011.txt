@@ -1,0 +1,11 @@
+NO ENCONTRADO: Usar Calle 13 #51
+NO ENCONTRADO: Usar Calle 13
+*F compra@lab.example [42,1081 996x126]
+*F Ana [42,1415 483x126]
+*F Prueba [556,1415 483x126]
+*F Calle 13 vedado [42,1572 996x126]
+NO ENCONTRADO: Entrega a domicilio
+NO ENCONTRADO: Ir al pago
+NO ENCONTRADO: Realizar pedido
+
+[salida 0]
