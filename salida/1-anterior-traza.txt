@@ -1,0 +1,46 @@
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: FATAL EXCEPTION: main
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: Process: com.eavlabs.agestyles.businesslab, PID: 3344
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: com.facebook.soloader.SoLoaderDSONotFoundError: couldn't find DSO to load: libreactnative.so
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	existing SO sources: 
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 		SoSource 0: ApplicationSoSource[DirectorySoSource[root = /data/app/~~75dPYDrvLDFVVUF4EFT0zA==/com.eavlabs.agestyles.businesslab-ys_eXSWhrGAcopgnuMq_LQ==/lib/arm64 flags = 0]]
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 		SoSource 1: DirectApkSoSource[root = [/data/app/~~75dPYDrvLDFVVUF4EFT0zA==/com.eavlabs.agestyles.businesslab-ys_eXSWhrGAcopgnuMq_LQ==/base.apk!/lib/x86_64]]
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 		SoSource 2: DirectorySoSource[root = /system/lib64 flags = 3]
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 		SoSource 3: DirectorySoSource[root = /vendor/lib64 flags = 3]
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	Native lib dir: /data/app/~~75dPYDrvLDFVVUF4EFT0zA==/com.eavlabs.agestyles.businesslab-ys_eXSWhrGAcopgnuMq_LQ==/lib/arm64
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.doLoadLibraryBySoName(SoLoader.java:1216)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoNameImpl(SoLoader.java:1078)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoName(SoLoader.java:943)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryOnAndroid(SoLoader.java:859)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:842)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:812)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxInterop.<clinit>(ReactNativeFeatureFlagsCxxInterop.kt:28)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxAccessor.override(ReactNativeFeatureFlagsCxxAccessor.kt:635)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlags.override(ReactNativeFeatureFlags.kt:414)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:97)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:43)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative(ReactNativeApplicationEntryPoint.java:31)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.eavlabs.agestyles.businesslab.MainApplication.onCreate(MainApplication.kt:48)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1316)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6998)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2236)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-27 03:03:53.898  3344  3344 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-27 03:03:53.903  1450  2261 W ctxmgr  : [FencePendingIntentCache]persistState called before cache is initialized. [CONTEXT service_id=47 ]
+12-27 03:03:53.908  1095  1363 D CellBroadcastConfigTracker-0: GsmConfiguringState message:2
+12-27 03:03:53.908  1095  1363 D CellBroadcastConfigTracker-0: GsmConfiguringState handle EVENT_CONFIGURATION_DONE with request:Request[mCbRangesRequest3gpp = [CellBroadcastIdRange[4352, 4354, 1, true], CellBroadcastIdRange[4355, 4355, 1, false], CellBroadcastIdRange[4356, 4356, 1, true], CellBroadcastIdRange[4370, 4379, 1, true], CellBroadcastIdRange[4380, 4382, 1, false], CellBroadcastIdRange[43
+12-27 03:03:53.908  1095  1363 D CellBroadcastConfigTracker-0: Failed to set gsm config
+12-27 03:03:53.908  1895  1895 E YouTubeMusic: Trying to detachMediaView when it wasn't the most recent MediaView Setter
+12-27 03:03:53.908  1360  1504 E CellBroadcastConfigService: fails to setCellBroadcastRanges, result = 2
+12-27 03:03:53.910   518   518 I DevicePolicyManager: Finished calculating hasIncompatibleAccountsTask
+12-27 03:03:53.910   518   518 D FastPairService: onReceive: ACTION_BOOT_COMPLETED.
+12-27 03:03:53.912   518   518 V FastPairService: invalidateScan: scan is disabled
+12-27 03:03:53.912   518   518 E NearbyManager: Cannot stop scan with this callback because it is never registered.
+12-27 03:03:53.914  1594  1594 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 1
+12-27 03:03:53.916   518   656 I RoleService: Granting default roles...

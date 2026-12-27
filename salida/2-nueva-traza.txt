@@ -1,0 +1,46 @@
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: FATAL EXCEPTION: main
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: Process: com.eavlabs.agestyles.businesslab, PID: 5853
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: com.facebook.soloader.SoLoaderDSONotFoundError: couldn't find DSO to load: libreactnative.so
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	existing SO sources: 
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 		SoSource 0: ApplicationSoSource[DirectorySoSource[root = /data/app/~~n_DIv69h1GZ28hIKhBntYw==/com.eavlabs.agestyles.businesslab-aWY6EdFY62wYusCz_KChxg==/lib/arm64 flags = 0]]
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 		SoSource 1: DirectApkSoSource[root = [/data/app/~~n_DIv69h1GZ28hIKhBntYw==/com.eavlabs.agestyles.businesslab-aWY6EdFY62wYusCz_KChxg==/base.apk!/lib/x86_64]]
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 		SoSource 2: DirectorySoSource[root = /system/lib64 flags = 3]
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 		SoSource 3: DirectorySoSource[root = /vendor/lib64 flags = 3]
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	Native lib dir: /data/app/~~n_DIv69h1GZ28hIKhBntYw==/com.eavlabs.agestyles.businesslab-aWY6EdFY62wYusCz_KChxg==/lib/arm64
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.doLoadLibraryBySoName(SoLoader.java:1216)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoNameImpl(SoLoader.java:1078)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoName(SoLoader.java:943)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryOnAndroid(SoLoader.java:859)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:842)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:812)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxInterop.<clinit>(ReactNativeFeatureFlagsCxxInterop.kt:28)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxAccessor.override(ReactNativeFeatureFlagsCxxAccessor.kt:635)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlags.override(ReactNativeFeatureFlags.kt:414)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:97)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:43)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative(ReactNativeApplicationEntryPoint.java:31)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.eavlabs.agestyles.businesslab.MainApplication.onCreate(MainApplication.kt:48)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1316)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6998)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2236)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-27 03:04:57.239  5853  5853 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-27 03:04:57.243   518  2215 W ActivityTaskManager:   Force finishing activity com.eavlabs.agestyles.businesslab/.MainActivity
+12-27 03:04:57.245   880   917 V WindowManagerShell: Transition requested: android.os.BinderProxy@80cc898 TransitionRequestInfo { type = CLOSE, triggerTask = null, remoteTransition = null, displayChange = null }
+12-27 03:04:57.254   518   581 I ActivityManager: Showing crash dialog for package com.eavlabs.agestyles.businesslab u0
+12-27 03:04:57.255  5208  5320 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=33, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/x86_64:/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-27 03:04:57.258  5208  5320 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-27 03:04:57.260   518   581 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 1000; state: ENABLED
+12-27 03:04:57.266   518   581 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 1000; state: ENABLED
+12-27 03:04:57.275  5208  5916 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-27 03:04:57.276   518  5919 I DropBoxManagerService: add tag=data_app_crash isTagEnabled=true flags=0x2
+12-27 03:04:57.285   518   636 D ConnectivityService: requestNetwork for uid/pid:10131/5208 activeRequest: null callbackRequest: 142 [NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-27 03:04:57.291   333  5936 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-27 03:04:57.293   518   809 D ConnectivityService: NetReassign [143 : null → 100] [c 0] [a 7] [i 1]

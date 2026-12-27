@@ -1,0 +1,22 @@
+14
+x86_64,arm64-v8a
+== anterior
+Performing Streamed Install
+Success
+primaryCpuAbi=arm64-v8a
+versionCode=16 minSdk=24 targetSdk=36
+versionName=1.5.1
+firstInstallTime=2026-12-27 03:03:45
+1-anterior: proceso  · fallos 1
+text="Sun, Dec 27" text="Gmail" text="Photos" text="YouTube" text="Phone" text="Messages" text="Chrome" text="AgeStyles Negocio" 
+== nueva encima
+Performing Streamed Install
+Success
+primaryCpuAbi=arm64-v8a
+versionCode=17 minSdk=24 targetSdk=36
+versionName=1.6.0
+firstInstallTime=2026-12-27 03:03:45
+2-nueva: proceso  · fallos 1
+text="Sun, Dec 27" text="Gmail" text="Photos" text="YouTube" text="Phone" text="Messages" text="Chrome" text="AgeStyles Negocio" 
+3-segundo-arranque: proceso  · fallos 1
+text="Sun, Dec 27" text="Gmail" text="Photos" text="YouTube" text="Phone" text="Messages" text="Chrome" text="AgeStyles Negocio" 
