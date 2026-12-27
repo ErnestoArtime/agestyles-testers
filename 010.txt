@@ -1,0 +1,12 @@
+  Cupón MIN60 [42,1473 761x51]
+* Quitar [823,1436 215x126]
+--
+  Subtotal [42,1599 137x51]
+  40,00 USD [867,1599 171x51]
+  Descuento [42,1688 175x51]
+  -3,20 USD [875,1688 163x51]
+  Total [73,1791 89x54]
+  36,80 USD [777,1784 229x67]
+  ≈ 14.720 CUP · referencia [600,1897 362x43]
+* Información sobre la tasa de cambio [970,1881 68x68]
+[salida 0]
