@@ -1,0 +1,51 @@
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"Propietario","email":"agestylesdevelop+demo-electrohogar@gmail.com","password":"Demo-ZY7XwVX4aMKS"}
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"role_seller_inventory_management","email":"agestylesdevelop+demo-electrohogar-almacen@gmail.com","password":"Demo-pExlBfMi98dc"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"Propietario","email":"agestylesdevelop+demo-moda-malecon@gmail.com","password":"Demo-npi85XzBtiAv"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"role_seller_order_management","email":"agestylesdevelop+demo-moda-gestor@gmail.com","password":"Demo-fXpF54uZtx8j"}
+DEMO_CREDENTIAL {"store":"Demo · Bodega La Esquina","role":"Propietario","email":"agestylesdevelop+demo-bodega@gmail.com","password":"Demo-J9VSbk7LcXau"}
+DEMO_CREDENTIAL {"store":"Demo · Belleza Vedado","role":"Propietario","email":"agestylesdevelop+demo-belleza@gmail.com","password":"Demo-58fYMShRQi9p"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"Propietario","email":"agestylesdevelop+demo-jugueteria@gmail.com","password":"Demo-BsJ22hUWzxLq"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-OUuBLoRzXldk"}
+335a2f8d-31c0-4aa7-84af-d3f36ed5a958
+8a8db9e4-4373-4cfd-aedf-7e93fb302f40.sh
+9bc1f80d-426f-4504-a212-416a4031d3c4.sh
+_github_workflow
+_runner_file_commands
+aab3ad2f-281c-40d2-abf0-591b1ec76eee
+ae608e32-9623-4d19-9d39-efe56ca56183.sh
+api.env
+api.log
+build.log
+cuentas.txt
+ebe724a9-8316-4642-ad61-fdd56502c845.sh
+fotos
+g1.log
+g2.log
+g3.log
+lab-api.log
+mando
+media
+migrate.log
+p.json
+puerta.log
+ruta.log
+salida
+seed.log
+* (sin nombre) [99,224 924x271]
+* Sun, Dec 27 [99,292 924x62]
+* Gmail [309,1479 210x272]
+* Photos [561,1479 210x272]
+* YouTube [813,1479 210x272]
+  Home [0,128 1080x2209]
+* Phone [76,1873 173x195]
+* Messages [328,1873 173x195]
+* Chrome [580,1873 173x195]
+* AgeStyles Negocio [832,1873 172x195]
+* Search [75,2125 929x165]
+* Google app [86,2144 126x126]
+* Voice search [741,2125 126x165]
+* Google Lens [867,2125 126x165]
+      topResumedActivity=ActivityRecord{72cb51d u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+        state=RESUMED delayedResume=false finishing=false
+  Resumed activities in task display areas (from top to bottom):
+[salida 0]
