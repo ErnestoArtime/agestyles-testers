@@ -1,0 +1,37 @@
+*F HOLA5 [42,1515 742x116]
+ms=3000 fallo=0
+ms=0 fallo=0
+07:24:43 GET 200 /store/agestyles/maintenance 
+07:24:43 GET 200 /store/agestyles/maintenance 
+07:25:08 POST 400 /store/agestyles/cart-coupon {"type":"invalid_data","message":"Ese cupón no existe o no es de ninguna tienda de tu carrito."}
+07:25:15 POST 200 /store/carts/cart_01MAV5SK7DAJVF2DED1JWYBKD7/line-items/cali_01MAV62AS603X4X0ZBWGC10903?fields=%2Bitems.%2A 
+07:25:16 POST 200 /store/carts/cart_01MAV5SK7DAJVF2DED1JWYBKD7/line-items/cali_01MAV62AS603X4X0ZBWGC10903?fields=%2Bitems.%2A 
+07:25:16 POST 200 /store/carts/cart_01MAV5SK7DAJVF2DED1JWYBKD7/line-items/cali_01MAV62AS603X4X0ZBWGC10903?fields=%2Bitems.%2A 
+ms=3000 fallo=0
+ms=0 fallo=0
+07:25:45 POST 201 /negocio/vendor/agestyles/inventory-movements 
+ms=0 fallo=503
+ms=3000 fallo=0
+ms=0 fallo=0
+07:26:26 POST 200 /negocio/vendor/agestyles/coupons 
+* Abrir menú de navegación [11,143 126x126]
+  Cupones [158,171 755x71]
+* Notificaciones, 8 sin leer [949,149 115x115]
+  8 [1027,164 17x39]
+  LAB10 [116,286 648x18]
+  5 % de descuento [116,309 648x48]
+  0 usos · 1 uso por comprador [116,362 648x48]
+* Pausar [796,286 170x91]
+  Pausar [822,305 117x51]
+  Crear un cupón [112,520 926x61]
+  Código [82,645 918x54]
+*F p. ej. BIENVENIDA5 [82,714 918x126]
+*+ Porcentaje (%) [82,872 451x127]
+  Porcentaje (%) [176,908 262x54]
+* Monto (USD) [554,872 446x127]
+  Monto (USD) [661,906 230x54]
+  Descuento (%) [82,1031 918x54]
+*F 5 [82,1100 918x126]
+  Compra mínima en tu tienda (USD, opcional) [82,1258 918x54]
+*F Compra mínima en tu tienda (USD, opcional) [82,1327 918x126]
+[salida 0]
