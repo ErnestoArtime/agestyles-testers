@@ -1,0 +1,14 @@
+  Entrega por tienda [42,995 996x71]
+* Entrega a domicilio, 2,00 USD [42,1202 996x208]
+  Entrega a domicilio [87,1247 908x57]
+* Recogida en tienda, Gratis [42,1442 996x208]
+  Recogida en tienda [87,1487 908x57]
+vío | 3 | Pago | Tu pedido | 2 × Café molido de Sierra Maestra | 1 kg | 30,00 USD | Subtotal | Gratis | Total | Método de pago | *+ Acordar el pago con la tienda. No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda | Acordar el pago con la tienda | No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda te confirme. | * Añadir código de gestor de venta | ¿Te atendió un gestor de venta? Añade su código | * Atrás | * Realizar pedido | 
+UPDATE 1
+ con la tienda | No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda te confirme. | * Añadir código de gestor de venta | ¿Te atendió un gestor de venta? Añade su código | * Atrás | * Realizar pedido | No se hizo el pedido: ya no quedan suficientes unidades de algún producto. Revisa las cantidades de tu carrito | 
+07:05:37 POST 200 /store/payment-collections/pay_col_01MAV53D4DRDHAXJ50AKPJZFZR/payment-sessions 
+07:05:38 POST 400 /store/carts/cart_01MAV4QMRFZ2WE9TGZQ91ETXC3/complete?fields=id%2Corders.id%2Corders.display_id%2Corders.seller.id {"type":"not_allowed","message":"Not enough stock available for item iitem_01MAV2FEGXRA4TQJB4KY6D9VFG at location sloc_01MAV2FE7N1QRQM0Z122A390GV"}
+07:05:39 GET 200 /store/agestyles/maintenance 
+* Abrir menú de navegación | Carrito | 2 artículos | * Ver Café molido de Sierra Maestra | Café molido de Sierra Maestra | 30,00 USD | 1 kg · 15,00 USD c/u | Cantidad de Café molido de Sierra Maestra | * Reducir cantidad de café molido de sierra maestra | 2 | * Aumentar cantidad de café molido de sierra maestra | * Quitar Café molido de Sierra Maestra del carrito | *F Código de cupón | *! Aplicar | Subtotal | Total | 30,00 USD | ≈ 29.100 CUP · referencia | * Información sobre la tasa de cambio | * Ver catálogo | * Ir a pagar | * Catálogo | *+ 1, Carrito | + 1 | * Favoritos | * Cuenta | 
+* Navigate up | Finalizar compra | Paso 2 de 3: Envío | Entrega | 2 | Envío | 3 | Pago | Tu pedido | 2 × Café molido de Sierra Maestra | 1 kg | 30,00 USD | Subtotal | Por confirmar | Entrega por tienda | Demo · Bodega La Esquina | ! Entrega a domicilio, No hay existencias para esta opción | Entrega a domicilio | No hay existencias para esta opción | ! Recogida en tienda, No hay existencias para esta opción | Recogida en tienda | * Atrás | *! Ir al pago | 
+[salida 0]
