@@ -1,0 +1,6 @@
+== pg_db_role_setting
+== invite_rbac_role
+== user_rbac_role
+07:19:13 GET 200 /negocio/vendor/members/me?fields=id,is_owner,role_id,permissions,member.email,member.first_name,member.last_name 
+07:20:51 GET 200 /negocio/vendor/members/me?fields=id,is_owner,role_id,permissions,member.email,member.first_name,member.last_name 
+[salida 0]
