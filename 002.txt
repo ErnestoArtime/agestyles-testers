@@ -1,0 +1,62 @@
+
+1. Compra en dos tiendas a la vez
+  ✔ la compra termina
+  ✔ cada pedido lleva número y tienda
+  ✔ el total es productos + envíos
+  ✔ reserva las unidades sin descontarlas aún
+  ✔ cada tienda ve su pedido
+  ✔ ninguna ve el de la otra
+  ✔ subtotal − envío = productos
+  ✔ otro comprador no ve el grupo
+
+2. Pago manual: comprobante, rechazo, reenvío y verificación
+  ✔ sin comprobante la tienda no ve ninguno
+  ✔ un importe mayor se rechaza
+  ✔ se envía el comprobante
+  ✔ no se puede enviar otro a la vez
+  ✔ la tienda ve «en revisión»
+  ✔ la otra tienda no lo ve
+  ✔ administración lo rechaza con motivo
+  ✔ la tienda ve «rechazado»
+  ✔ el comprador puede reenviarlo
+  ✔ administración lo verifica
+  ✔ la tienda ve «cobrado»
+
+3. Preparar, despachar, entregar y seguimiento
+  ✔ solo lectura no puede preparar
+  ✔ las cuatro etapas avanzan
+  ✔ al preparar se descuenta y se libera la reserva
+  ✔ el comprador ve la entrega
+  ✔ nadie más ve el seguimiento
+  ✔ administración puede devolver lo entregado
+  ✔ la devolución se registra
+  ✔ la unidad vuelve al stock
+  ✔ no se puede devolver más de lo entregado
+
+14. Dos productos distintos de una tienda
+  ✔ hay dos productos
+  ✔ la compra termina
+  ✔ reserva 2 y 1, sin cruzarse
+  ✔ se prepara, despacha y entrega
+  ✔ descuenta lo de cada producto
+  ✔ hay dos productos
+  ✔ la compra termina
+  ✔ reserva 2 y 1, sin cruzarse
+  ✔ se prepara, despacha y entrega
+  ✔ descuenta lo de cada producto
+
+15. Intento repetido tras perder la respuesta
+  ✔ dos envíos a la vez son una venta
+  ✔ y una unidad menos
+  ✔ el movimiento repetido es el mismo
+  ✔ y suma una sola vez
+  ✔ el historial dice el producto
+
+16. Gestor de pedidos
+  ✔ ve los pedidos de su tienda
+  ✔ no edita productos
+  ✔ no mueve existencias
+  ✔ no ve el equipo
+
+47 bien, 0 mal
+[salida 0]
