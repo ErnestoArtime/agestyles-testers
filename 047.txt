@@ -1,0 +1,14 @@
+--------- beginning of main
+12-27 07:19:20.258 23656 23683 E ReactNativeJS: { [Invariant Violation: columnWrapperStyle not supported for single column lists]
+12-27 07:19:20.258 23656 23683 E ReactNativeJS:   name: 'Invariant Violation',
+12-27 07:19:20.258 23656 23683 E ReactNativeJS:   framesToPop: 1,
+12-27 07:19:20.258 23656 23683 E ReactNativeJS:   componentStack: '\n    at FlatList (address at index.android.bundle:1:667902)\n    at RCTView (<anonymous>)\n    at View (address at index.android.bundle:1:495285)\n    at UiAccent (address at index.android.bundle:1:1318061)\n    at HomeScreen (address at index.android.bundle:1:1563480)\n    at Suspense (<anonymous>)\n    at Route (address at index.android.bundle:1:1080504)\n    at BaseRoute (address at index.android.bundle:1:1087390)\n    at StaticContainer (address at index.android.bundle:1:1045469)\n    at EnsureSingleNavigator (address at i
+12-27 07:19:20.259 23656 23683 E ReactNativeJS:   isComponentError: true }
+UPDATE 1
+== catalogo:vertical
+12-27 07:19:53.833 23871 23908 E ReactNativeJS: { [Invariant Violation: columnWrapperStyle not supported for single column lists]
+UPDATE 1
+== vitrina:horizontal
+12-27 07:20:29.773 24105 24134 E ReactNativeJS: { [Invariant Violation: columnWrapperStyle not supported for single column lists]
+"template":{"structure":"vitrina","accent":"verde","card":"horizontal","header":"izquierda"}
+[salida 0]
