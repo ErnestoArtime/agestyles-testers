@@ -1,0 +1,14 @@
+Night mode: yes
+INSERT 0 1
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Elige una tienda [90,318 900x79]
+  Tu acceso y tus tareas dependen de la tienda seleccionada. [90,423 900x122]
+* Demo · Moda Malecón, @demo-moda-malecon [90,588 900x200]
+  Demo · Moda Malecón [279,629 580x57]
+  @demo-moda-malecon [279,696 580x51]
+* Demo · Bodega La Esquina, @demo-bodega [90,813 900x200]
+  Demo · Bodega La Esquina [279,854 580x57]
+  @demo-bodega [279,921 580x51]
+  Los permisos se comprueban en el servidor para cada tienda. [166,1167 824x100]
+[salida 0]
