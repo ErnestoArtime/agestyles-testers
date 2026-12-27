@@ -1,0 +1,84 @@
+UPDATE 1
+* Cerrar @0,0
+  Papelería @42,1446
+* Cerrar @923,1428
+  Categoría principal · 3 productos · se ve en la Tienda @42,1544
+* Editar @42,1613
+  Editar @141,1652
+* Añadir una subcategoría @42,1750
+  Añadir una subcategoría @141,1789
+  Posición 7 de 10 @42,1925
+* Subir @807,1891
+* Bajar @923,1891
+* Ocultar en la Tienda @42,2023
+  Ocultar en la Tienda @141,2062
+* Borrar @42,2159
+* Cerrar @0,0
+  Editar categoría @42,1124
+* Cerrar @923,1106
+  Nombre @42,1222
+*F Papelería @42,1288
+  Dentro de @42,1457
+* Dentro de: Categoría principal @42,1524
+  Categoría principal @76,1554
+  Descripción (opcional) @42,1681
+*F Lab desc @42,1747
+  Usa género @42,1932
+  Al publicar aquí se elige hombre, mujer o unisex, y la Tienda deja filtrar por él. @42,1993
+* Usa género @916,1975
+* Guardar cambios @42,2180
+  Guardar cambios @378,2214
+  Administración de AgeStyles @205,141
+* Codificadores. Secciones de Administración @158,184
+  Codificadores @158,201
+* Notificaciones, 20 sin leer @949,157
+  Codificador @42,345
+*+ Categorías @42,345
+  Categorías @81,382
+* Tallas @322,345
+  Tallas @361,382
+desc=[]
+  Administración de AgeStyles @205,141
+* Información · Demo · Moda Malecón. Secciones de Administración @158,184
+  Información · Demo · Moda Malecón @158,189
+* Notificaciones, 20 sin leer @949,177
+  Cómo atiende @112,421
+  Recogida en tienda @82,546
+  Los clientes pueden pasar a recoger su pedido. @82,597
+* Recogida en tienda @877,558
+  Envío a domicilio @82,673
+  La tienda lleva el pedido a la dirección del cliente. @82,724
+* Envío a domicilio @877,685
+  Contacto @112,844
+  Teléfono @82,969
+*F +53 5 123 4567 @82,1035
+* Añadir otro teléfono @82,1193
+  Añadir otro teléfono @352,1227
+  WhatsApp @82,1351
+*F +5350000002 @82,1417
+  Con el prefijo del país. También se usa para los avisos de pedidos por WhatsApp. @82,1559
+  Correo electrónico @82,1681
+*F tienda@ejemplo.com @82,1747
+  Dirección y ubicación @112,1949
+  Calle y número @82,2074
+*F Calle 26 #102A e/ 1ra y 3ra @82,2140
+  Municipio o barrio @82,2298
+  Administración de AgeStyles @205,141
+* Entregas. Secciones de Administración @158,184
+  Entregas @158,201
+* Notificaciones, 20 sin leer @949,157
+  Cómo se calcula @42,382
+  Cálculo de la entrega @82,507
+*+ Precio fijo @82,507
+  Precio fijo @121,544
+* Por municipio @350,507
+  Por municipio @389,544
+* Por distancia @676,507
+  Por distancia @715,544
+  Cada tienda cobra el precio fijo de su opción «Entrega a domicilio». Es como funciona hoy. @81,664
+* Guardar @42,830
+  Guardar @91,864
+  Entregas de las tiendas @112,1024
+  0 de 5 entregas a domicilio usan estas reglas. @81,1148
+  Para que el modo elegido se use, las entregas a domicilio de las tiendas deben aplicarse a estas reglas. Tambi @81,1234
+[salida 0]
