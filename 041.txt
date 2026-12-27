@@ -1,0 +1,8 @@
+    topResumedActivity=ActivityRecord{221509c u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t10}
+ AgeStyles | ¡Pedido confirmado! | Cada tienda gestiona su parte de la compra. | Números de pedido | #1 · #2 | Díselo a la tienda si le escribes: ella lo ve con el mismo número. | Tiendas · 2 | Demo ·
+* Abrir menú de navegación | Carrito | Tu carrito está vacío | Añade productos desde el catálogo para empezar. | * Explorar productos | * Catálogo | * Favoritos | * Cuenta | 
+* Abrir menú de navegación | Carrito | Tu carrito está vacío | Añade productos desde el catálogo para empezar. | * Explorar productos | * Catálogo | * Favoritos | * Cuenta | 
+aste tu contraseña? | ¿Nuevo en AgeStyles? Crear una cuenta | Crear una cuenta | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | El correo y la contraseña no coinciden. Inténtalo de nuevo. | 
+* Abrir menú de navegación | Mi cuenta | * Notificaciones | AM | Ana Maria Lopez | ana@lab.example | Pedidos recientes | * Ver todos los pedidos | Ver todos | Todavía no has hecho ninguna compra. | * Explorar catálogo | * Dirección de entrega, Trabajo · Obispo 12 · Centro Habana · Ana Maria Lopez | Dirección de entrega | Trabajo · Obispo 12 · Centro Habana · Ana Maria Lopez | * Datos personales | * Preferencias de avisos | * Cerrar sesión | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | 
+* Abrir menú de navegación | Carrito | Tu carrito está vacío | Añade productos desde el catálogo para empezar. | * Explorar productos | * Catálogo | * Favoritos | * Cuenta | 
+[salida 0]
