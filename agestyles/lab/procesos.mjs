@@ -229,6 +229,74 @@ await bloque("12. Poner a la venta un producto nuevo", async () => {
   const g = pedidoDe(c.grupo, moda); ok("el pedido hecho conserva su precio", (await pide(`${N}/vendor/orders/${g.id}?fields=id,items.unit_price`, { h: moda.h })).d.order.items[0].unit_price === 20);
 });
 
+await bloque("14. Dos productos distintos de una tienda", async () => {
+  for (const [t, lista] of [[moda, om], [bodega, ob]]) {
+    const [x, y] = lista.filter((o) => o.inventory_quantity >= 5 && o.product_id).filter((o, i, l) => l.findIndex((q) => q.product_id === o.product_id) === i).slice(-2);
+    if (!ok("hay dos productos", !!y)) continue;
+    const ax = stock(x.sku), ay = stock(y.sku);
+    const c = await compra(luis, [[x, 2], [y, 1]]); if (!ok("la compra termina", !!c.grupo, c.error?.d ?? c.fin?.d)) continue;
+    const rx = stock(x.sku), ry = stock(y.sku);
+    ok("reserva 2 y 1, sin cruzarse", rx.reservado === ax.reservado + 2 && ry.reservado === ay.reservado + 1, { ax, rx, ay, ry });
+    const id = c.grupo.orders[0].id; const d = (await pide(`${N}/vendor/orders/${id}?fields=id,items.id,items.quantity`, { h: t.h })).d.order;
+    const pasos = await avanza(t, id, d.items.map((i) => ({ id: i.id, quantity: i.quantity })), await almacenDe(t));
+    ok("se prepara, despacha y entrega", pasos.every((e) => e < 300), pasos);
+    const fx = stock(x.sku), fy = stock(y.sku); ok("descuenta lo de cada producto", fx.fisico === ax.fisico - 2 && fy.fisico === ay.fisico - 1 && fx.reservado === ax.reservado && fy.reservado === ay.reservado, { fx, fy });
+  }
+});
+
+await bloque("15. Intento repetido tras perder la respuesta", async () => {
+  const loc = await almacenDe(moda), o = om.filter((e) => e.inventory_quantity >= 5)[0], a = stock(o.sku);
+  const venta = { location_id: loc, payment_method: "cash", lines: [{ offer_id: o.id, quantity: 1, unit_price: 10 }], request_id: "lab-venta-" + X };
+  const [v1, v2] = await Promise.all([P(N + "/vendor/agestyles/agent-sales", venta, moda.h), P(N + "/vendor/agestyles/agent-sales", venta, moda.h)]);
+  ok("dos envíos a la vez son una venta", v1.s === 201 && v1.d.agent_sale?.id === v2.d.agent_sale?.id, { v1, v2 });
+  ok("y una unidad menos", stock(o.sku).fisico === a.fisico - 1, stock(o.sku));
+  const item = sql(`select id from inventory_item where sku='${o.sku}' and deleted_at is null`);
+  const mov = { inventory_item_id: item, location_id: loc, type: "alta", quantity: 1, request_id: "lab-alta-" + X };
+  const m1 = await P(N + "/vendor/agestyles/inventory-movements", mov, moda.h), m2 = await P(N + "/vendor/agestyles/inventory-movements", mov, moda.h);
+  ok("el movimiento repetido es el mismo", m1.s === 201 && m1.d.inventory_movement?.id === m2.d.inventory_movement?.id, { m1, m2 });
+  ok("y suma una sola vez", stock(o.sku).fisico === a.fisico, stock(o.sku));
+  ok("el historial dice el producto", / · /.test(m1.d.inventory_movement?.title ?? "") || !/^(S|M|L|XL)\b/.test(m1.d.inventory_movement?.title ?? ""), m1.d);
+});
+
+await bloque("16. Gestor de pedidos", async () => {
+  const r = await pide(N + "/vendor/orders?limit=5&fields=id", { h: gestor.h }); ok("ve los pedidos de su tienda", r.s === 200 && r.d.orders?.length > 0, r);
+  ok("no edita productos", (await P(N + "/vendor/agestyles/products", { title: "No" }, gestor.h)).s >= 400);
+  ok("no mueve existencias", (await P(N + "/vendor/agestyles/inventory-movements", { inventory_item_id: "iitem_x", location_id: "sloc_x", type: "alta", quantity: 1 }, gestor.h)).s === 403);
+  ok("no ve el equipo", (await pide(`${N}/vendor/sellers/${gestor.id}/members`, { h: gestor.h })).s >= 400);
+});
+
+await bloque("17. Tienda recién aprobada, sin almacén", async () => {
+  const tabla = (con) => sql(`select table_name from information_schema.columns where column_name='${con}' and table_name in (select table_name from information_schema.columns where column_name='seller_id') and table_name like '%seller%' limit 1`);
+  const almacenes = tabla("stock_location_id"), envios = tabla("shipping_option_id");
+  for (const t of [almacenes, envios]) sql(`update "${t}" set deleted_at=now() where seller_id='${belleza.id}'`);
+  const cuenta = (t) => Number(sql(`select count(*) from "${t}" where seller_id='${belleza.id}' and deleted_at is null`));
+  const n = await P(N + "/vendor/agestyles/products", { title: "Esmalte " + X, description: "Lab", variants: [{ title: "Única" }] }, belleza.h); if (!ok("crea el producto", n.s === 201, n)) return;
+  const id = n.d.product.id, u = `${N}/vendor/agestyles/products/${id}/changes`; const v = (await pide(`${N}/vendor/products/${id}?fields=id,variants.id`, { h: belleza.h })).d.product.variants[0].id;
+  const r = await Promise.all([1, 2].map(() => P(u, { sale: [{ variant_id: v, price: 12, stock: 5 }] }, belleza.h))); ok("le pone precio y existencias", r.some((x) => x.s === 200), r);
+  ok("se crea un solo almacén", cuenta(almacenes) === 1); ok("con forma de entrega", cuenta(envios) >= 1, cuenta(envios));
+  await espera(2); const o = (await pide(`${L}/store/offers?region_id=${region}&product_id=${id}&fields=%2Bin_stock,%2Binventory_quantity,%2Bcalculated_price`)).d.offers?.[0];
+  const c = await compra(ana, [[o, 2]], { envio: "pickup" }); if (!ok("un comprador lo compra", !!c.grupo, c.fin?.d ?? c.error)) return;
+  const d = (await pide(`${N}/vendor/orders/${c.grupo.orders[0].id}?fields=id,items.id,items.quantity`, { h: belleza.h })).d.order;
+  const pasos = await avanza(belleza, d.id, d.items.map((i) => ({ id: i.id, quantity: i.quantity })), await almacenDe(belleza)); ok("y la tienda lo entrega", pasos.every((e) => e < 300), pasos);
+});
+
+await bloque("18. Invitación al equipo", async () => {
+  const email = `equipo-${X.toLowerCase()}@lab.example`, password = "Laboratorio-2026"; const u = `${N}/vendor/sellers/${moda.id}/members`;
+  const i = await P(u, { email, role_id: "role_seller_order_management" }, moda.h); if (!ok("la tienda invita", i.s === 201, i)) return; const token = i.d.member_invite.token;
+  ok("se ve como pendiente", (await pide(u + "/invites?limit=50&fields=id,email,role_id", { h: moda.h })).d.member_invites?.some((m) => m.email === email)); ok("otra tienda no la ve", (await pide(u + "/invites", { h: bodega.h })).s >= 400);
+  const a = await P(N + "/auth/member/emailpass/register", { email, password }); ok("crea su acceso", a.s === 200, a);
+  ok("sin el enlace no se acepta", (await P(N + "/vendor/members/invites/accept", { invite_token: "inventado" }, { authorization: `Bearer ${a.d.token}` })).s >= 400);
+  const ac = await P(N + "/vendor/members/invites/accept", { invite_token: token, first_name: "Eva" }, { authorization: `Bearer ${a.d.token}` }); ok("acepta la invitación", ac.s === 200, ac);
+  const l = await P(api + "/auth/member/emailpass", { email, password }); const s = await pide(N + "/vendor/sellers?limit=5", { h: { authorization: `Bearer ${l.d.token}` } }); ok("entra a su tienda", JSON.stringify(s.d).includes(moda.id), s);
+  ok("no se acepta dos veces", (await P(N + "/vendor/members/invites/accept", { invite_token: token }, { authorization: `Bearer ${l.d.token}` })).s >= 400);
+});
+
+await bloque("19. Cupón válido hasta hoy", async () => {
+  const hoy = new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Havana" }).format(new Date()), code = "HOY" + X;
+  const c = await P(N + "/vendor/agestyles/coupons", { code, kind: "percent", value: 10, ends_at: hoy, per_buyer: 1 }, moda.h); ok("se crea", c.s < 300, c);
+  const o = om.find((e) => stock(e.sku).fisico - stock(e.sku).reservado > 1); const r = await compra(luis, [[o, 1]], { cupon: code }); ok("descuenta durante todo el día", r.cup?.s === 200 && r.cart?.discount_total > 0, r.cup);
+});
+
 await bloque("13. Borrador con existencias, como las prendas importadas", async () => {
   // Misma forma que AG-169: borrador de la tienda, inventario enlazado a la variante y sin oferta.
   const n = await P(N + "/vendor/agestyles/products", { title: "Prenda importada", description: "Lab", variants: [{ title: "Default" }] }, moda.h); const id = n.d.product.id; sql(`update product set status='draft' where id='${id}'; `); const tp = sql("select table_name from information_schema.columns where column_name in ('product_id','seller_id') group by table_name having count(*)=2").split("\n").find((t) => /product.*seller|seller.*product/.test(t)); if (tp) sql(`delete from ${tp} where product_id='${id}'`);
