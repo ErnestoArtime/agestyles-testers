@@ -1,0 +1,8 @@
+200 {"product_attribute":{"id":"pattr_01MAV3ETS02980AYH58XQHC129","name":"Marca","handle":"marca","description":null,"type":"single_select","is_required":false,"is_filterable":true,"is_variant_axis":false,"is_active":true,"created_by":null,"product_id":n
+200 {"product_attribute":{"id":"pattr_01MAV3ETTGDMJYJN93GJVX5P99","name":"Talla de camiseta","handle":"talla-camiseta","description":null,"type":"multi_select","is_required":false,"is_filterable":true,"is_variant_axis":true,"is_active":true,"created_by":
+200 {"catalog_families":[],"count":0}
+* Abrir menú de navegación [11,143 126x126]
+  Productos [158,171 755x71]
+* Notificaciones, 13 sin leer [949,149 115x115]
+  13 [1014,164 34x39]
+[salida 0]
