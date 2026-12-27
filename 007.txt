@@ -1,0 +1,10 @@
+  ¿Empezar a preparar el pedido? [63,757 954x886]
+  ¿Empezar a preparar el pedido? [166,994 748x69]
+  Se descontarán las existencias y ya no podrás cancelar el pedido desde aquí. Hazlo cuando esté confirmado con  [117,1084 847x174]
+* Iniciar preparación [117,1311 847x126]
+  Iniciar preparación [364,1345 353x57]
+* Cancelar [117,1463 847x126]
+  Cancelar [457,1497 167x57]
+NO ENCONTRADO: Iniciar preparación
+
+[salida 0]
