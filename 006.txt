@@ -1,0 +1,18 @@
+agestyles_commission_entry|product_id,seller_id
+agestyles_commission_rule|product_id,seller_id
+agestyles_inventory_movement|seller_id,inventory_item_id
+agestyles_product_event|seller_id,product_id
+inventory_inventory_item_seller_seller|inventory_item_id,seller_id
+offer|product_id,seller_id
+product_seller|product_id,seller_id
+
+12. Poner a la venta un producto nuevo
+  ✖ 12. Poner a la venta un producto nuevo (se interrumpió) Cannot read properties of undefined (reading 'id')
+
+13. Borrador con existencias, como las prendas importadas
+  ✖ 13. Borrador con existencias, como las prendas importadas (se interrumpió) Cannot read properties of undefined (reading 'id')
+
+0 bien, 2 mal
+ ✖ 12. Poner a la venta un producto nuevo (se interrumpió)
+ ✖ 13. Borrador con existencias, como las prendas importadas (se interrumpió)
+[salida 0]
