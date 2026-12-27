@@ -1,0 +1,329 @@
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"Propietario","email":"agestylesdevelop+demo-electrohogar@gmail.com","password":"Demo-lr3K6_Uv7zFi"}
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"role_seller_inventory_management","email":"agestylesdevelop+demo-electrohogar-almacen@gmail.com","password":"Demo-02DjQ-ou0p3C"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"Propietario","email":"agestylesdevelop+demo-moda-malecon@gmail.com","password":"Demo-Coz2BX2BFiMv"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"role_seller_order_management","email":"agestylesdevelop+demo-moda-gestor@gmail.com","password":"Demo-flkRt6Ull74z"}
+DEMO_CREDENTIAL {"store":"Demo · Bodega La Esquina","role":"Propietario","email":"agestylesdevelop+demo-bodega@gmail.com","password":"Demo-mzga7imvttcg"}
+DEMO_CREDENTIAL {"store":"Demo · Belleza Vedado","role":"Propietario","email":"agestylesdevelop+demo-belleza@gmail.com","password":"Demo-8OHp-5juQnZG"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"Propietario","email":"agestylesdevelop+demo-jugueteria@gmail.com","password":"Demo-R9KCdI1FHjn1"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-CS2_9h7H7srY"}
+12600432-a232-4606-b7ad-6eba7266f0fa.sh
+357bd045-e2d5-412b-a3f1-6fa524a3f285.sh
+3afc1e77-304d-4511-a13a-8f11ad3e9dab.sh
+4eb8ed69-d859-4e0f-80e3-8361ee02484b.sh
+_github_workflow
+_runner_file_commands
+a4c06c4f-4b27-48ce-be8e-95b3cfba7612
+a6c52fc3-a1d4-4db8-860a-9d69b79330ad
+api.env
+api.log
+build.log
+cuentas.txt
+fotos
+g1.log
+g2.log
+g3.log
+lab-api.log
+mando
+media
+migrate.log
+p.json
+puerta.log
+ruta.log
+salida
+seed.log
+/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/tel
+/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/entra.sh
+/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/hoja
+Physical size: 1080x2400
+prod_01MAVK8NPDZH1657D1T0WKW710|Auriculares inalámbricos Bluetooth|demo-electrohogar-auriculares-bt|published
+prod_01MAVK8P58Y2QFBW1W5HMNAMRG|Altavoz portátil resistente al agua|demo-electrohogar-altavoz-portatil|published
+prod_01MAVK8PBEVC4XG43T7MYVNK6B|Cargador rápido USB-C 33 W|demo-electrohogar-cargador-rapido|published
+prod_01MAVK8PHA2VC4JFV6RYCDN70Z|Funda antigolpes para móvil|demo-electrohogar-funda-movil|published
+prod_01MAVK8PYC94DNKEBNBK40FWGY|Batidora de vaso 1,5 L|demo-electrohogar-batidora|published
+prod_01MAVK8Q42YX5KGR4NNCM9S6BC|Olla arrocera eléctrica|demo-electrohogar-olla-arrocera|published
+prod_01MAVK8QM90JNSBV28HBS16WPE|Vestido de lino|demo-moda-malecon-vestido-lino|published
+prod_01MAVK8R2NY5NE94H57KWP8QAR|Blusa de algodón bordada|demo-moda-malecon-blusa-algodon|published
+prod_01MAVK8RNM7MHNGYDJQYW1XRD4|Guayabera clásica|demo-moda-malecon-guayabera|published
+prod_01MAVK8S55BYBFN6D284FSDMVY|Pantalón chino|demo-moda-malecon-pantalon-chino|published
+prod_01MAVK8SJAB6XQQK11HW481B0K|Sombrero de yarey|demo-moda-malecon-sombrero-yarey|published
+prod_01MAVK8SY3SS3VDCBH352XM7DD|Café molido de Sierra Maestra|demo-bodega-cafe-molido|published
+prod_01MAVK8T8Q3Y45ADFF6QDQ90ED|Ron añejo 7 años|demo-bodega-ron-anejo|published
+prod_01MAVK8TDQ857T6C8FM7A4JVGR|Galletas de soda (paquete familiar)|demo-bodega-galletas|published
+prod_01MAVK8TJFWZPNJQGAH996YJMZ|Aceite de girasol 1 L|demo-bodega-aceite|published
+prod_01MAVK8TQMKMKCV0EEBJEPECBE|Miel de abeja natural|demo-bodega-miel|published
+prod_01MAVK8V29TESS3TEW663THR1A|Crema hidratante facial|demo-belleza-crema-hidratante|published
+prod_01MAVK8V73TQ6VE4HK2WF4H7CE|Perfume floral|demo-belleza-perfume|published
+prod_01MAVK8VEZ2WCYHFWCKFVATET9|Champú de coco|demo-belleza-champu|published
+prod_01MAVK8VKW6KKW03YH1BBNGFWG|Labial mate de larga duración|demo-belleza-labial|published
+prod_01MAVK8VYQ9RATKAFDQZ1X36RP|Protector solar FPS 50|demo-belleza-protector-solar|published
+prod_01MAVK8WCS7V8ZTYSVDZ5KAMCA|Bloques de construcción (120 piezas)|demo-jugueteria-bloques|published
+prod_01MAVK8WHEHMTFPWGAX7F0BYWK|Muñeca de trapo artesanal|demo-jugueteria-muneca|published
+prod_01MAVK8WPAN3KW3370V0YMCN9Q|Pelota de fútbol talla 5|demo-jugueteria-pelota|published
+prod_01MAVK8WV4Q5F4PZ23DM4XRVEY|Cuadernos escolares (paquete de 5)|demo-jugueteria-cuadernos|published
+prod_01MAVK8X2YKT7CPVF83J2K9MSP|Lápices de colores (24 unidades)|demo-jugueteria-lapices|published
+prod_01MAVK8X7PCQS2Z2G9D216KRH8|Mochila escolar|demo-jugueteria-mochila|published
+public|account_holder|table|agestyles_lab
+public|agestyles_agent_sale|table|agestyles_lab
+public|agestyles_ai_request|table|agestyles_lab
+public|agestyles_catalog_family|table|agestyles_lab
+public|agestyles_catalog_family_version|table|agestyles_lab
+public|agestyles_category_request|table|agestyles_lab
+public|agestyles_commission_entry|table|agestyles_lab
+public|agestyles_commission_rule|table|agestyles_lab
+public|agestyles_commission_withdrawal|table|agestyles_lab
+public|agestyles_device_token|table|agestyles_lab
+public|agestyles_event_outbox|table|agestyles_lab
+public|agestyles_inventory_movement|table|agestyles_lab
+public|agestyles_manual_payment|table|agestyles_lab
+public|agestyles_notification|table|agestyles_lab
+public|agestyles_notification_delivery|table|agestyles_lab
+public|agestyles_notification_preference|table|agestyles_lab
+public|agestyles_order_quote|table|agestyles_lab
+public|agestyles_product_event|table|agestyles_lab
+public|agestyles_purchase|table|agestyles_lab
+public|agestyles_restock_request|table|agestyles_lab
+public|agestyles_restock_watch|table|agestyles_lab
+public|agestyles_sales_agent|table|agestyles_lab
+public|agestyles_store_application|table|agestyles_lab
+public|agestyles_store_follow|table|agestyles_lab
+public|agestyles_supplier|table|agestyles_lab
+public|api_key|table|agestyles_lab
+public|application_method_buy_rules|table|agestyles_lab
+public|application_method_target_rules|table|agestyles_lab
+public|auth_identity|table|agestyles_lab
+public|auth_mfa_factor|table|agestyles_lab
+public|auth_mfa_recovery_code|table|agestyles_lab
+public|auth_password_reset_token|table|agestyles_lab
+public|auth_verification|table|agestyles_lab
+public|capture|table|agestyles_lab
+public|cart|table|agestyles_lab
+public|cart_address|table|agestyles_lab
+public|cart_line_item|table|agestyles_lab
+public|cart_line_item_adjustment|table|agestyles_lab
+public|cart_line_item_offer_offer|table|agestyles_lab
+public|cart_line_item_tax_line|table|agestyles_lab
+public|cart_payment_collection|table|agestyles_lab
+public|cart_promotion|table|agestyles_lab
+public|cart_shipping_method|table|agestyles_lab
+public|cart_shipping_method_adjustment|table|agestyles_lab
+public|cart_shipping_method_tax_line|table|agestyles_lab
+public|commission_line|table|agestyles_lab
+public|commission_rate|table|agestyles_lab
+public|commission_rate_value|table|agestyles_lab
+public|commission_rule|table|agestyles_lab
+public|credit_line|table|agestyles_lab
+public|currency|table|agestyles_lab
+public|customer|table|agestyles_lab
+public|customer_account_holder|table|agestyles_lab
+public|customer_address|table|agestyles_lab
+public|customer_customer_group_seller_seller|table|agestyles_lab
+public|customer_customer_review_review|table|agestyles_lab
+public|customer_group|table|agestyles_lab
+public|customer_group_customer|table|agestyles_lab
+public|fulfillment|table|agestyles_lab
+public|fulfillment_address|table|agestyles_lab
+public|fulfillment_item|table|agestyles_lab
+public|fulfillment_label|table|agestyles_lab
+public|fulfillment_provider|table|agestyles_lab
+public|fulfillment_set|table|agestyles_lab
+public|fulfillment_shipping_option_seller_seller|table|agestyles_lab
+public|geo_zone|table|agestyles_lab
+public|image|table|agestyles_lab
+public|inventory_inventory_item_seller_seller|table|agestyles_lab
+public|inventory_item|table|agestyles_lab
+public|inventory_level|table|agestyles_lab
+public|invite|table|agestyles_lab
+public|invite_rbac_role|table|agestyles_lab
+public|layout_configuration|table|agestyles_lab
+public|link_module_migrations|table|agestyles_lab
+public|location_fulfillment_provider|table|agestyles_lab
+public|location_fulfillment_set|table|agestyles_lab
+public|media_image|table|agestyles_lab
+public|member|table|agestyles_lab
+public|member_invite|table|agestyles_lab
+public|mikro_orm_migrations|table|agestyles_lab
+public|notification|table|agestyles_lab
+public|notification_provider|table|agestyles_lab
+public|offer|table|agestyles_lab
+public|offer_condition|table|agestyles_lab
+public|offer_inventory_item|table|agestyles_lab
+public|offer_offer_pricing_price|table|agestyles_lab
+public|offer_product|table|agestyles_lab
+public|offer_seller|table|agestyles_lab
+public|onboarding|table|agestyles_lab
+public|order|table|agestyles_lab
+public|order_address|table|agestyles_lab
+public|order_cart|table|agestyles_lab
+public|order_change|table|agestyles_lab
+public|order_change_action|table|agestyles_lab
+public|order_claim|table|agestyles_lab
+public|order_claim_item|table|agestyles_lab
+public|order_claim_item_image|table|agestyles_lab
+public|order_credit_line|table|agestyles_lab
+public|order_exchange|table|agestyles_lab
+public|order_exchange_item|table|agestyles_lab
+public|order_fulfillment|table|agestyles_lab
+public|order_group|table|agestyles_lab
+public|order_group_order|table|agestyles_lab
+public|order_item|table|agestyles_lab
+public|order_line_item|table|agestyles_lab
+public|order_line_item_adjustment|table|agestyles_lab
+public|order_line_item_tax_line|table|agestyles_lab
+public|order_order_line_item_offer_offer|table|agestyles_lab
+public|order_order_payout_payout|table|agestyles_lab
+public|order_order_review_review|table|agestyles_lab
+public|order_order_seller_seller|table|agestyles_lab
+public|order_payment_collection|table|agestyles_lab
+public|order_promotion|table|agestyles_lab
+public|order_shipping|table|agestyles_lab
+public|order_shipping_method|table|agestyles_lab
+public|order_shipping_method_adjustment|table|agestyles_lab
+public|order_shipping_method_tax_line|table|agestyles_lab
+public|order_summary|table|agestyles_lab
+public|order_transaction|table|agestyles_lab
+public|payment|table|agestyles_lab
+public|payment_collection|table|agestyles_lab
+public|payment_collection_payment_providers|table|agestyles_lab
+public|payment_details|table|agestyles_lab
+public|payment_provider|table|agestyles_lab
+public|payment_session|table|agestyles_lab
+public|payout|table|agestyles_lab
+public|payout_account|table|agestyles_lab
+public|payout_payout_seller_seller|table|agestyles_lab
+public|payout_reversal|table|agestyles_lab
+public|price|table|agestyles_lab
+public|price_list|table|agestyles_lab
+public|price_list_rule|table|agestyles_lab
+public|price_preference|table|agestyles_lab
+public|price_rule|table|agestyles_lab
+public|price_set|table|agestyles_lab
+public|pricing_price_list_seller_seller|table|agestyles_lab
+public|product|table|agestyles_lab
+public|product_attribute|table|agestyles_lab
+public|product_attribute_value|table|agestyles_lab
+public|product_attribute_value_link|table|agestyles_lab
+public|product_category|table|agestyles_lab
+public|product_category_attribute|table|agestyles_lab
+public|product_category_product|table|agestyles_lab
+public|product_change|table|agestyles_lab
+public|product_change_action|table|agestyles_lab
+public|product_collection|table|agestyles_lab
+public|product_option|table|agestyles_lab
+public|product_option_value|table|agestyles_lab
+public|product_product_category_media_media_image|table|agestyles_lab
+public|product_product_category_seller_seller|table|agestyles_lab
+public|product_product_collection_media_media_image|table|agestyles_lab
+public|product_product_option|table|agestyles_lab
+public|product_product_option_value|table|agestyles_lab
+public|product_product_review_review|table|agestyles_lab
+public|product_sales_channel|table|agestyles_lab
+public|product_seller|table|agestyles_lab
+public|product_shipping_profile|table|agestyles_lab
+public|product_tag|table|agestyles_lab
+public|product_tags|table|agestyles_lab
+public|product_type|table|agestyles_lab
+public|product_variant|table|agestyles_lab
+public|product_variant_inventory_item|table|agestyles_lab
+public|product_variant_option|table|agestyles_lab
+public|product_variant_price_set|table|agestyles_lab
+public|product_variant_product_image|table|agestyles_lab
+public|professional_details|table|agestyles_lab
+public|promotion|table|agestyles_lab
+public|promotion_application_method|table|agestyles_lab
+public|promotion_campaign|table|agestyles_lab
+public|promotion_campaign_budget|table|agestyles_lab
+public|promotion_campaign_budget_usage|table|agestyles_lab
+public|promotion_campaign_seller_seller|table|agestyles_lab
+public|promotion_cost|table|agestyles_lab
+public|promotion_promotion_rule|table|agestyles_lab
+public|promotion_promotion_seller_seller|table|agestyles_lab
+public|promotion_rule|table|agestyles_lab
+public|promotion_rule_value|table|agestyles_lab
+public|property_label|table|agestyles_lab
+public|provider_identity|table|agestyles_lab
+public|publishable_api_key_sales_channel|table|agestyles_lab
+public|refund|table|agestyles_lab
+public|refund_reason|table|agestyles_lab
+public|region|table|agestyles_lab
+public|region_country|table|agestyles_lab
+public|region_payment_provider|table|agestyles_lab
+public|region_seller|table|agestyles_lab
+public|reservation_item|table|agestyles_lab
+public|return|table|agestyles_lab
+public|return_fulfillment|table|agestyles_lab
+public|return_item|table|agestyles_lab
+public|return_reason|table|agestyles_lab
+public|review|table|agestyles_lab
+public|sales_channel|table|agestyles_lab
+public|sales_channel_stock_location|table|agestyles_lab
+public|script_migrations|table|agestyles_lab
+public|search_index|table|agestyles_lab
+public|search_index_sync|table|agestyles_lab
+public|search_index_version|table|agestyles_lab
+public|search_postgres_index|table|agestyles_lab
+public|seller|table|agestyles_lab
+public|seller_address|table|agestyles_lab
+public|seller_member|table|agestyles_lab
+public|seller_seller_customer_customer|table|agestyles_lab
+public|seller_seller_fulfillment_fulfillment_set|table|agestyles_lab
+public|seller_seller_fulfillment_service_zone|table|agestyles_lab
+public|seller_seller_payout_payout_account|table|agestyles_lab
+public|seller_seller_review_review|table|agestyles_lab
+public|service_zone|table|agestyles_lab
+public|shipping_option|table|agestyles_lab
+public|shipping_option_price_set|table|agestyles_lab
+public|shipping_option_rule|table|agestyles_lab
+public|shipping_option_type|table|agestyles_lab
+public|shipping_profile|table|agestyles_lab
+public|stock_location|table|agestyles_lab
+public|stock_location_address|table|agestyles_lab
+public|stock_location_stock_location_seller_seller|table|agestyles_lab
+public|store|table|agestyles_lab
+public|store_currency|table|agestyles_lab
+public|store_locale|table|agestyles_lab
+public|tax_provider|table|agestyles_lab
+public|tax_rate|table|agestyles_lab
+public|tax_rate_rule|table|agestyles_lab
+public|tax_region|table|agestyles_lab
+public|telemetry_installation|table|agestyles_lab
+public|user|table|agestyles_lab
+public|user_preference|table|agestyles_lab
+public|user_rbac_role|table|agestyles_lab
+public|view_configuration|table|agestyles_lab
+public|workflow_execution|table|agestyles_lab
+* Abrir menú de navegación [53,143 115x116]
+  AgeStyles [168,168 870x65]
+  AgeStyles [262,168 192x65]
+*F Buscar productos [149,324 564x107]
+* Filtros [778,317 260x121]
+  Filtros [885,350 113x54]
+  AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. [136,508 870x90]
+  Explora las tiendas [94,735 494x158]
+  Compara precios y encuentra tu próxima compra. [94,924 494x100]
+* Ver catálogo ￼ [95,1056 311x115]
+  Ver catálogo ￼ [126,1089 248x48]
+* Ver Mochila escolar [640,675 398x556]
+  Categorías [42,1273 1038x126]
+*+ Todos los productos [42,1273 417x126]
+  Todos los productos [81,1310 338x51]
+* Alimentos y bebidas [480,1273 412x126]
+  Alimentos y bebidas [519,1310 333x51]
+* Audio [913,1273 167x126]
+  Audio [952,1310 95x51]
+  Descubre algo especial [42,1481 569x76]
+  24 productos [42,1562 569x43]
+* Ordenar por: Recomendados [643,1485 395x116]
+  Recomendados [682,1517 259x51]
+* Mochila escolar, 21,00 USD [38,1667 485x492]
+* Guardar Mochila escolar en favoritos [398,1688 105x105]
+* Lápices de colores (24 unidades), 6,00 USD [557,1667 485x492]
+* Guardar Lápices de colores (24 unidades) en favoritos [917,1688 105x105]
+*+ Catálogo [8,2181 254x135]
+ + Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+* Cuenta [818,2181 254x135]
+  Cuenta [894,2267 102x43]
+[salida 0]
