@@ -1,0 +1,22 @@
+* Cerrar el mensaje [0,0 1080x2400]
+  ¿Registrar la venta de 50,00 USD? [63,757 954x885]
+  ¿Registrar la venta de 50,00 USD? [139,994 802x69]
+  1 × Vestido de lino · M, 1 × Blusa de algodón bordada · S / Blanco. Quedará cobrada en efectivo y se descontar [117,1084 847x174]
+* Sí, registrar [117,1311 847x126]
+  Sí, registrar [431,1345 218x57]
+* Revisar [117,1463 847x126]
+  Revisar [469,1497 142x57]
+NO ENCONTRADO: Confirmar
+* Cerrar el mensaje [0,0 1080x2400]
+  ¿Registrar la venta de 50,00 USD? [63,757 954x885]
+  ¿Registrar la venta de 50,00 USD? [139,994 802x69]
+  1 × Vestido de lino · M, 1 × Blusa de algodón bordada · S / Blanco. Quedará cobrada en efectivo y se descontar [117,1084 847x174]
+* Sí, registrar [117,1311 847x126]
+  Sí, registrar [431,1345 218x57]
+* Revisar [117,1463 847x126]
+  Revisar [469,1497 142x57]
+ERROR:  column "status" does not exist
+LINE 1: ...er by created_at desc limit 2; select kind,amount,status fro...
+                                                             ^
+{"id": "asale_01MAVN26CQSY2AJXHN0ZAQTTX1", "note": null, "lines": [{"sku": null, "title": "Blusa de algodón bordada", "quantity": 2, "product_id": "prod_01MAVK8KVC65D8QEB5W3DBH1SF", "unit_price": 18, "variant_id": "variant_01MAVK8KXQDSMX1ZK45MZJHBEF"}, {"sku": null, "title": "Sombrero de yarey", "quantity": 1, "product_id": "prod_01MAVK8N72T4RP0MARG1X2H89Q", "unit_price": 15, "variant_id": "variant_01MAVK8N8EKPBF5Q4J3ZBQ7R59"}], "total": 51, "source": "online", "status": "pending", "agent_id": "sagent_01MAVK8KBMXPD48WCQA9BCREXH", "order_id": "order_01MAVN26502C0DM3E0JF6ZVD15", "raw_total": {"value": "51", "precision": 20}, "seller_id": "sel_01MAVK8K7H6MS22H3G7MA9Q96Y", "created_at": "2026-12-27T11:44:35.223+00:00", "deleted_at": null, "request_id": null, "updated_at": "2026-12-27T11:44:35.223+00:00", "currency_code": "usd", "payment_method": "online"}
+[salida 0]
