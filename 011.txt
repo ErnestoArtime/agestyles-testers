@@ -1,0 +1,28 @@
+Recogida en tienda||flat|Demo · ElectroHogar Habana
+Entrega a domicilio||flat|Demo · ElectroHogar Habana
+Recogida en tienda||flat|Demo · Moda Malecón
+Entrega a domicilio||flat|Demo · Moda Malecón
+Recogida en tienda||flat|Demo · Bodega La Esquina
+Entrega a domicilio||flat|Demo · Bodega La Esquina
+Recogida en tienda||flat|Demo · Belleza Vedado
+Entrega a domicilio||flat|Demo · Belleza Vedado
+Recogida en tienda||flat|Demo · Juguetería Arcoíris
+Entrega a domicilio||flat|Demo · Juguetería Arcoíris
+Demo · ElectroHogar Habana|{"agestyles_demo": true}
+Demo · Belleza Vedado|{"agestyles_demo": true}
+Demo · Bodega La Esquina|{"agestyles_demo": true}
+Demo · Juguetería Arcoíris|{"agestyles_demo": true}
+Demo · Moda Malecón|{"agestyles_demo": true, "whatsapp_phone": "+5350000002"}
+pp_system_default|t
+reg_01MAV2F5CF705N9NGJ6CWSQZ8G|pp_system_default|regpp_01MAV2F5E91RRZD75HBZMY1JJP|2026-12-27 06:19:37.289051+00|2026-12-27 06:19:37.289051+00|
+* Volver a Tiendas | Demo · Moda Malecón | Logo de Demo · Moda Malecón | * Seguir a Demo · Moda Malecón | Seguir | Tienda de demostración: ropa de mujer y de hombre. | Información de la tienda | *F Buscar productos | * Filtros | Categorías | *+ Todos los productos | * Moda | * Moda hombre | * Moda mujer | Productos | 5 productos | * Ordenar por: Recomendados | Recomendados | * Sombrero de yarey, 15,00 USD | * Guardar Sombrero de yarey en favoritos | Sombrero de yarey | 15,00 USD | * Pantalón chino, 27,00 USD | * Guardar Pantalón chino en favoritos | Pantalón chino | 27,00 USD | *+ Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | * Cuenta | 
+* Volver a Tiendas | Demo · Moda Malecón | * Sombrero de yarey, 15,00 USD | 15,00 USD | ≈ 14.550 CUP | * Agregar Sombrero de yarey al carrito | Agregar | * Compartir Sombrero de yarey | * Pantalón chino, 27,00 USD | 27,00 USD | ≈ 26.190 CUP | * Agregar Pantalón chino al carrito | * Compartir Pantalón chino | * Guayabera clásica, 40,00 USD | * Guardar Guayabera clásica en favoritos | Guayabera clásica | 40,00 USD | ≈ 38.800 CUP | * Agregar Guayabera clásica al carrito | * Compartir Guayabera clásica | * Blusa de algodón bordada, 18,00 USD | * Guardar Blusa de algodón bordada en favoritos | Blusa de algodón bordada | 18,00 USD | ≈ 17.460 CUP | * Agregar Blusa de algodón bordada al carrito | * Compartir Blusa de algodón bordada | * Vestido de lino, 32,00 USD | * Guardar Vestido de lino en favoritos | Vestido de lino | 32,00 USD | ≈ 31.040 CUP | * Agregar Vestido de lino al carrito | * Compartir Vestido de lino | *+ Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | * Cuenta | 
+ Iniciar sesión | Bienvenido de nuevo | Inicia sesión para ver tus compras y seguir comprando. | Correo electrónico | *F nombre@ejemplo.com | Contraseña | *F Introduce tu contraseña | * Mostrar contraseña | ¿Olvidaste tu contraseña? | ¿Nuevo en AgeStyles? Crear una cuenta | Crear una cuenta | * Catálogo | * 1, Carrito | 1 | Carrito | * Favoritos | *+ Cuenta | 
+Traceback (most recent call last):
+  File "/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/hoja", line 5, in <module>
+    I = [Image.open(f) for f in sys.argv[2:]]
+         ~~~~~~~~~~^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 't1.jpg'
+[salida 0]
