@@ -1,0 +1,6 @@
+Pedido #4 | En proceso | Seguimiento: En preparación, paso 2 de 5. La tienda está preparando tus artículos. | En preparación | Paso 2 de 5 | La tienda está preparando tus artículos. | Pago del
+2 | Entrega a domicilio | Dirección de entrega | Obispo 12, Centro Habana, La Habana | Importes del pedido | Subtotal | 15,00 USD | Envío | 2,00 USD | Total | 17,00 USD | Preparación del envío completada. | Artículos por preparar | Todos los artículos de este pedido ya tienen preparación registrada. | Etapa actual: Listo para envío | * Marcar como despachado | Seguimiento de entrega | 
+ Pedido #4 | * Cerrar | Entrega a domicilio | Dirección de entrega | Obispo 12, Centro Habana, La Habana | Importes del pedido | Subtotal | 15,00 USD | Envío | 2,00 USD | Total | 17,00 USD | Preparación del envío completada. | Artículos por preparar | Todos los artículos de este pedido ya tienen preparación registrada. | Etapa actual: Listo para envío | * Marcar como despachado | Seguimiento de entrega | Listo para envío | Envío 1 · 27 dic 2026 | Preparación iniciada | 
+* Cerrar [820,170 218x126]
+* Marcar como despachado [82,1672 918x126]
+[salida 0]
