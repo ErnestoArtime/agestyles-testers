@@ -1,0 +1,13 @@
+
+## cerrar una suspendida
+cerrar 200  terminated
+dueña 403 This seller account is terminated {"seller_members":[],"count":0,"offset":0,"limit":5}
+ofertas 0 código/plan
+reabrir 200  suspended
+
+## tienda nueva por solicitud con ventas a mano y borrado
+
+
+## borrar tienda con ventas manuales
+alta 200  {"application":null}
+seller_member seller_address seller promotion_campaign_seller_seller product_product_category_seller_seller seller_seller_fulfillment_fulfillment_set inventory_inventory_item_seller_seller offer_seller order_order_seller_seller payout_payout_seller_seller pricing_price_list_seller_seller product_seller promotion_promotion_seller_seller region_seller customer_customer_group_seller_seller seller_seller_customer_customer seller_seller_payout_payout_account seller_seller_review_review seller_seller_fulfillment_service_zone fulfillment_shipping_option_seller_seller stock_location_stock_location_seller_seller [salida 0]
