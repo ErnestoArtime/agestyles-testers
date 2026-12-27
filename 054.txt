@@ -1,0 +1,26 @@
+  Instrucciones de pago guardadas. [42,345 996x53]
+  Qué ver [42,430 996x126]
+[
+  'access',
+  'payable',
+  'cup_rate',
+  'billing',
+  'payments',
+  'credit_months',
+  'hidden_products',
+  'keep',
+  'can_edit'
+] undefined
+PL-1 400 Elige el plan que pagaste.
+PL-2 400 Elige el plan que pagaste.
+  Planes [158,201 162x71]
+  Instrucciones de pago guardadas. [42,345 996x53]
+  Qué ver [42,430 996x126]
+*+ Pagos por revisar (0) [42,430 402x126]
+ + Pagos por revisar (0) [56,467 348x51]
+* Planes (1) [465,430 245x126]
+  Planes (1) [504,467 167x51]
+* Cómo pagan [731,430 288x126]
+  Cómo pagan [770,467 209x51]
+  No hay pagos esperando. [42,592 996x48]
+[salida 0]
