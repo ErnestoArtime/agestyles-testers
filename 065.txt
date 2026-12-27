@@ -1,0 +1,28 @@
+  Escribe un correo electrónico válido. [165,394 828x53]
+* Recargar datos [87,478 906x126]
+  Recargar datos [395,512 289x57]
+  Miembros · 1 [42,702 303x71]
+* Cerrar [804,680 234x115]
+  La invitación se creó correctamente. [152,364 852x48]
+  Miembros · 1 [42,476 303x71]
+* Invitar [801,454 237x115]
+  Invitar [895,486 106x51]
+*F Nombre, correo o rol [152,603 847x121]
+*! AD, Ana Demo Belleza, agestylesdevelop+demo-belleza@gmail.com, Propietario [84,806 912x192]
+  Ana Demo Belleza [215,806 705x57]
+  AD [108,875 53x54]
+  agestylesdevelop+demo-belleza@gmail.com [215,870 705x47]
+  Propietario [215,933 208x64]
+  Selecciona a una persona para revisar sus permisos. El propietario conserva el control de la tienda. [157,1123 845x100]
+* Resumen [0,2188 216x136]
+  Resumen [51,2274 113x37]
+* Productos [216,2188 216x136]
+  Productos [262,2274 124x37]
+* Inventario [432,2188 216x136]
+07:53:21 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:53:55 POST 201 /negocio/vendor/sellers/sel_01MAV2FGEPW3TBBFDZBDNQW8KK/members 
+07:53:55 GET 200 /negocio/vendor/sellers/sel_01MAV2FGEPW3TBBFDZBDNQW8KK/members?limit=50&fields=id,is_owner,role_id,member.id,member.email,member.first_name,member.last_name 
+07:53:55 GET 200 /negocio/vendor/sellers/sel_01MAV2FGEPW3TBBFDZBDNQW8KK/members?limit=50&fields=id,is_owner,role_id,member.id,member.email,member.first_name,member.last_name 
+07:54:14 POST 400 /negocio/vendor/sellers/sel_01MAV2FGEPW3TBBFDZBDNQW8KK/members {"type":"invalid_data","message":"Member invite with email: nueva@lab.example, seller_id: sel_01MAV2FGEPW3TBBFDZBDNQW8KK, already exists."}
+meminv_f5f59bcd-e703-4f4c-a2cd-c65c06138199|nueva@lab.example|af7eb8e102f78a814e57e68035d66ce7f0b358c07bc752e3c099ddf658f43704|f|2027-01-03 07:53:55.461+00|role_seller_support|sel_01MAV2FGEPW3TBBFDZBDNQW8KK||2026-12-27 07:53:55.462+00|2026-12-27 07:53:55.462+00|
+[salida 0]
