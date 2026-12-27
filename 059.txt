@@ -1,0 +1,37 @@
+  Talla de camiseta [42,1759 996x126]
+*+ S · Agotada [42,1759 271x126]
+ + S · Agotada [81,1796 192x51]
+* M · Agotada [334,1759 278x126]
+  M · Agotada [373,1796 199x51]
+* XXL · Agotada [633,1759 311x126]
+  XXL · Agotada [672,1796 233x51]
+* Ver ficha completa [42,1927 996x116]
+  Ver ficha completa [42,1959 312x51]
+  Recibirás un aviso en cuanto vuelva a estar disponible. [42,2106 996x53]
+* Te avisaremos · Quitar aviso [42,2180 996x126]
+  Te avisaremos · Quitar aviso [306,2214 535x57]
+07:17:12 GET 200 /store/agestyles/restock-alerts 
+07:17:16 POST 200 /store/agestyles/restock-alerts 
+  Al activar un producto, sigue a la vista cuando se agota y quien lo quiera puede tocar «Avísame cuando vuelva» [42,328 996x150]
+  Mostrar [42,510 996x126]
+* Agotados (1) [42,510 294x126]
+  Agotados (1) [81,547 215x51]
+* Con aviso (1) [357,510 296x126]
+  Con aviso (1) [396,547 217x51]
+*+ Con interesados (1) [674,510 364x126]
+ + Con interesados (1) [713,547 325x51]
+  Los más esperados, primero [112,672 926x61]
+  Camisa de prueba lab [82,798 759x54]
+  Agotado [108,881 121x43]
+  1 persona esperando [344,881 301x43]
+  S: 1 [82,952 759x50]
+*+ Mostrar Camisa de prueba lab agotado con «Avísame cuando vuelva» [877,922 122x71]
+  1 persona en total · 1 en los últimos 30 días · último: 27 dic 2026 [82,1018 759x100]
+bodega 200 Aceite de girasol 1 L:true
+lectura 200 Muñeca de trapo artesanal:true
+gestor 403 {"type":"forbidden","message":"Tu rol no permite gestionar los productos agotados."}
+moda 200 Camisa de prueba lab:true
+bodega cambia el de moda 404 {"type":"not_found","message":"Producto no encontrado en esta tienda."}
+gestor pedidos cambia 403 {"type":"forbidden","message":"Tu rol no permite gestionar los productos agotados."}
+solo lectura cambia el suyo Bloques de construcción (120 piezas) 403 {"type":"forbidden","message":"Tu rol no permite gestionar los productos agotados."}
+[salida 0]
