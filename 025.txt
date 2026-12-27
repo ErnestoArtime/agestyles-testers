@@ -1,0 +1,55 @@
+publicados sin oferta: Crema hidratante facial|published|t / Perfume floral|published|t / Champú de coco|published|t / Labial mate de larga duración|published|t / Protector solar FPS 50|published|t / Sus 0.7201010626647636|published|f
+vencida 3 meses: ocultos 4 a la venta 1
+publicar un oculto desde la ficha: 200  a la venta 2 ocultos dice 4
+aprobar normal 200  ocultos 4 a la venta 5 2027-01-27T11:50:20.009Z
+approve+approve [ '200 ', '200 ' ] pago approved vencido false ocultos 4 hasta 2027-01-27T11:50:20.272Z
+approve+reject [ '200 ', '200 ' ] pago approved vencido false ocultos 4 hasta 2027-01-27T11:50:21.503Z
+reject+approve [ '200 ', '200 ' ] pago approved vencido false ocultos 4 hasta 2027-01-27T11:50:22.696Z
+avisos a la tienda: [["Pago de tu plan rechazado","No pudimos confirmar tu pago: No llegó"],["Pago de tu plan rechazado","No pudimos confirmar tu pago: No llegó"],["Pago de tu plan aprobado","Tu plan Pro está activo hasta el 27 ene 2027."],["Pago de tu plan aprobado","Tu plan Pro está activo hasta el 27 ene 2027."],["Pago de tu plan rechazado","No pudimos confirmar tu pago: No llegó"],["Ficha publicada","«Sus 0.7201010626647636» ya está publicado."],["Comprobante de pago","Un cliente ha enviado un comprobante de pago para revisar."],["Tienda suspendida","Demo · Belleza Vedado está suspendida y sus productos no se muestran. Contacta con AgeStyles."]]
+sin plan: ocultos 4 a la venta 5
+  Administración de AgeStyles @205,141
+* Codificadores. Secciones de Administración @158,184
+  Codificadores @158,201
+* Notificaciones, 16 sin leer @949,157
+  Codificador @42,345
+*+ Categorías @42,345
+  Categorías @81,382
+* Tallas @322,345
+  Tallas @361,382
+* Marcas @519,345
+  Marcas @558,382
+* Familias @741,345
+  Familias @780,382
+*F Buscar categoría @149,512
+* Nueva categoría @750,503
+  Nueva @868,537
+  Categorías principales (10) @42,665
+* Ver las subcategorías de Electrónica @56,771
+* Electrónica: opciones @171,753
+  Electrónica @171,779
+  4 productos · 2 subcategorías @171,840
+* Electrodomésticos: opciones @171,916
+  Electrodomésticos @171,942
+  2 productos @171,1003
+* Ver las subcategorías de Moda @56,1097
+* Moda: opciones @171,1079
+  Moda @171,1105
+  5 productos · 2 subcategorías @171,1166
+* Alimentos y bebidas: opciones @171,1243
+  Alimentos y bebidas @171,1269
+  5 productos @171,1330
+* Belleza y cuidado personal: opciones @171,1406
+  Belleza y cuidado personal @171,1432
+  5 productos @171,1493
+* Juguetes: opciones @171,1570
+  Juguetes @171,1596
+  3 productos @171,1657
+* Papelería: opciones @171,1733
+  Papelería @171,1759
+  3 productos @171,1820
+* Doble RQ0MM: opciones @171,1896
+  Doble RQ0MM @171,1922
+  0 productos @171,1983
+* Doble RQ0MM: opciones @171,2060
+  Doble RQ0MM @171,2086
+[salida 0]
