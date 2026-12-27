@@ -1,0 +1,18 @@
+  Tus cupones [112,365 926x61]
+  BELLA10 · en pausa [116,524 605x54]
+  10 % de descuento · desde 10 USD · hasta 2026-12-27 [116,583 605x96]
+* Reanudar [753,582 213x93]
+  Reanudar [779,603 160x51]
+  0 usos de 1 · 1 uso por comprador [116,684 605x48]
+  MENOS3 [116,832 648x54]
+  3 USD de descuento [116,891 648x48]
+  1 uso de 1 · 1 uso por comprador [116,944 648x48]
+* Pausar [796,866 170x93]
+  Pausar [822,887 117x51]
+  Crear un cupón [112,1102 926x61]
+08:37:35 POST 200 /negocio/vendor/agestyles/coupons 
+BELLA10 {"type":"invalid_data","message":"Ese cupón no existe o no es de ninguna tienda de tu carrito."}
+MENOS3 {"type":"invalid_data","message":"Este cupón ya se agotó."}
+OTRO5 {"applied":{"code":"OTRO5","label":"5 % de descuento"}}
+NOEXISTE {"type":"invalid_data","message":"Ese cupón no existe o no es de ninguna tienda de tu carrito."}
+[salida 0]
