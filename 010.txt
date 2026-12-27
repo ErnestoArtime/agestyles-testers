@@ -1,0 +1,81 @@
+  AgeStyles @42,147
+  Elige una tienda @90,318
+  Tu acceso y tus tareas dependen de la tienda seleccionada. @90,423
+* Demo · Bodega La Esquina, @demo-bodega @90,588
+  Demo · Bodega La Esquina @279,629
+  @demo-bodega @279,696
+  No se pudo entrar. Revisa tus datos e inténtalo de nuevo. @90,852
+  Los permisos se comprueban en el servidor para cada tienda. @166,1086
+  AgeStyles @42,147
+  Elige una tienda @90,318
+  Tu acceso y tus tareas dependen de la tienda seleccionada. @90,423
+* Demo · Bodega La Esquina, @demo-bodega @90,588
+  Demo · Bodega La Esquina @279,629
+  @demo-bodega @279,696
+  No se pudo abrir esta tienda. @90,852
+  Los permisos se comprueban en el servidor para cada tienda. @166,1033
+Warning: Activity not started, its current task has been brought to the front
+  AgeStyles @168,168
+*F Buscar productos @149,324
+* Filtros @778,317
+  Filtros @885,350
+  AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. @136,508
+  Explora las tiendas @94,735
+  Compara precios y encuentra tu próxima compra. @94,924
+* Ver catálogo ￼ @95,1056
+  Ver catálogo ￼ @126,1089
+* Ver Mochila escolar @640,675
+  Categorías @42,1273
+*+ Todos los productos @42,1273
+  Todos los productos @81,1310
+* Audio @480,1273
+  Audio @519,1310
+* Belleza y cuidado personal @675,1273
+  Belleza y cuidado personal @714,1310
+  Descubre algo especial @42,1481
+  20 productos @42,1562
+* Ordenar por: Recomendados @643,1485
+  Recomendados @682,1517
+* Mochila escolar, 21,00 USD @38,1667
+* Guardar Mochila escolar en favoritos @398,1688
+* Lápices de colores (24 unidades), 6,00 USD @557,1667
+* Guardar Lápices de colores (24 unidades) en favoritos @917,1688
+*+ Catálogo @8,2181
+ + Catálogo @71,2267
+* Carrito @278,2181
+  Carrito @356,2267
+* Favoritos @548,2181
+  Favoritos @609,2267
+* Cuenta @818,2181
+  Cuenta @894,2267
+  AgeStyles @168,168
+*F Buscar productos @149,324
+* Filtros @778,317
+  Filtros @885,350
+  AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. @136,508
+  Explora las tiendas @94,735
+  Compara precios y encuentra tu próxima compra. @94,924
+* Ver catálogo ￼ @95,1056
+  Ver catálogo ￼ @126,1089
+* Ver Mochila escolar @640,675
+  Categorías @42,1273
+*+ Todos los productos @42,1273
+  Todos los productos @81,1310
+* Audio @480,1273
+  Audio @519,1310
+* Belleza y cuidado personal @675,1273
+  Belleza y cuidado personal @714,1310
+  Descubre algo especial @42,1481
+  20 productos @42,1562
+* Ordenar por: Recomendados @643,1485
+  Recomendados @682,1517
+* Mochila escolar, 21,00 USD @38,1667
+* Guardar Mochila escolar en favoritos @398,1688
+* Lápices de colores (24 unidades), 6,00 USD @557,1667
+* Guardar Lápices de colores (24 unidades) en favoritos @917,1688
+*+ Catálogo @8,2181
+ + Catálogo @71,2267
+* Carrito @278,2181
+  Carrito @356,2267
+* Favoritos @548,2181
+[salida 0]
