@@ -1,0 +1,26 @@
+
+17. Tienda recién aprobada, sin almacén
+  ✔ crea el producto
+  ✔ le pone precio y existencias
+  ✔ se crea un solo almacén
+  ✔ con forma de entrega
+  ✔ un comprador lo compra
+  ✔ y la tienda lo entrega
+
+18. Invitación al equipo
+  ✔ la tienda invita
+  ✔ se ve como pendiente
+  ✔ otra tienda no la ve
+  ✔ crea su acceso
+  ✔ sin el enlace no se acepta
+  ✔ acepta la invitación
+  ✔ entra a su tienda
+  ✔ no se acepta dos veces
+
+14 bien, 0 mal
+const KEY = "agestyles_template"
+SIN CAMPO 0 0
+SIN CAMPO 1 0
+NO ENCONTRADO: Continuar
+
+[salida 0]
