@@ -6,7 +6,7 @@ on:
     paths: [agestyles/lab.txt, .github/workflows/laboratorio.yml, agestyles/lab/api.sh]
 permissions:
   contents: write
-concurrency: { group: laboratorio, cancel-in-progress: true }
+concurrency: { group: "laboratorio-${{ github.run_id }}", cancel-in-progress: false }
 jobs:
   apk:
     strategy: { matrix: { app: [buyer, business] } }
