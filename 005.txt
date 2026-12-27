@@ -1,0 +1,40 @@
+
+11. Seguir tienda, direcciones y permisos
+  ✔ sigue una tienda
+  ✔ deja de seguirla
+  ✔ guarda una dirección
+  ✔ un invitado no ve direcciones
+  ✔ solo lectura no registra movimientos
+  ✔ el almacén no ve pedidos
+  ✔ una tienda no entra en administración
+
+12. Poner a la venta un producto nuevo
+  ✔ empieza sin precio
+  ✔ precio 0 se rechaza
+  ✔ otra tienda no puede ponerle precio
+  ✔ el gestor sin permiso tampoco
+  ✔ doble toque: guarda una sola vez
+  ✔ precio y existencias quedan
+ERROR:  relation "offer_offer_inventory_inventory_item" does not exist
+LINE 1: select i.id||'|'||i.sku from offer o join offer_offer_invent...
+                                                  ^
+  ✖ 12. Poner a la venta un producto nuevo (se interrumpió) Command failed: docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c select i.id||'|'||i.sku from offer o join offer_offer_inventory_inventory_item l on l.offer_id=o.id join inventory_item i on i.id=l.inventory_item_id where o.variant_id='variant_01MATYJ95BKBJNMD9079FB540Z'
+ERROR:  relation "offer_offer_inventory_inventory_item" does not exist
+LINE 1: select i.id||'|'||i.sku from offer o join offer_offer_invent...
+                                                  ^
+
+
+13. Borrador con existencias, como las prendas importadas
+ERROR:  relation "product_seller_seller" does not exist
+LINE 1: ...id='prod_01MATYJA4K26R3QZ5QEBV1PZRN'; delete from product_se...
+                                                             ^
+  ✖ 13. Borrador con existencias, como las prendas importadas (se interrumpió) Command failed: docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c update product set status='draft' where id='prod_01MATYJA4K26R3QZ5QEBV1PZRN'; delete from product_seller_seller where product_id='prod_01MATYJA4K26R3QZ5QEBV1PZRN'
+ERROR:  relation "product_seller_seller" does not exist
+LINE 1: ...id='prod_01MATYJA4K26R3QZ5QEBV1PZRN'; delete from product_se...
+                                                             ^
+
+
+13 bien, 2 mal
+ ✖ 12. Poner a la venta un producto nuevo (se interrumpió)
+ ✖ 13. Borrador con existencias, como las prendas importadas (se interrumpió)
+[salida 0]
