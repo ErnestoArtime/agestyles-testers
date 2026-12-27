@@ -1,0 +1,8 @@
+  El correo y la contraseña no coinciden. [90,1506 900x53]
+08:49:43 GET 200 /store/agestyles/maintenance 
+08:49:48 GET 200 /store/agestyles/maintenance 
+08:50:20 POST 401 /negocio/auth/member/emailpass {"type":"unauthorized","message":"Invalid email or password"}
+08:50:20 POST 401 /admin-app/auth/user/emailpass {"type":"unauthorized","message":"Invalid email or password"}
+08:50:20 POST 401 /auth/customer/emailpass {"type":"unauthorized","message":"Invalid email or password"}
+08:50:20 POST 200 /store/agestyles/legacy-login 
+[salida 0]
