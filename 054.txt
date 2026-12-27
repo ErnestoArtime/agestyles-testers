@@ -1,0 +1,26 @@
+  El saldo disponible es 0.00; no se puede retirar más. [165,394 828x106]
+* Recargar datos [87,531 906x126]
+  Recargar datos [395,565 289x57]
+  Retiros pendientes [42,770 996x61]
+  3,00 USD [82,884 436x51]
+  agestylesdevelop+demo-moda-gestor@gmail.com · 27 dic 2026 [82,935 436x119]
+* Confirmar entrega de 3,00 USD [543,912 223x116]
+  Entregado [569,944 170x51]
+* Rechazar retiro de 3,00 USD [792,912 208x116]
+3|requested
+earned|2.56
+earned|1.44
+reversed|2.56
+reversed|1.44
+47|online|reversed
+32|manual|paid
+50|manual|reversed
+51|online|pending
+  Pedido #5 [42,194 747x78]
+  Pedido [42,425 115x51]
+  Cancelado [68,502 151x43]
+  Cancelado [308,502 151x43]
+  Cancelada [549,502 150x43]
+  Importes del pedido [42,1669 996x61]
+  Pedido cancelado. Se han liberado las reservas del pedido. [42,2210 996x53]
+[salida 0]
