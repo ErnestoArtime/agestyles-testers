@@ -1,0 +1,4 @@
+Night mode: yes
+NO ENCONTRADO: Agregar al carrito
+NO ENCONTRADO: Ir a pagar
+[salida 0]
