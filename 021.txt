@@ -1,0 +1,38 @@
+* Cerrar [0,0 1080x2400]
+  Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga [42,996 881x462]
+* Cerrar [923,1169 115x115]
+  Categoría principal · 0 productos · se ve en la Tienda [42,1458 996x134]
+* Editar [42,1613 996x137]
+* Borrar categoría [117,1544 847x126]
+ms=0 fallo=503
+ms=3000 fallo=0
+[117,1544 847x126
+ms=0 fallo=0
+Categoria con un nombre larguisimo para probar la letra grande en el telefonoyDescripcion larga|2026-12-27 06:52:27.008+00
+06:51:44 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterab
+06:52:27 DELETE 200 /admin-app/admin/agestyles/codifiers/categories/pcat_01MAV44SB973S6FKN9BWZXDD98 
+06:52:30 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterab
+06:52:30 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+* Cerrar [0,0 1080x2400]
+  Ana Prueba [42,240 881x102]
+* Cerrar [923,234 115x115]
+  ana@lab.example [78,386 924x67]
+  ADMINISTRACIÓN DEL MARKETPLACE [89,585 902x142]
+  No administra el marketplace. [89,754 902x67]
+* Dar administración [89,847 639x126]
+  Dar administración [138,867 539x85]
+  TIENDAS [89,1015 902x76]
+  No forma parte del equipo de ninguna tienda. [89,1117 902x134]
+  Añadir a una tienda [123,1312 834x83]
+* Demo · Belleza Vedado [123,1416 696x128]
+  Demo · Belleza Vedado [162,1439 617x81]
+* Demo · Bodega La Esquina [123,1565 795x129]
+  Demo · Bodega La Esquina [162,1588 716x81]
+* Demo · ElectroHogar Habana [123,1715 833x199]
+  Demo · ElectroHogar Habana [162,1738 754x152]
+* Demo · Juguetería Arcoíris [123,1935 788x128]
+  Demo · Juguetería Arcoíris [162,1958 709x81]
+* Demo · Moda Malecón [123,2084 681x128]
+  Demo · Moda Malecón [162,2107 602x81]
+  Tiene cuenta de cliente en la Tienda · Desde el 27 dic 2026 [89,2272 902x128]
+[salida 0]
