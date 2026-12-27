@@ -1,0 +1,34 @@
+* 1, Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+ms=0 fallo=503
+ms=0 fallo=0
+* 1, Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* 1, Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+  mCurrentFocus=Window{49245a2 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mCurrentFocus=Window{14d5c2e u0 com.eavlabs.agestyles.buyerlab/com.eavlabs.agestyles.buyerlab.MainActivity}
+* Cerrar [0,0 1080x2400]
+  Pelota de fútbol talla 5 [42,793 881x78]
+* Cerrar [923,775 115x116]
+  Publicado [68,904 143x43]
+  Foto del producto [120,1002 840x560]
+* Editar producto [551,1426 115x115]
+* Descargar foto [688,1426 116x115]
+* Compartir foto [824,1426 115x115]
+  Información [42,1641 996x61]
+  Balón cosido, ideal para entrenar. Producto de demostración. [42,1723 996x116]
+  Variantes [42,1919 996x61]
+  Variante única [42,2018 799x54]
+  14,00 USD [851,2018 187x54]
+  DEMO-JUGUETERIA-PELOTA-1 [42,2072 799x50]
+  Quedan 9 [889,2072 149x50]
+* Compartir en redes [42,2180 996x116]
+  Compartir en redes [110,2212 319x51]
+  mCurrentFocus=Window{49245a2 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mCurrentFocus=Window{aacae7d u0 com.eavlabs.agestyles.businesslab/com.eavlabs.agestyles.businesslab.MainActivity}
+--------- beginning of main
+12-27 07:20:35.832 19349 19378 E ReactNativeJS: 'No se pudieron cargar las regiones:', { [Error: lab] statusText: '', status: 503 }
+12-27 07:22:40.089 19922 19952 E ReactNativeJS: 'No se pudieron cargar las regiones:', { [Error: lab] statusText: '', status: 503 }
+
+[salida 0]
