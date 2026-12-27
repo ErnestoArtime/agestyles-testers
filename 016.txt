@@ -1,0 +1,16 @@
+   3892 Sun Dec 27 03:43:35 2026 node /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/node_modules/.bin/../@medusajs/cli/cli.js star
+  10200 Sun Dec 27 04:01:39 2026 sh -c medusa start --host 127.0.0.1 --port 19081
+  10201 Sun Dec 27 04:01:39 2026 node /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/node_modules/.bin/../@medusajs/cli/cli.js star
+{"level":"http","client_ip":"127.0.0.1","request_id":"777b0e27-c7c3-4a88-bc7f-6a3de4bf2daa","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":3.36,"referrer":"-","timestamp":"2026-12-27T04:07:05.538Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"4316eb79-42e5-4472-9e84-bec34e3766f7","http_version":"1.1","method":"POST","path":"/vendor/agestyles/store-info","status":200,"response_size":"451","request_size":"410","duration":68.014,"referrer":"-","user_agent":"okhttp/4.12.0","timestamp":"2026-12-27T04:07:07.761Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"7668ecaa-1dd4-499c-9d21-c4b501f7609e","http_version":"1.1","method":"GET","path":"/store/sellers?limit=20&fields=name,metadata","status":200,"response_size":"1038","request_size":0,"duration":6.759,"referrer":"-","user_agent":"curl/8.18.0","timestamp":"2026-12-27T04:07:14.477Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"9280c595-1493-48d7-8b32-af4ec64546c0","http_version":"1.1","method":"GET","path":"/store/agestyles/store-directory","status":200,"response_size":"1809","request_size":0,"duration":3.931,"referrer":"-","user_agent":"curl/8.18.0","timestamp":"2026-12-27T04:07:14.492Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"843be5ee-655c-4e9c-804e-45345aa03b32","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":3.728,"referrer":"-","timestamp":"2026-12-27T04:07:20.538Z"}
+escucha 3892
+OKLISTEN 0      511             127.0.0.1:19081      0.0.0.0:*    users:(("MainThread",pid=11826,fd=40))    
+* Usar mi ubicación actual [82,286 918x56]
+  Usar mi ubicación actual [342,286 464x21]
+  Mapa para elegir la ubicación [82,374 918x840]
+  Mostrar la ubicación exacta a los clientes [82,1505 765x51]
+* Mostrar la ubicación exacta a los clientes [877,1566 122x71]
+[salida 0]
