@@ -1,0 +1,31 @@
+reactivar bodega 200 
+
+## ciclo de tienda nueva
+200  200  {"application":{"name":"Tienda Nora RXIZR","description":"Una tienda nueva de prueba","public_email":"nora-1798371455035@lab.example","status":"pending_approval"}} sel_01MAVMNC719CF5TQY76Z1F72SZ
+dueña pendiente entra: ["pending_approval"] 200  pedidos 200 
+cerrar una pendiente: 200  suspender pendiente: 400 Cannot suspend a terminated seller terminated
+aprobar x2 [
+  '400 Only sellers with pending_approval status can be approved',
+  '400 Only sellers with pending_approval status can be approved'
+] terminated
+ERR TypeError: Cannot read properties of undefined (reading 'variants')
+    at file:///home/runner/work/_temp/n.mjs:8:261
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async t (file:///home/runner/work/_temp/n.mjs:2:119)
+    at async file:///home/runner/work/_temp/n.mjs:5:1
+
+## personas en varias tiendas
+añadir a bodega 200  x2 a la vez belleza [
+  '400 Seller member with seller_id: sel_01MAVK7VS95YMDS7QB8T24R2J5, member_id: mem_01MAVKHS2PTAST62MZ0A8FE4V3, alrea',
+  '200 '
+]
+[["Demo · Belleza Vedado","role_seller_support"],["Demo · Bodega La Esquina","role_seller_accounting"],["Demo · Moda Malecón","role_seller_administration"]]
+en bodega crea producto 403 en moda edita perfil 200 en belleza ve stock 200
+quitar dueño 409 El propietario de la tienda conserva su rol; cámbialo desde la tienda.
+cambiar rol 200  misma sesión mueve stock? 403 quitar 200  acceso tras quitar 403
+invitar por Administración a quien ya está 400 The following emails are already members of the seller: admin-moda@lab.example dos invitaciones iguales 201  400 Member invite with email: rep@lab.example, seller_id: sel_01MAVK7TW665ZHHX7WQMRT8HQC, already exists.
+
+## contabilidad como gestor de venta
+alta 201 
+almacenes 403 catálogo 200
+[salida 0]
