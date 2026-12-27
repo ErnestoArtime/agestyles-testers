@@ -1,0 +1,8 @@
++in_stock,+calculated_price,*seller => 200 {"id":"sel_01MAVK8TZ84T98X2863F26AYHQ","name":"Demo · Belleza Vedado","handle":"demo-belleza"}
++in_stock,seller.id,seller.name,seller.metadata => 200 {"id":"sel_01MAVK8TZ84T98X2863F26AYHQ","name":"Demo · Belleza Vedado"}
+*seller,+seller.metadata => 200 {"id":"sel_01MAVK8TZ84T98X2863F26AYHQ","name":"Demo · Belleza Vedado","handle":"demo-belleza"}
+tarjeta: undefined offer_01MAVK8VJ9MM2WAXMRQZPBVDS9
+orders.shipping_address.address_1 200 undefined
+id,orders.id,orders.shipping_address.address_1,orders.shipping_address.city 200 undefined
+id,orders.id,*orders.shipping_address 200 {"id":"ordaddr_01MAVMCPA31ETJF7S7KB8JRDTR","customer_id":null,"company":null,"first_name":"Marta","last_name":"Prueba","address_1":"Calle 23 #1205 e/ 18 51234567","address_2":null,"city":"Cerro","country_code":"cu","province":"La Habana","postal_code":"","phone":"51234567","metadata":{"location":null},"created_at":"2026-12-27T11:29:55.766Z","updated_at":"2026-12-27T11:29:55.766Z","deleted_at":null}
+[salida 0]
