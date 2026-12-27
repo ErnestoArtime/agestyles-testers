@@ -1,0 +1,17 @@
+06:40:56 POST 400 /admin-app/admin/product-attributes {"type":"invalid_data","message":"Product option value with option_id: opt_01MAV3P6Z8E14J10SGAZS3MDFM, value: 8, already exists."}
+*F Talla de anillo [42,1744 996x126]
+*F 6, 7, 9 [42,1979 996x126]
+  Codificadores [158,201 332x71]
+ + Tallas [360,382 100x51]
+  «Talla de anillo» creado. [42,502 996x53]
+  Las tiendas eligen las tallas de estas listas al dar de alta un producto. Cada talla elegida es una variante. [42,587 996x96]
+* Nuevo tipo de talla [42,715 521x126]
+  Nuevo tipo de talla [160,749 353x57]
+* Añadir los tipos habituales: Talla de calzado, Talla de pullover, Talla de camiseta, Talla de shorts, Talla de [42,867 570x126]
+  Añadir 5 tipos habituales [91,901 470x57]
+  Tipos de talla (1) [42,1030 996x61]
+* Talla de anillo, 6 · 7 · 9 [45,1118 990x161]
+  Talla de anillo [82,1142 834x54]
+  6 · 7 · 9 [82,1206 834x48]
+06:41:31 POST 200 /admin-app/admin/product-attributes 
+[salida 0]
