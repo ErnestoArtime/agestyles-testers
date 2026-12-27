@@ -1,0 +1,28 @@
+public|agestyles_agent_sale|table|agestyles_lab
+public|agestyles_sales_agent|table|agestyles_lab
+public|product_sales_channel|table|agestyles_lab
+public|publishable_api_key_sales_channel|table|agestyles_lab
+public|sales_channel|table|agestyles_lab
+public|sales_channel_stock_location|table|agestyles_lab
+10
+ms=3000 fallo=0
+9
+07:13:31 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:13:46 POST 201 /negocio/vendor/agestyles/agent-sales 
+ms=0 fallo=0
+  Transferencia [349,1659 214x47]
+*F Nota (opcional): cliente, referencia… [81,1755 918x126]
+  Al confirmar, el pedido quedará cobrado y se descontará el stock del almacén elegido. [81,1902 918x94]
+  Total: 14,00 USD [81,2033 918x61]
+  No se pudo registrar la venta. Comprueba tu conexión e inténtalo de nuevo. [81,2115 918x79]
+  Sin conexión. Revisa los datos móviles o el wifi. [110,2226 684x106]
+* Reintentar [820,2221 218x115]
+  Reintentar [841,2253 176x51]
+NO ENCONTRADO: Confirmar pedido
+NO ENCONTRADO: Sí, registrar
+9
+07:12:53 GET 200 /negocio/vendor/stock-locations?limit=50&fields=id,name 
+07:13:27 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:13:31 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:13:46 POST 201 /negocio/vendor/agestyles/agent-sales 
+[salida 0]
