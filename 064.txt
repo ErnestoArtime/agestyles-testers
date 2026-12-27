@@ -1,0 +1,27 @@
+gestor 200 {"seller_member":{"id":"selmem_01MAV2FQMKTTC0XKEP00CENBDQ","role_id":"role_seller_order_management","permissions":{}}}
+lectura 200 {"seller_member":{"id":"selmem_01MAV2FX1AP90ACS4V433N05XV","role_id":"role_seller_support","permissions":{"inventory_items":"view","stock_locations":"view","products":"view","offers":"view","orders":"view"}}}
+almacen 200 {"seller_member":{"id":"selmem_01MAV2FN63Y9EZKSKMJZ13KZ18","role_id":"role_seller_inventory_management","permissions":{"inventory_items":"edit","reservations":"view","stock_locations":"view"}}}
+selmem_01MAV2FN1D6JEHDZBK0ADSWTWJ|role_seller_administration||t
+selmem_01MAV2FN63Y9EZKSKMJZ13KZ18|role_seller_inventory_management||f
+selmem_01MAV2FQGWSXAGF65AWH7E3BK9|role_seller_administration||t
+selmem_01MAV2FQMKTTC0XKEP00CENBDQ|role_seller_order_management||f
+selmem_01MAV2FT9CJ12SK2TXH5005VX8|role_seller_administration||t
+selmem_01MAV2FVJH4WV50XDF9X0EGPRW|role_seller_administration||t
+selmem_01MAV2FWXFZSX27XP9EDYY10Z3|role_seller_administration||t
+selmem_01MAV2FX1AP90ACS4V433N05XV|role_seller_support||f
+pg_proc|proleakproof
+pg_db_role_setting|setrole
+pg_authid|rolcreaterole
+pg_auth_members|roleid
+pg_policy|polroles
+pg_default_acl|defaclrole
+pg_roles|rolcreaterole
+user_rbac_role|rbac_role_id
+member_invite|role_id
+seller_member|role_id
+invite_rbac_role|rbac_role_id
+pg_policies|roles
+applicable_roles|role_name
+administrable_role_authorizations|role_name
+enabled_roles|role_name
+[salida 0]
