@@ -1,0 +1,21 @@
+ms=1500 fallo=0
+ms=0 fallo=0
+  AgeStyles [397,401 286x65]
+  AgeStyles [491,401 192x65]
+  ¡Pedido confirmado! [225,678 628x92]
+  Cada tienda gestiona su parte de la compra. [177,791 724x53]
+  Números de pedido [128,918 824x47]
+  #1 · #2 [128,976 824x78]
+  Díselo a la tienda si le escribes: ella lo ve con el mismo número. [128,1064 824x100]
+  Tiendas · 2 [97,1238 886x61]
+  Demo · Moda Malecón · Pedido #1 [199,1352 755x51]
+  Demo · Belleza Vedado · Pedido #2 [199,1489 755x51]
+  Todavía no has pagado: acuerda el pago con la tienda. [97,1613 886x50]
+* Consultar a Demo · Moda Malecón por WhatsApp [97,1706 886x126]
+  Consultar a Demo · Moda Malecón por WhatsApp [181,1716 785x106]
+* Seguir comprando [97,1874 886x126]
+  Seguir comprando [366,1908 347x57]
+ AgeStyles | ¡Pedido confirmado! | Cada tienda gestiona su parte de la compra. | Números de pedido | #1 · #2 | Díselo a la tienda si le escribes: ella lo ve con el mismo número. | Tiendas · 2 | Demo · Moda Malecón · Pedido #1 | Demo · Belleza Vedado · Pedido #2 | Todavía no has pagado: acuerda el pago con la tienda. | * Consultar a Demo · Moda Malecón por WhatsApp | * Seguir comprando | 
+order_01MAV4QFP4M66H1A5SJ5C6WH64|1|pepe@lab.example|pending|2026-12-27 06:59:07.101+00
+order_01MAV4QFP4T78A2QKP10K05V85|2|pepe@lab.example|pending|2026-12-27 06:59:07.101+00
+[salida 0]
