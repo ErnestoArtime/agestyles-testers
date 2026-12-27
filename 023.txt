@@ -1,0 +1,36 @@
+  Disponible [115,1599 240x68]
+  Lápices de colores con sacapuntas. Producto de demostración. [42,1711 996x148]
+  Vendido por [76,1925 605x76]
+* Ver la tienda Demo · Juguetería Arcoíris [76,2012 604x135]
+  Demo · Juguetería Arcoíris [133,2012 495x135]
+* Seguir a Demo · Juguetería Arcoíris [707,1987 297x116]
+  Seguir [796,2004 174x81]
+*! Reducir cantidad [42,2185 116x115]
+  1 [157,2199 95x87]
+* Aumentar cantidad [252,2185 116x115]
+* Agregar al carrito [399,2180 639x126]
+  Agregar al carrito [468,2200 500x85]
+* Abrir menú de navegación [53,143 115x116]
+  Mis pedidos [168,152 870x98]
+* Compra 1, En proceso, 21,00 USD [42,317 996x408]
+  Compra #1 [81,359 323x87]
+  En proceso [717,369 255x68]
+  Demo · Juguetería Arcoíris [138,472 709x81]
+  27 dic 2026 [81,604 289x76]
+  21,00 USD [636,599 305x87]
+* Catálogo [8,2160 254x156]
+  Catálogo [30,2246 209x68]
+* 1, Carrito [278,2160 254x156]
+  1 [398,2165 55x50]
+  Carrito [326,2246 158x68]
+* Favoritos [548,2160 254x156]
+  Favoritos [568,2246 214x68]
+*+ Cuenta [818,2160 254x156]
+ + Cuenta [863,2246 163x68]
+NO ENCONTRADO: Carrito
+NO ENCONTRADO: Ir a pagar
+NO ENCONTRADO: Continuar
+NO ENCONTRADO: Entrega a dom
+NO ENCONTRADO: Ir al pago
+
+[salida 0]
