@@ -1,0 +1,44 @@
+0
+public|order_group|table|agestyles_lab
+public|order_group_order|table|agestyles_lab
+ms=0 fallo=503
+ms=3000 fallo=0
+  AgeStyles [397,326 286x65]
+  AgeStyles [491,326 192x65]
+  ¡Pedido confirmado! [225,603 628x92]
+  Tu pedido quedó registrado. [308,716 462x53]
+  Número de pedido [128,843 824x47]
+  #1 [128,901 824x78]
+  Díselo a la tienda si le escribes: ella lo ve con el mismo número. [128,989 824x100]
+  Tiendas · 1 [97,1163 886x61]
+  Demo · Juguetería Arcoíris [199,1277 755x51]
+  Todavía no has pagado: acuerda el pago con la tienda. Consulta los detalles y el estado en Mis pedidos. [97,1402 886x100]
+* Abrir constancia en Tienda web [97,1544 886x126]
+  Abrir constancia en Tienda web [242,1578 594x57]
+  Inicia sesión en el navegador y abre Mis pedidos si se solicita. [97,1685 886x94]
+* Ver mis pedidos [97,1801 886x126]
+  Ver mis pedidos [386,1835 306x57]
+* Seguir comprando [97,1948 886x126]
+  Seguir comprando [366,1982 347x57]
+ms=0 fallo=0
+order_01MAV3CAC896EJ0ZZXXYM77C52|1|pending|2026-12-27 06:35:32.623+00
+06:34:24 GET 200 /store/carts/cart_01MAV2QMT94NZ2PZBB8T263E8P?fields=%2Bitems.%2A 
+06:34:25 GET 200 /store/agestyles/shipping-options?cart_id=cart_01MAV2QMT94NZ2PZBB8T263E8P 
+06:34:46 POST 200 /store/carts/cart_01MAV2QMT94NZ2PZBB8T263E8P/shipping-methods 
+06:34:46 GET 200 /store/carts/cart_01MAV2QMT94NZ2PZBB8T263E8P?fields=%2Bitems.%2A 
+06:34:47 GET 200 /store/payment-providers?region_id=reg_01MAV2F9Q476W1A3T4317ZMX4N 
+06:35:06 GET 200 /store/agestyles/notifications?limit=1&offset=0 
+06:35:23 GET 200 /store/carts/cart_01MAV2QMT94NZ2PZBB8T263E8P?fields=email%2Ccurrency_code%2C%2Aitems%2C%2Aitems.offer 
+06:35:26 POST 200 /store/payment-collections 
+06:35:29 POST 200 /store/payment-collections/pay_col_01MAV3C46FJJM21BSH29R61MD1/payment-sessions 
+06:35:33 POST 200 /store/carts/cart_01MAV2QMT94NZ2PZBB8T263E8P/complete?fields=id%2Corders.id%2Corders.display_id%2Corders.seller.
+06:35:36 GET 200 /store/sellers?id%5B0%5D=sel_01MAV2FXV05MVWH0FB72HF8PWE&fields=id%2Cname%2Cmetadata&limit=1 
+06:35:39 GET 200 /store/order-groups/og_01MAV3CAC1AY4PJSH3JCSQQANR?fields=id%2Cdisplay_id%2Ccreated_at%2Cseller_count%2Ctotal%2Cor
+06:35:39 POST 200 /store/carts?fields=%2Bitems.%2A 
+06:35:42 POST 200 /store/carts/cart_01MAV3CH1KDV25P216P0PAE9Z0/customer?fields=%2Bitems.%2A 
+12-27 06:33:31.378  5556  5597 E ReactNativeJS: 'Failed to update cart:', { [Error: lab] statusText: '', status: 503 }
+12-27 06:34:17.359  5556  5597 E ReactNativeJS: 'Failed to update cart:', { [Error: lab] statusText: '', status: 503 }
+12-27 06:34:36.951  5556  5597 E ReactNativeJS: 'Failed to add shipping method:', { [Error: lab] statusText: '', status: 503 }
+12-27 06:35:12.791  5556  5597 E ReactNativeJS: 'Failed to complete order:', { [Error: lab] statusText: '', status: 503 }
+
+[salida 0]
