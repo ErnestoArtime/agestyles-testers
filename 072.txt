@@ -1,0 +1,11 @@
+Plaza de la Revolución con mapa Recogida en tienda=0 | Entrega a domicilio=5.2 
+  Todo guardado. [42,367 246x48]
+*! Guardar secciones [584,328 454x126]
+  Guardar secciones [633,362 354x57]
+* ¿Necesitas una categoría en todo el catálogo? Solicítala a la administración. [42,486 996x94]
+  ¿Necesitas una categoría en todo el catálogo? Solicítala a la administración. [105,486 876x94]
+  Secciones (0/20) [42,648 996x61]
+  Sin secciones, tu página agrupa los productos por las categorías del catálogo. [44,735 992x170]
+* Añadir sección [82,942 918x126]
+  Añadir sección [400,976 281x57]
+[salida 0]
