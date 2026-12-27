@@ -1,0 +1,194 @@
+##### admin-moda@lab.example
+-- resumen
+* Notificaciones, 2 sin leer
+* Pedidos, 1
+* Productos, 6
+* Inventario, 19
+* 9 artículos con stock bajo, Quedan 2 unidades o menos por artículo.
+* Movimientos de inventario
+* Equipo y permisos
+  Equipo y permisos
+*+ Resumen * Productos * Inventario * Pedidos * Más -- Productos
+* Notificaciones, 2 sin leer
+*+ Todos, 6
+* Publicados, 5
+* En revisión, 1
+*F Buscar por nombre o SKU
+* Acciones del catálogo
+* Vestido de lino, Publicado
+* Blusa de algodón bordada, Publicado
+* Guayabera clásica, Publicado
+* Pantalón chino, Publicado
+* Nuevo producto
+*+ Productos
+-- Inventario
+* Notificaciones, 2 sin leer
+*+ Todos, 19
+* Sin stock, 3
+* 1–2 uds., 6
+* Más de 2, 10
+* Ver todos los movimientos
+*F Buscar artículo, SKU o almacén
+* Historial de S
+* Registrar baja de una unidad
+* Registrar alta de una unidad
+* Registrar otro movimiento
+* Historial de M
+* Registrar baja de una unidad
+* Registrar alta de una unidad
+* Registrar otro movimiento
+* Historial de L
+* Registrar baja de una unidad
+* Registrar alta de una unidad
+-- Pedidos
+* Notificaciones, 2 sin leer
+* Nuevo pedido manual
+*+ Todos, 1
+* Otros, 1
+* Ver Pedido #1
+*+ Pedidos
+-- Más
+* Notificaciones, 2 sin leer
+* Operación, Ventas, equipo y análisis
+* Equipo y permisos, Invita personas y administra su acceso.
+  Equipo y permisos
+* Análisis, Ventas, más vendidos, stock por agotarse y pedidos por atender.
+* Agotados y avisos, Qué se sigue viendo al agotarse y cuánta gente lo espera.
+* Comisiones, Gestores de venta, ventas registradas, saldo y retiros.
+* Configurar tienda, Perfil, contacto, entrega y moneda
+* Escaparate y catálogo, Diseño, portada, secciones y enlace público
+* Avisos, Notificaciones y preferencias
+* Cuenta, Plan, sesión y modo comprador
+*+ Más
+##### agestylesdevelop+demo-moda-gestor@gmail.com
+-- resumen
+* Pedidos, 1
+* Productos, 6
+* Inventario, 19
+* 9 artículos con stock bajo, Quedan 2 unidades o menos por artículo.
+* Movimientos de inventario
+*+ Resumen * Productos * Inventario * Pedidos * Más -- Productos
+*+ Todos, 6
+* Publicados, 5
+* En revisión, 1
+*F Buscar por nombre o SKU
+* Vestido de lino, Publicado
+* Blusa de algodón bordada, Publicado
+* Guayabera clásica, Publicado
+* Pantalón chino, Publicado
+* Sombrero de yarey, Publicado
+*+ Productos
+-- Inventario
+*+ Todos, 19
+* Sin stock, 3
+* 1–2 uds., 6
+* Más de 2, 10
+* Ver todos los movimientos
+*F Buscar artículo, SKU o almacén
+* Historial de S
+* Historial de M
+* Historial de L
+* Historial de XL
+*+ Inventario
+-- Pedidos
+* Nuevo pedido manual
+*+ Todos, 1
+* Otros, 1
+* Ver Pedido #1
+*+ Pedidos
+-- Más
+* Operación, Ventas, equipo y análisis
+* Análisis, Ventas, más vendidos, stock por agotarse y pedidos por atender.
+* Agotados y avisos, Qué se sigue viendo al agotarse y cuánta gente lo espera.
+* Comisiones, Gestores de venta, ventas registradas, saldo y retiros.
+* Configurar tienda, Perfil, contacto, entrega y moneda
+* Escaparate y catálogo, Diseño, portada, secciones y enlace público
+* Avisos, Notificaciones y preferencias
+* Cuenta, Plan, sesión y modo comprador
+*+ Más
+##### agestylesdevelop+demo-electrohogar-almacen@gmail.com
+-- resumen
+* Inventario, 9
+* 3 artículos con stock bajo, Quedan 2 unidades o menos por artículo.
+* Movimientos de inventario
+*+ Resumen * Inventario * Más -- Inventario
+*+ Todos, 9
+* Sin stock, 2
+* 1–2 uds., 1
+* Más de 2, 6
+* Ver todos los movimientos
+*F Buscar artículo, SKU o almacén
+* Historial de Negro
+* Registrar baja de una unidad
+* Registrar alta de una unidad
+* Registrar otro movimiento
+* Historial de Blanco
+* Registrar baja de una unidad
+* Registrar alta de una unidad
+* Registrar otro movimiento
+* Historial de Default
+* Registrar baja de una unidad
+* Registrar alta de una unidad
+* Registrar otro movimiento
+-- Más
+* Operación, Ventas, equipo y análisis
+* Comisiones, Gestores de venta, ventas registradas, saldo y retiros.
+* Configurar tienda, Perfil, contacto, entrega y moneda
+* Escaparate y catálogo, Diseño, portada, secciones y enlace público
+* Avisos, Notificaciones y preferencias
+* Cuenta, Plan, sesión y modo comprador
+*+ Más
+##### agestylesdevelop+demo-jugueteria-lectura@gmail.com
+-- resumen
+* Notificaciones, 1 sin leer
+  Solo lectura · @demo-jugueteria
+* Pedidos, 1
+* Productos, 6
+* Inventario, 9
+* 1 pedido necesita atención, Revisar pedidos pendientes
+* 4 artículos con stock bajo, Quedan 2 unidades o menos por artículo.
+* Movimientos de inventario
+*+ Resumen * Productos * Inventario * Pedidos * Más -- Productos
+* Notificaciones, 1 sin leer
+*+ Todos, 6
+* Publicados, 6
+*F Buscar por nombre o SKU
+* Bloques de construcción (120 piezas), Publicado
+* Muñeca de trapo artesanal, Publicado
+* Pelota de fútbol talla 5, Publicado
+* Cuadernos escolares (paquete de 5), Publicado
+* Lápices de colores (24 unidades), Publicado
+*+ Productos
+-- Inventario
+* Notificaciones, 1 sin leer
+*+ Todos, 9
+* Sin stock, 2
+* 1–2 uds., 2
+* Más de 2, 5
+* Ver todos los movimientos
+*F Buscar artículo, SKU o almacén
+* Historial de Default
+* Historial de Default
+* Historial de Default
+* Historial de Rayado
+*+ Inventario
+-- Pedidos
+* Notificaciones, 1 sin leer
+*+ Todos, 1
+* Pendientes, 1
+* Ver Pedido #3
+*+ Pedidos
+-- Más
+* Notificaciones, 1 sin leer
+  Solo lectura
+* Operación, Ventas, equipo y análisis
+* Análisis, Ventas, más vendidos, stock por agotarse y pedidos por atender.
+* Agotados y avisos, Qué se sigue viendo al agotarse y cuánta gente lo espera.
+* Comisiones, Gestores de venta, ventas registradas, saldo y retiros.
+* Configurar tienda, Perfil, contacto, entrega y moneda
+* Escaparate y catálogo, Diseño, portada, secciones y enlace público
+* Avisos, Notificaciones y preferencias
+* Cuenta, Plan, sesión y modo comprador
+*+ Más
+
+[salida 0]
