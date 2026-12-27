@@ -1,0 +1,64 @@
+Night mode: no
+ocultos ahora 0 {"plan":{"id":"completo","name":"Completo","description":"Todas las funciones, sin límites. Lo tienen las tiendas sin plan asignado.","price_usd":null},"unrestricted":true,"modules":["delivery","whatsapp_catalog","coupons","referrals","store_design","subdomain","analytics","pos","sales_agents","ai_s
+ofertas belleza en tienda 8
+[
+  'Crema hidratante facial:published',
+  'Perfume floral:published',
+  'Champú de coco:published',
+  'Labial mate de larga duración:published',
+  'Protector solar FPS 50:published'
+]
+cambio rechazado visto por la tienda: {"pending":false,"sale":[{"variant_id":"variant_01MAV2FQCQ9WQ3KDMDDVTHJW7C","price":14,"available":10}],"can_sell":true}
+belleza [
+  'seller_store_suspended | Demo · Belleza Vedado está suspendida y sus productos no se muestran. Contacta con AgeStyles.',
+  'seller_plan_hiding | Se ocultaron algunos productos por tu plan. Al pagar vuelven a verse.',
+  'seller_category_request_resolved | Para «Perfumes», usa la categoría «Belleza y cuidado personal».',
+  'seller_store_approved | Demo · Belleza Vedado ya está aprobada y puede vender en AgeStyles.'
+]
+jug [
+  'seller_plan_payment_decided | No pudimos confirmar tu pago: No llego',
+  'seller_category_request_resolved | «Muñecas raras» no se ha aceptado. Motivo: Ya hay Juguetes',
+  'seller_store_approved | Demo · Juguetería Arcoíris ya está aprobada y puede vender en AgeStyles.'
+]
+moda [
+  'seller_payment_rejected | AgeStyles ha rechazado el comprobante de pago de un pedido. Espera a que el cliente lo corrija.',
+  'seller_payment_proof | Un cliente ha enviado un comprobante de pago para revisar.',
+  'seller_order_placed | Ha entrado un pedido nuevo en Demo · Moda Malecón.',
+  'seller_store_approved | Demo · Moda Malecón ya está aprobada y puede vender en AgeStyles.'
+]
+confirmed||||
+confirmed||||
+confirmed||||
+confirmed||||
+confirmed||||
+confirmed||||
+confirmed||||
+confirmed||||
+confirmed||||
+confirmed||||
+id product_id status internal_note external_note created_by confirmed_by confirmed_at declined_by declined_at declined_reason canceled_by canceled_at requires_action_by requires_action_at requires_action_reason metadata created_at updated_at deleted_at   ¿Quitar la administración a Marta Demo Moda? [63,752 954x896]
+  ¿Quitar la administración a Marta Demo Moda? [117,989 847x138]
+  Dejará de ver y cambiar las secciones de administración. Sus tiendas no cambian. [117,1148 847x116]
+* Quitar administración [117,1317 847x126]
+  Quitar administración [337,1351 407x57]
+* Cancelar [117,1469 847x126]
+  Cancelar [457,1503 167x57]
+* Cerrar [923,803 115x116]
+  agestylesdevelop+demo-moda-malecon@gmail.com [78,955 924x48]
+  Marta Demo Moda ya no administra el marketplace. [78,1030 924x53]
+  ADMINISTRACIÓN DEL MARKETPLACE [89,1245 902x47]
+  No administra el marketplace. [89,1319 902x48]
+* Dar administración [89,1393 457x126]
+  Dar administración [138,1427 357x57]
+admin@lab.example
+  AgeStyles [53,185 286x65]
+  AgeStyles [147,185 192x65]
+* Notificaciones, 14 sin leer [725,160 115x115]
+  14 [790,175 34x39]
+*F Buscar en Negocio [139,311 683x107]
+* Tu tienda [32,459 829x160]
+  Demo · Moda Malecón [171,488 663x54]
+  @demo-moda-malecon [171,547 663x43]
+* Mi dirección web [32,640 829x72]
+  Mi dirección web [137,640 699x45]
+[salida 0]
