@@ -1,0 +1,3 @@
+tel tap "Ver todos los productos"; sleep 4; tel campo 0 "vestido"; adb shell input keyevent 66; sleep 5; bash $T/kb.sh; tel tap "Vestido de lino, "; sleep 4; tel tap "Ver la tienda"; sleep 6; tel baja 1; tel foto a0; tel ui | grep -i "regalar\|Moda\|Destac"
+bash $T/yo.sh yanet@lab.example cortaClave-2026; tel tap "Calzado Yanet"; sleep 6; tel tap Productos 1 || true; tel tap Productos; sleep 3; tel tap "Nuevo producto"; sleep 5; tel baja 1; tel ui | grep "F"; tel campo 0 "Sandalia de prueba"; bash $T/kb.sh; tel campo 1 "Cuero natural con suela de goma"; bash $T/kb.sh; tel ui | grep "F"; tel baja 3; tel ui | tail -22; tel foto a1; tel tap "Sin tallas" || tel tap "Tipo de talla" || true; sleep 2; tel foto a2; tel ui | tail -16
+hoja a.jpg a0.jpg a1.jpg a2.jpg
