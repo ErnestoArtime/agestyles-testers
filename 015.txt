@@ -1,0 +1,33 @@
+*F Calle 13 #51 [42,497 996x126]
+
+ERROR:  duplicate key value violates unique constraint "inventory_item_pkey"
+DETAIL:  Key (id)=(iitem_lab_borrador) already exists.
+1. Compra en dos tiendas a la vez
+2. Pago manual: comprobante, rechazo, reenvío y verificación
+3. Preparar, despachar, entregar y seguimiento
+4. Última unidad: dos compradores a la vez
+5. Cupones
+  ✖ la tienda crea un cupón {"s":400,"d":{"type":"invalid_data","message":"Ya tienes un cupón con ese código."}}
+  ✖ descuenta solo en su tienda {"cup":{"s":400,"d":{"type":"invalid_data","message":"Ese cupón no existe o no es de ninguna tienda de tu carrito."}},"desc":0,"esperado":3.2}
+6. Gestor de venta: código, comisión y retiro
+7. Avísame cuando vuelva
+  ✖ le llega el aviso {"notifications":[{"id":"anotif_01MATZGWJ6ATFAXZ3GBJGSW77R","event_code":"payment_verified","group":"payments","title":"Pago verificado","body":"Demo · Moda Malecón ha verificado tu comprobante de pago.","target":{"params":{"id":"order_01MATZGPAMYPPEBRVX4KC62DNT"},"screen":"order"},"read_at":null,"created_at":"2026-12-27T05:28:08.006Z"},{"id":"anotif_01MATZGPJG10QRVP8X5QEBT1NZ","event_code":"order
+8. Movimientos de inventario
+9. Producto: alta, revisión, edición y retirada
+  ✖ administración lo aprueba 
+  ✖ queda aplicado {"id":"prod_01MATZHGYN7YN7WDJ8AA8V3VJR","title":"Camisa de prueba","variants":[{"id":"variant_01MATZHH1TC4F4496YY4HD6RDD","sku":null},{"id":"variant_01MATZHH1V1BB0DCB7FSTWR663","sku":null}],"attributes":[],"change_request":null}
+10. Tienda solo catálogo y tienda suspendida
+11. Seguir tienda, direcciones y permisos
+12. Poner a la venta un producto nuevo
+  ✖ sale en el catálogo 
+13. Borrador con existencias, como las prendas importadas
+  ✖ 13. Borrador con existencias, como las prendas importadas (se interrumpió) Command failed: docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c insert into inventory_item (id,sku,title,requires_shipping) values ('iitem_lab_borrador','LAB-BORR','Prenda',true); insert into inventory_level (id,inventory_item_id,location_id,stocked_quantity,reserved_quantity,incoming_quantity,raw_stocked_quantity,raw_reserved_quantity,raw_incoming_quantity) values ('ilev_lab','iitem_lab_borrador','sloc_01MATXWXAG1QVGHWHFRD2V68HW',4,0,0,'{"value":"4","precision":20}','{"value":"0","precision":20}','{"value":"0","precision":20}')
+91 bien, 7 mal
+ ✖ la tienda crea un cupón
+ ✖ descuenta solo en su tienda
+ ✖ le llega el aviso
+ ✖ administración lo aprueba
+ ✖ queda aplicado
+ ✖ sale en el catálogo
+ ✖ 13. Borrador con existencias, como las prendas importadas (se interrumpió)
+[salida 0]
