@@ -1,0 +1,21 @@
+  Continuar [448,1143 183x57]
+* ¿Olvidaste tu contraseña? Recupérala [90,1275 900x116]
+  ¿Olvidaste tu contraseña? [308,1305 462x54]
+  Crear mi tienda o consultar mi solicitud [90,1413 900x54]
+  Crear mi tienda o consultar mi solicitud [90,1413 701x54]
+  Los permisos se comprueban en el servidor para cada tienda. [166,1595 824x100]
+08:20:50 GET 200 /negocio/vendor/sellers?limit=50 
+08:20:50 GET 401 /admin-app/admin/users/me {"message":"Unauthorized"}
+08:20:50 POST 200 /auth/customer/emailpass 
+08:20:50 GET 401 /store/customers/me {"message":"Unauthorized"}
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Crea tu tienda [90,318 900x100]
+  Usa tu cuenta de AgeStyles para guardar el borrador y enviarlo a revisión cuando esté listo. [90,460 900x94]
+* Crear cuenta [90,596 900x126]
+  Crear cuenta [419,630 241x57]
+* Ya tengo cuenta [90,764 900x126]
+  Ya tengo cuenta [387,798 304x57]
+  Volver a Negocio [90,932 900x128]
+  Volver a Negocio [90,968 304x54]
+[salida 0]
