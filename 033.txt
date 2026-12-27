@@ -1,0 +1,21 @@
+const c=(await j("/store/carts",{region_id:region})).cart; await j(`/store/carts/${c.id}/line-items`,{offer_id:o.id,quantity:1});
+const u=await j(`/store/carts/${c.id}`,{email:"x@lab.example",shipping_address:{first_name:"A",last_name:"B",address_1:"Calle 1",city:mun,province:"La Habana",country_code:"cu",phone:"51234567",metadata:lat?{location:{lat:Number(lat),lng:Number(lng)}}:{}}}); if(u.message)console.log(u);
+globalThis.cid=c.id;const e=await j(`/store/agestyles/shipping-options?cart_id=${c.id}`); for(const l of Object.values(e.shipping_options??{}))for(const x of l){let q=x.amount;if(x.price_type==="calculated"){const r=await j(`/store/shipping-options/${x.id}/calculate`,{cart_id:c.id,data:x.data??{}});q=r.shipping_option?.amount??JSON.stringify(r).slice(0,300)}console.log(x.name,"|",q,"|",JSON.stringify(x.delivery_unavailable??x.calculated_price??null))}
+--- propio sin precio de distancia (0/0)
+Entrega a domicilio | {"message":"Route not available in the buyer lab"} | null
+Recogida en tienda | 0 | {"id":"pset_01MAV2FGHBB9F6XN1S8K592TP1","is_calculated_price_price_list":false,"is_calculated_price_tax_inclusive":false,"calculated_amount":0,"raw_calculated_amount":{"value":"0","precision":20},"is_original_price_price_list":false,"is_original_price_tax_inclusive":false,"original_amount":0,"raw_original_amount":{"value":"0","precision":20},"currency_code":"usd","calculated_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null},"original_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null}}
+--- sin punto
+Entrega a domicilio | {"message":"Route not available in the buyer lab"} | "no_location"
+Recogida en tienda | 0 | {"id":"pset_01MAV2FGHBB9F6XN1S8K592TP1","is_calculated_price_price_list":false,"is_calculated_price_tax_inclusive":false,"calculated_amount":0,"raw_calculated_amount":{"value":"0","precision":20},"is_original_price_price_list":false,"is_original_price_tax_inclusive":false,"original_amount":0,"raw_original_amount":{"value":"0","precision":20},"currency_code":"usd","calculated_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null},"original_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null}}
+07:01:36 POST 200 /negocio/vendor/agestyles/delivery 
+--- 1+1/km max 6
+Entrega a domicilio | {"message":"Route not available in the buyer lab"} | "too_far"
+Recogida en tienda | 0 | {"id":"pset_01MAV2FGHBB9F6XN1S8K592TP1","is_calculated_price_price_list":false,"is_calculated_price_tax_inclusive":false,"calculated_amount":0,"raw_calculated_amount":{"value":"0","precision":20},"is_original_price_price_list":false,"is_original_price_tax_inclusive":false,"original_amount":0,"raw_original_amount":{"value":"0","precision":20},"currency_code":"usd","calculated_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null},"original_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null}}
+--- lejos
+Entrega a domicilio | {"message":"Route not available in the buyer lab"} | "too_far"
+Recogida en tienda | 0 | {"id":"pset_01MAV2FGHBB9F6XN1S8K592TP1","is_calculated_price_price_list":false,"is_calculated_price_tax_inclusive":false,"calculated_amount":0,"raw_calculated_amount":{"value":"0","precision":20},"is_original_price_price_list":false,"is_original_price_tax_inclusive":false,"original_amount":0,"raw_original_amount":{"value":"0","precision":20},"currency_code":"usd","calculated_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null},"original_price":{"id":"price_01MAV2FGHB0C9CCJQHEX20VNWN","price_list_id":null,"price_list_type":null,"min_quantity":null,"max_quantity":null}}
+*F 1 [658,1233 342x126]
+*F 1 [658,1385 342x126]
+*F 6 [658,1537 342x126]
+{"use_own": true, "currency": "usd", "distance": {"base": 1, "max_km": 6, "per_km": 1}, "municipality_fees": {"Playa": 5, "Plaza de la Revolución": 2.5}}
+[salida 0]
