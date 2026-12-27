@@ -1,0 +1,8 @@
+
+Success
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 803 ms
+[salida 0]
