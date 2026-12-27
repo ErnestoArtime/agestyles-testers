@@ -1,0 +1,58 @@
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"Propietario","email":"agestylesdevelop+demo-electrohogar@gmail.com","password":"Demo-RZqZYJxZE4NU"}
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"role_seller_inventory_management","email":"agestylesdevelop+demo-electrohogar-almacen@gmail.com","password":"Demo-Ga0wtDQ4LKei"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"Propietario","email":"agestylesdevelop+demo-moda-malecon@gmail.com","password":"Demo-YgzWE9ISbSP7"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"role_seller_order_management","email":"agestylesdevelop+demo-moda-gestor@gmail.com","password":"Demo--S34O9bNY--M"}
+DEMO_CREDENTIAL {"store":"Demo · Bodega La Esquina","role":"Propietario","email":"agestylesdevelop+demo-bodega@gmail.com","password":"Demo-rscF7v_sQY6f"}
+DEMO_CREDENTIAL {"store":"Demo · Belleza Vedado","role":"Propietario","email":"agestylesdevelop+demo-belleza@gmail.com","password":"Demo-gjXgDqWUFVuh"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"Propietario","email":"agestylesdevelop+demo-jugueteria@gmail.com","password":"Demo-6rCkp0z131W7"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-Qf-hDv2HBuGh"}
+4cdd1799-d0be-47c7-a64a-cb2e3989ab29.sh
+73aab052-a1e3-4564-8f93-4a8abfa2e4a1.sh
+_github_workflow
+_runner_file_commands
+api.env
+api.log
+b06bac46-5d55-449b-b90f-d037c6993f78.sh
+be318c93-95f3-4d2d-ad35-080aff9eb2c9
+build.log
+cad727e6-36b3-4718-adf6-62b6c3bb2a7b.sh
+cuentas.txt
+eedd1baa-c331-4346-a474-0ce4f04b3c35
+fotos
+g1.log
+g2.log
+g3.log
+lab-api.log
+mando
+media
+migrate.log
+p.json
+puerta.log
+ruta.log
+salida
+seed.log
+/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/tel
+/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/hoja
+/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/entra.sh
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Gestiona tu tienda [90,318 900x79]
+  Entra con tu cuenta de equipo para continuar. [90,423 900x61]
+  Correo del equipo [90,558 900x51]
+*F nombre@tienda.com [90,633 900x137]
+  Contraseña [90,824 900x51]
+*F Tu contraseña [90,899 900x138]
+* Mostrar contraseña [869,899 105x136]
+*! Continuar [90,1104 900x137]
+  Continuar [448,1143 183x57]
+* ¿Olvidaste tu contraseña? Recupérala [90,1275 900x116]
+  ¿Olvidaste tu contraseña? [308,1305 462x54]
+  Crear mi tienda o consultar mi solicitud [90,1413 900x54]
+  Crear mi tienda o consultar mi solicitud [90,1413 701x54]
+  Los permisos se comprueban en el servidor para cada tienda. [166,1595 824x100]
+sel_01MAVK8HD3RQYFDTK9Q55W11PA|Demo · ElectroHogar Habana|demo-electrohogar|open
+sel_01MAVK8PRPZXHZZCN5Z8X8R64J|Demo · Belleza Vedado|demo-belleza|open
+sel_01MAVK8NEDJBEBRDHEJC8T3E9T|Demo · Bodega La Esquina|demo-bodega|open
+sel_01MAVK8QWAKX2BHAKQ4FV66GCX|Demo · Juguetería Arcoíris|demo-jugueteria|open
+sel_01MAVK8K7H6MS22H3G7MA9Q96Y|Demo · Moda Malecón|demo-moda-malecon|open
+[salida 0]
