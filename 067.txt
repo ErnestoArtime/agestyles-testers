@@ -1,0 +1,14 @@
+13 carrito: BODEGA-CAFE-MOLIDO-1 x2 + BODEGA-GALLETAS-1 x1 => Galletas de soda (paquete familiar) x1 reserva 1 DEMO-BODEGA-CAFE-MOLIDO-1 || Café molido de Sierra Maestra x2 reserva 2 DEMO-BODEGA-GALLETAS-1
+14 carrito: BODEGA-GALLETAS-1 x2 + BODEGA-CAFE-MOLIDO-1 x1 => Café molido de Sierra Maestra x1 reserva 1 DEMO-BODEGA-GALLETAS-1 || Galletas de soda (paquete familiar) x2 reserva 2 DEMO-BODEGA-CAFE-MOLIDO-1
+file:///home/runner/work/_temp/_c.mjs:45
+  for (const [o, n] of lineas) { const r = await P(`${L}/store/carts/${c.id}/line-items?fields=%2Bitems.*`, { offer_id: o.id, quantity: n }, h); if (r.s !== 200) return { error: r }; }
+                                                                                                                          ^
+
+TypeError: Cannot read properties of undefined (reading 'id')
+    at compra (file:///home/runner/work/_temp/_c.mjs:45:123)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async prueba (file:///home/runner/work/_temp/_c.mjs:71:35)
+    at async file:///home/runner/work/_temp/_c.mjs:74:95
+
+Node.js v24.18.0
+[salida 1]
