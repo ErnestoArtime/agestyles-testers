@@ -1,0 +1,13 @@
+a | * Información sobre la tasa de cambio | * Ver catálogo | * Ir a pagar | * Catálogo | *+ 1, Carrito | + 1 | * Favoritos | * Cuenta | No hay más unidades disponibles. Tu carrito sigue igual. | 
+* Navigate up | Finalizar compra | Paso 3 de 3: Pago | Entrega | Envío | 3 | Pago | Tu pedido | 1 × Café molido de Sierra Maestra | 1 kg | 15,00 USD | Subtotal | 2,00 USD | Total | 17,00 USD | Método de pago | *+ Acordar el pago con la tienda. No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda | Acordar el pago con la tienda | No se cobra nada ahora. Pagas en efectivo o
+price_01MAV2FEHSN6BSH3KRPD4M73H0|15|usd
+UPDATE 1
+ AgeStyles | ¡Pedido confirmado! | Tu pedido quedó registrado. | Número de pedido | #4 | Díselo a la tienda si le escribes: ella lo ve con el mismo número. | Tiendas · 1 | Demo · Bodega La Esquina | Todavía no has pagado: acuerda el pago con la tienda. Consulta los detalles y el estado en Mis pedidos. | * Abrir constancia en Tienda web | Inicia sesión en el navegador y abre Mis pedidos si se solicita. | * Ver mis pedidos | * Seguir comprando | 
+07:07:21 GET 200 /store/sellers?id%5B0%5D=sel_01MAV2FE6VPXSC81SHJ9ABAZAH&fields=id%2Cname%2Cmetadata&limit=1 
+07:07:22 GET 200 /store/order-groups/og_01MAV56HVJNDTTQ9WSGMPRYZ8E?fields=id%2Cdisplay_id%2Ccreated_at%2Cseller_count%2Ctotal%2Corders.id%2Corders.display_id%2Corders.currency_c 
+07:07:23 POST 200 /store/carts?fields=%2Bitems.%2A 
+07:07:23 POST 200 /store/carts/cart_01MAV56KWK4MSE415097C6WGT5/customer?fields=%2Bitems.%2A 
+4|17
+1|74.1
+2|7
+[salida 0]
