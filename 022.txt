@@ -1,0 +1,37 @@
+  Demo · Belleza Vedado @42,194
+* Cerrar @820,170
+  Cerrar @869,204
+  Plan @47,385
+  Plan de la tienda @47,471
+*+ Mini @47,471
+  Mini @86,508
+  Funciones de esta tienda @47,628
+  Parten del plan; lo que cambies aquí vale solo para esta tienda. @47,713
+  Tarifas de entrega propias @47,793
+  Fijar tus propios precios de entrega por municipio o distancia. Sin esto, la entrega usa las tarifas de AgeSty @47,854
+* Tarifas de entrega propias @910,860
+  Solo catálogo y WhatsApp @47,1030
+  Recibir los pedidos por WhatsApp en lugar del pago en la plataforma. @47,1091
+* Solo catálogo y WhatsApp @910,1073
+  Cupones @47,1219
+  Descuentos con código, fechas, mínimo y usos por comprador. @47,1280
+*+ Cupones @910,1262
+  Invitar negocios @47,1408
+  Enlace de invitación y lista de negocios invitados. @47,1469
+* Invitar negocios @910,1427
+  Diseño de la tienda @47,1548
+  Estructura, color, tarjeta y cabecera de la página pública. @47,1609
+* Diseño de la tienda @910,1591
+  Dirección web propia @47,1737
+  Pedir una dirección propia para la tienda. @47,1798
+* Dirección web propia @910,1756
+  Análisis @47,1878
+  Visitas, clics y productos más vistos. @47,1939
+* Análisis @910,1897
+  Punto de venta @47,2018
+  Ventas presenciales desde la app. @47,2079
+* Punto de venta @910,2037
+  Agentes de venta y comisiones @47,2159
+  Vendedores que venden por la tienda a cambio de una comisión. @47,2220
+* Agentes de venta y comisiones @910,2202
+[salida 0]
