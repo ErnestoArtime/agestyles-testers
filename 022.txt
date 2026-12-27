@@ -1,0 +1,26 @@
+Night mode: no
+* Abrir menú de navegación [53,143 115x116]
+  AgeStyles [168,168 870x65]
+  AgeStyles [262,168 192x65]
+*F Buscar productos [149,324 564x107]
+* Filtros [778,317 260x121]
+  Filtros [885,350 113x54]
+  AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. [136,508 870x90]
+* Ver Mochila escolar [640,675 398x1484]
+*+ Catálogo [8,2181 254x135]
+ + Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+* Cuenta [818,2181 254x135]
+  Cuenta [894,2267 102x43]
+NO ENCONTRADO: Tiendas
+
+04:10:04 GET 401 /admin-app/admin/users/me {"message":"Unauthorized"}
+04:10:14 GET 404 /negocio/vendor/agestyles/pos {"type":"not_found","message":"El punto de venta no está habilitado para esta tienda."}
+04:11:38 GET 401 /negocio/vendor/sellers?limit=50 {"type":"unauthorized","message":"You must be authenticated to access seller information."}
+04:11:39 GET 401 /store/customers/me {"message":"Unauthorized"}
+04:12:49 GET 401 /admin-app/admin/users/me {"message":"Unauthorized"}
+04:12:49 GET 401 /store/customers/me {"message":"Unauthorized"}
+[salida 0]
