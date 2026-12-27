@@ -1,0 +1,29 @@
+05:05:04 POST 200 /admin-app/admin/product-changes/prodch_01MATY6N8JF1H7Q6QQ1QS0T4EE/confirm 
+05:28:29 GET 200 /admin-app/admin/product-changes?limit=50 
+05:28:29 POST 400 /admin-app/admin/product-changes/prodch_01MATZHH5K6TEWHBP4Y35BH0P4/confirm {"type":"invalid_data","message":"Product variant with sku: LAB-S, already exists."}
+--- avisos
+public|agestyles_restock_request|table|agestyles_lab
+public|agestyles_restock_watch|table|agestyles_lab
+rreq_01MATZH4HZ0QBBY5Z0SXEV0PS8|prod_01MATXWXWHPH6E2CNFJED5RZ2M|variant_01MATXWXZ070BDTG71X78J1JHW|cus_01MATZG9B6MJ97P7NRF1H28PBY|||2026-12-27 05:28:16.191+00|2026-12-27 05:28:16.191+00|
+rreq_01MATY68MTSAK29S9JXM5XQX9T|prod_01MATXWXD7DSACV131AEP5NFK3|variant_01MATXWXFVW9FH3Y54C0FDJK1W|cus_01MATY58TDKX2RCCMN15XZEZ6T|2026-12-27 05:05:00.158+00||2026-12-27 05:04:51.354+00|2026-12-27 05:05:00.16+00|
+Vestido de lino|published|S
+Vestido de lino|published|M
+Vestido de lino|published|L
+Vestido de lino|published|XL
+Blusa de algodón bordada|published|S / Blanco
+Blusa de algodón bordada|published|M / Blanco
+Blusa de algodón bordada|published|L / Blanco
+Blusa de algodón bordada|published|S / Azul
+{"level":"http","client_ip":"127.0.0.1","request_id":"5ce28348-7aee-446e-87c9-13008782894d","http_version":"1.1","method":"GET","path":"/store/agestyles/restock-status/prod_01MATXWYH1T9113Q1DJW51WVZX","status":200,"response_size":"64","request_size":0,"duration":15.954,"referrer":"-","user_agent":"okhttp/4.12.0","timestamp":"2026-12-27T05:17:54.416Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"ba039b8f-2215-4fd9-8284-f7514fd2f09f","http_version":"1.1","method":"GET","path":"/store/agestyles/restock-status/prod_01MATXWYH1T9113Q1DJW51WVZX","status":200,"response_size":"64","request_size":0,"duration":3.859,"referrer":"-","user_agent":"okhttp/4.12.0","timestamp":"2026-12-27T05:22:19.577Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"e28fda2c-0a00-4759-a01c-c168e3c1578c","http_version":"1.1","method":"GET","path":"/store/agestyles/restock-status/prod_01MATXWYH1T9113Q1DJW51WVZX","status":200,"response_size":"64","request_size":0,"duration":7.74,"referrer":"-","user_agent":"okhttp/4.12.0","timestamp":"2026-12-27T05:26:12.998Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"4d538ae2-972b-4825-aa50-66d311ef5c76","http_version":"1.1","method":"POST","path":"/admin/agestyles/restock-alerts","status":200,"response_size":"63","request_size":"63","duration":14.577,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T05:28:16.167Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"3aa5eb82-d32b-48cd-9070-45d22f40cc17","http_version":"1.1","method":"POST","path":"/store/agestyles/restock-alerts","status":200,"response_size":"113","request_size":"98","duration":24.911,"referrer":"-","user_agent":"node","timestamp":"2026-12-27T05:28:16.199Z"}
+--- catalogo
+2 [('prod_01MATYPQA1EKNEV505K9RR9KZC', 'Pulóver de laboratorio'), ('prod_01MATYJ90M3125MB0Q8BQK9C9Q', 'Pulóver de laboratorio')]
+prod_01MATYJ90M3125MB0Q8BQK9C9Q|Pulóver de laboratorio|published|2026-12-27 05:11:24.951+00
+prod_01MATYPQA1EKNEV505K9RR9KZC|Pulóver de laboratorio|published|2026-12-27 05:13:50.661+00
+prod_01MATYPQN2MT1TP6NJ26YBYQ6Z|Pulóver de laboratorio|published|2026-12-27 05:13:51.01+00
+prod_01MATZHJ10MFZ0R02RJX2J0ERZ|Pulóver de laboratorio|published|2026-12-27 05:28:29.985+00
+prod_01MATZHJ73NMM33CDCMKQ51DBH|Pulóver de laboratorio|published|2026-12-27 05:28:30.179+00
+[salida 0]
