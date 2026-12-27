@@ -1,0 +1,72 @@
+ERROR:  column "type" does not exist
+LINE 1: select type,data,read_at from agestyles_notification where s...
+               ^
+id|text||not null|
+recipient_type|text||not null|
+recipient_id|text||not null|
+seller_id|text|||
+event_code|text||not null|
+group|text||not null|
+title|text||not null|
+body|text||not null|
+target|jsonb|||
+read_at|timestamp with time zone|||
+dedupe_key|text||not null|
+created_at|timestamp with time zone||not null|now()
+updated_at|timestamp with time zone||not null|now()
+deleted_at|timestamp with time zone|||
+  Pedido #1 [42,194 747x78]
+* Cerrar [820,170 218x126]
+  Cerrar [869,204 118x57]
+  Calzado Yanet · 27 dic 2026 [42,380 996x51]
+  Pedido [42,442 115x51]
+  Pago [276,442 85x51]
+  Entrega [519,442 127x51]
+  Pendiente [68,519 145x43]
+  Por cobrar [302,519 153x43]
+  Sin preparar [545,519 177x43]
+  Artículos [42,622 996x61]
+  Pantalon vaquero azul [82,734 716x54]
+  Única · 1 unidad · 0 entregadas · 1 pendiente [82,798 716x48]
+  25,00 USD [828,764 171x51]
+  Comprador y entrega [42,920 996x61]
+  Leo Diaz [82,1032 918x54]
+  leo@lab.example · 51234567 [82,1096 918x48]
+  Recogida en tienda [82,1214 918x54]
+  Dirección de entrega [82,1339 918x54]
+  Calle 23 #100, Cerro, La Habana [82,1403 918x48]
+  Importes del pedido [42,1526 996x61]
+  Subtotal [82,1660 716x54]
+  25,00 USD [828,1661 171x51]
+  Envío [82,1807 737x54]
+  0,00 USD [849,1808 150x51]
+  Total [82,1954 716x54]
+  25,00 USD [828,1955 171x51]
+  Artículos por preparar [42,2104 996x61]
+  Pantalon vaquero azul [82,2216 918x54]
+  Única · 1 por preparar [82,2280 918x48]
+  Pedido #1 [42,194 747x78]
+* Cerrar [820,170 218x126]
+  Cerrar [869,204 118x57]
+  Dirección de entrega [82,339 918x54]
+  Calle 23 #100, Cerro, La Habana [82,403 918x48]
+  Importes del pedido [42,526 996x61]
+  Subtotal [82,660 716x54]
+  25,00 USD [828,661 171x51]
+  Envío [82,807 737x54]
+  0,00 USD [849,808 150x51]
+  Total [82,954 716x54]
+  25,00 USD [828,955 171x51]
+  Artículos por preparar [42,1104 996x61]
+  Pantalon vaquero azul [82,1216 918x54]
+  Única · 1 por preparar [82,1280 918x48]
+  Ubicación de preparación [81,1389 918x51]
+*+ Calzado Yanet — Almacén [82,1472 918x126]
+  Calzado Yanet — Almacén [192,1509 774x51]
+* Iniciar preparación [82,1625 918x126]
+  Iniciar preparación [364,1659 353x57]
+  Cancelar pedido [42,1837 996x61]
+  Comprueba que no hayas cobrado en efectivo ni por transferencia. La cancelación libera las unidades reservadas [44,1924 992x243]
+* Cancelar pedido [45,2168 990x126]
+  Cancelar pedido [386,2202 307x57]
+[salida 0]
