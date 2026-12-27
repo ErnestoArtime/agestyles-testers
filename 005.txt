@@ -1,0 +1,65 @@
+offer_id|character varying(255)||not null|
+price_id|character varying(255)||not null|
+id|character varying(255)||not null|
+created_at|timestamp with time zone||not null|CURRENT_TIMESTAMP
+updated_at|timestamp with time zone||not null|CURRENT_TIMESTAMP
+deleted_at|timestamp with time zone|||
+Aceite de girasol 1 L|published|Demo · Bodega La Esquina|t|t|0|Default
+Altavoz portátil resistente al agua|published|Demo · ElectroHogar Habana|t|t|7|Default
+Auriculares inalámbricos Bluetooth|published|Demo · ElectroHogar Habana|t|t|2|Blanco
+Auriculares inalámbricos Bluetooth|published|Demo · ElectroHogar Habana|t|t|12|Negro
+Batidora de vaso 1,5 L|published|Demo · ElectroHogar Habana|t|t|3|Default
+Bloques de construcción (120 piezas)|published|Demo · Juguetería Arcoíris|t|t|5|Default
+Blusa de algodón bordada|published|Demo · Moda Malecón|t|t|2|S / Azul
+Blusa de algodón bordada|published|Demo · Moda Malecón|t|t|3|L / Azul
+Blusa de algodón bordada|published|Demo · Moda Malecón|t|t|4|S / Blanco
+Blusa de algodón bordada|published|Demo · Moda Malecón|t|t|6|M / Blanco
+Blusa de algodón bordada|published|Demo · Moda Malecón|t|t|1|L / Blanco
+Blusa de algodón bordada|published|Demo · Moda Malecón|t|t|0|M / Azul
+Café molido de Sierra Maestra|published|Demo · Bodega La Esquina|t|t|30|250 g
+Café molido de Sierra Maestra|published|Demo · Bodega La Esquina|t|t|12|500 g
+Café molido de Sierra Maestra|published|Demo · Bodega La Esquina|t|t|2|1 kg
+Cargador rápido USB-C 33 W|published|Demo · ElectroHogar Habana|t|t|40|Default
+Champú de coco|published|Demo · Belleza Vedado|t|t|18|Default
+Crema hidratante facial|published|Demo · Belleza Vedado|t|t|10|Default
+Cuadernos escolares (paquete de 5)|published|Demo · Juguetería Arcoíris|t|t|25|Rayado
+Cuadernos escolares (paquete de 5)|published|Demo · Juguetería Arcoíris|t|t|1|Cuadriculado
+Funda antigolpes para móvil|published|Demo · ElectroHogar Habana|t|t|4|iPhone 13
+Funda antigolpes para móvil|published|Demo · ElectroHogar Habana|t|t|0|Redmi Note 13
+Funda antigolpes para móvil|published|Demo · ElectroHogar Habana|t|t|15|Samsung A15
+Galletas de soda (paquete familiar)|published|Demo · Bodega La Esquina|t|t|50|Default
+Guayabera clásica|published|Demo · Moda Malecón|t|t|4|M
+Guayabera clásica|published|Demo · Moda Malecón|t|t|2|S
+Guayabera clásica|published|Demo · Moda Malecón|t|t|4|L
+Guayabera clásica|published|Demo · Moda Malecón|t|t|1|XL
+Labial mate de larga duración|published|Demo · Belleza Vedado|t|t|3|Coral
+Labial mate de larga duración|published|Demo · Belleza Vedado|t|t|0|Nude
+Labial mate de larga duración|published|Demo · Belleza Vedado|t|t|6|Rojo
+Lápices de colores (24 unidades)|published|Demo · Juguetería Arcoíris|t|t|14|Default
+Miel de abeja natural|published|Demo · Bodega La Esquina|t|t|1|Default
+Mochila escolar|published|Demo · Juguetería Arcoíris|t|t|0|Verde
+Mochila escolar|published|Demo · Juguetería Arcoíris|t|t|3|Azul
+Mochila escolar|published|Demo · Juguetería Arcoíris|t|t|2|Rosa
+Muñeca de trapo artesanal|published|Demo · Juguetería Arcoíris|t|t|0|Default
+Olla arrocera eléctrica|published|Demo · ElectroHogar Habana|t|t|0|Default
+Pantalón chino|published|Demo · Moda Malecón|t|t|2|XL
+Pantalón chino|published|Demo · Moda Malecón|t|t|5|L
+Pantalón chino|published|Demo · Moda Malecón|t|t|3|M
+Pantalón chino|published|Demo · Moda Malecón|t|t|0|S
+Pelota de fútbol talla 5|published|Demo · Juguetería Arcoíris|t|t|11|Default
+Perfume floral|published|Demo · Belleza Vedado|t|t|4|50 ml
+Perfume floral|published|Demo · Belleza Vedado|t|t|2|100 ml
+Protector solar FPS 50|published|Demo · Belleza Vedado|t|t|2|Default
+Ron añejo 7 años|published|Demo · Bodega La Esquina|t|t|8|Default
+Sombrero de yarey|published|Demo · Moda Malecón|t|t|9|Default
+Vestido de lino|published|Demo · Moda Malecón|t|t|3|S
+Vestido de lino|published|Demo · Moda Malecón|t|t|5|M
+Vestido de lino|published|Demo · Moda Malecón|t|t|2|L
+Vestido de lino|published|Demo · Moda Malecón|t|t|0|XL
+* Abrir menú de navegación | AgeStyles | *F Buscar productos | * Filtros, 2 activos | Filtros | 2 | Categorías | *+ Todos los productos | * Alimentos y bebidas | * Audio | Descubre algo especial | 1 producto | * Ordenar por: Recomendados | Recomendados | * Blusa de algodón bordada, 18,00 USD | * Guardar Blusa de algodón bordada en favoritos | Blusa de algodón bordada | Demo · Moda Malecón | 18,00 USD | * Agregar Blusa de algodón bordada al carrito | Agregar | * Compartir Blusa de algodón bordada | *+ Catálogo | * Carrito | * Favoritos | * Cuenta | 
+* Blusa de algodón bordada, 18,00 USD [38,905 485x680]
+  18,00 USD [56,1530 449x54]
+* Cerrar | Blusa de algodón bordada | * Guardar Blusa de algodón bordada en favoritos | * Compartir Blusa de algodón bordada | 18,00 USD | Blusa ligera con bordado artesanal. Producto de demostración. | Color · Elige una opción | Color | * Blanco | * Azul | Talla · Elige una opción | Talla | * S | * M | * L | * Ver ficha completa | *! Reducir cantidad | 1 | * Aumentar cantidad | * Elige color y talla | 
+* Cerrar | Blusa de algodón bordada | * Guardar Blusa de algodón bordada en favoritos | * Compartir Blusa de algodón bordada | 18,00 USD | Blusa ligera con bordado artesanal. Producto de demostración. | Color · Elige una opción | Color | * Blanco | * Azul | Talla · Elige una opción | Talla | * S | * M | * L | * Ver ficha completa | *! Reducir cantidad | 1 | * Aumentar cantidad | * Elige color y talla | 
+* Cerrar | Blusa de algodón bordada | * Guardar Blusa de algodón bordada en favoritos | * Compartir Blusa de algodón bordada | 18,00 USD | Blusa ligera con bordado artesanal. Producto de demostración. | Color · Elige una opción | Color | * Blanco | * Azul | Talla · Elige una opción | Talla | * S | * M | * L | * Ver ficha completa | *! Reducir cantidad | 1 | * Aumentar cantidad | * Elige color y talla | 
+[salida 0]
