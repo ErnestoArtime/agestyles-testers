@@ -1,0 +1,12 @@
+sellers   Demo · Moda Malecón {'address': {'area': 'Plaza de la Revolución', 'city': 'La Habana', 'line': 'Calle 23', 'reference': None}, 'location': {'lat': 23.131099, 'lng': -82.394448}, 'location_public': True}
+directorio Plaza de la Revolución {'lat': 23.131099, 'lng': -82.394448}
+{"type":"invalid_data","message":"seller_id or handle is required."}
+12:  const sellerId = req.query.seller_id;
+13:  const handle = req.query.handle;
+--- el equipo la sigue viendo
+*F +53 5 123 4567 [82,979 918x126]
+*F +53 5 123 4567 [82,1361 918x126]
+*F tienda@ejemplo.com [82,1691 918x126]
+*F Calle 23 [82,2084 918x126]
+*F La Habana [556,2308 444x92]
+[salida 0]
