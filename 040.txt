@@ -1,0 +1,39 @@
+Adela (Administración de tienda) crea: 201 proposed
+precio 200 
+en revisión: [ 'prodch_01MAVP8YNVR59VAJC2CRKN55TJ', 'new_product', 'confirmed' ]
+aprobar 400 Cannot confirm product change 'prodch_01MAVP8YNVR59VAJC2CRKN55TJ' with status 'confirmed'. Only pending change
+rechazar 400 Product change 'prodch_01MAVP8YNVR59VAJC2CRKN55TJ' has status 'confirmed', expected 'pending'.
+ruta de Mercur 400 Cannot confirm product change 'prodch_01MAVP8YNVR59VAJC2CRKN55TJ' with status 'confirmed'. Only pending change
+sigue: proposed a la venta: 0
+Adela publica 403 Solo el titular puede publicar borradores exclusivos de su tienda. | la dueña publica por API 403 Solo el titular puede publicar borradores exclusivos de su tienda. proposed
+* Cerrar @0,0
+  Cinto de Adela @42,1666
+* Cerrar @923,1648
+  Demo · Moda Malecón · Producto nuevo · 27 dic 2026 @42,1764
+  No se pudo guardar la decisión. @42,1854
+  Otro cambio @42,1979
+  PRODUCT_ADD @42,2049
+* Rechazar @42,2180
+  Rechazar @194,2214
+* Aprobar @556,2180
+  AgeStyles @42,147
+  Elige una tienda @90,318
+  Tu acceso y tus tareas dependen de la tienda seleccionada. @90,423
+* Demo · Moda Malecón, @demo-moda-malecon @90,588
+  Demo · Moda Malecón @279,629
+  @demo-moda-malecon @279,696
+* Cerrar @0,0
+  Cinto de Adela @42,1365
+* Cerrar @923,1347
+  Pendiente de revisión @68,1476
+  Sin fotos. @42,1574
+* Editar producto @42,1651
+  Editar producto @429,1685
+  Información @42,1857
+  Cuero @42,1939
+  Variantes @42,2076
+  Única @42,2175
+  12,00 USD @851,2175
+  Sin SKU @42,2229
+  Quedan 4 @889,2229
+[salida 0]
