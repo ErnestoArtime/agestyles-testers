@@ -1,0 +1,20 @@
+* Cerrar el mensaje @0,0
+  Esa fecha ya pasó @63,757
+  Con fin el 1 dic 2025, el plan de Demo · Belleza Vedado vencerá al guardarlo y sus productos de más se ocultar @117,1084
+* Guardar vencido @117,1311
+  Guardar vencido @385,1345
+* Corregir la fecha @117,1463
+  Corregir la fecha @383,1497
+200  200 
+vigente hasta HOY 2026-12-27 200 
+  vencido? true Gratis 2026-12-27T00:00:00.000Z ocultos 0 a la venta 5
+2026-11-10 vencido true mes 2 ocultos 2 a la venta 3 Crema hidratante facial|draft / Champú de coco|published / Protector solar FPS 50|published / Labial mate de larga duración|published / Perfume floral|draft
+2026-10-01 vencido true mes 3 ocultos 4 a la venta 1 Crema hidratante facial|draft / Champú de coco|draft / Labial mate de larga duración|draft / Protector solar FPS 50|published / Perfume floral|draft
+la tienda intenta republicar el oculto: 400 Revisa los datos de la ficha. 200  published
+pago: dos admin aprueban a la vez
+200  {"id":"ppay_my5sdeyso0o8bg","note":"","rate":null,"amount":10,"period":"monthly","reason":null,"status":"pending","plan_id":"pro","currency":"usd","reference":"ZELLE1","created_at":"2026-12-27T11:49:55.588Z","decided_at":null}
+[ '200 ', '200 ' ]
+queda: pago approved null plan hasta 2027-01-27T11:49:55.619Z vencido false ocultos 4
+borrar plan en uso / cero productos: 400 El precio no es válido.
+400 La fecha de fin no es una fecha válida.
+[salida 0]
