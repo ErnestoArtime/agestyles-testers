@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /admin/agestyles/restock-alerts</pre>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /admin/agestyles/restock-alerts</pre>
+</body>
+</html>
+
+* (sin nombre) | * Volver a la ayuda | Envío y recogida | * Cerrar ayuda | En el carrito, pulsa «Ir a pagar» e indica tu dirección. En el paso de envío verás las opciones y el coste de | Si prefieres recoger la compra, elige la recogida cuando la tienda la ofrezca. | * Abrir mi carrito | 
+* (sin nombre) [0,0 1080x2400]
+* Volver a la ayuda [32,1605 115x116]
+* Cerrar ayuda [933,1605 116x116]
+* Abrir mi carrito [47,2154 986x136]
+* (sin nombre) | * Volver a la ayuda | Mis pedidos | * Cerrar ayuda | Abre el pedido para consultar su estado y la entrega de cada tienda. | * Ver mis pedidos | 
+NO ENCONTRADO: Abrir menú
+NO ENCONTRADO: Ayuda de compra
+NO ENCONTRADO: Buscar en todas
+* (sin nombre) | * Volver a la ayuda | Mis pedidos | * Cerrar ayuda | Abre el pedido para consultar su estado y la entrega de cada tienda. | * Ver mis pedidos | 
+SIN CAMPO 0 0
+* (sin nombre) [0,0 1080x2400]
+* Volver a la ayuda [32,1810 115x115]
+* Cerrar ayuda [933,1810 116x115]
+* Ver mis pedidos [47,2154 986x136]
+[salida 0]
