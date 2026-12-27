@@ -1,0 +1,17 @@
+idx 2
+23:* Guardar [814,1617 186x116]
+24:  Guardar [840,1649 133x51]
+07:10:10 POST 400 /negocio/vendor/agestyles/commission-rules {"type":"invalid_data","message":"La comisión debe ser mayor que cero."}
+*F Código para ventas online (p. ej. ANA2026) [81,642 918x126]
+*F Ej.: 5 [82,1259 664x126]
+*F Busca el producto por nombre [81,1537 918x126]
+*F Importe en USD [81,1831 918x126]
+*F Umbral acumulable (opcional): cada cuántas unidades [81,1978 918x126]
+commission_rule
+commission_rate
+commission_rate_value
+commission_line
+agestyles_commission_rule
+agestyles_commission_entry
+agestyles_commission_withdrawal
+[salida 0]
