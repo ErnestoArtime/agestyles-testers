@@ -1,0 +1,49 @@
+* Cerrar @0,0
+  Nuevo tipo de talla @42,1580
+* Cerrar @923,1562
+  Nombre @42,1678
+*F Por ejemplo: Talla de anillo @42,1744
+  Tallas, separadas por comas y en orden @42,1913
+*F 6, 7, 8, 9 @42,1979
+* Crear tipo de talla @42,2180
+  Crear tipo de talla @372,2214
+* Cerrar @0,0
+  Nuevo tipo de talla @42,1580
+* Cerrar @923,1562
+  Nombre @42,1678
+*F Talla Lab @42,1744
+  Tallas, separadas por comas y en orden @42,1913
+*F S, M, s, M, L @42,1979
+* Crear tipo de talla @42,2180
+  Crear tipo de talla @372,2214
+  Administración de AgeStyles @205,141
+* Codificadores. Secciones de Administración @158,184
+  Codificadores @158,201
+* Notificaciones, 20 sin leer @949,157
+  Codificador @42,345
+* Categorías @42,345
+  Categorías @81,382
+*+ Tallas @321,345
+ + Tallas @360,382
+* Marcas @521,345
+  Marcas @560,382
+* Familias @743,345
+  Familias @782,382
+  «Talla Lab» creado. @42,502
+  Las tiendas eligen las tallas de estas listas al dar de alta un producto. Cada talla elegida es una variante. @42,587
+* Nuevo tipo de talla @42,715
+  Nuevo tipo de talla @160,749
+* Añadir los tipos habituales: Talla de calzado, Talla de pullover, Talla de camiseta, Talla de shorts, Talla de @42,867
+  Añadir 5 tipos habituales @91,901
+  Tipos de talla (1) @42,1030
+* Talla Lab, S · M · L @45,1118
+  Talla Lab @82,1142
+  S · M · L @82,1206
+Traceback (most recent call last):
+  File "/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/hoja", line 5, in <module>
+    I = [Image.open(f) for f in sys.argv[2:]]
+         ~~~~~~~~~~^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'c1.jpg'
+[salida 1]
