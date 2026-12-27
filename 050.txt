@@ -1,0 +1,5 @@
+pedido 26 54
+200 {"settlement":{"fixed_cup":15555,"currency":"cup","usd":54,"rate":970,"rounding":5,"amount":53385,"basis":"platform","locked_at":"2026-12-27T12:12:44.423Z","valid_until":"2026-12-28T12:12:44.423Z"}}
+seguir 200
+
+[salida 0]
