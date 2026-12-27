@@ -1,0 +1,17 @@
+07:04:34 GET 200 /negocio/vendor/agestyles/cup-prices 
+07:05:06 POST 200 /negocio/vendor/agestyles/cup-prices 
+07:05:50 POST 200 /negocio/vendor/agestyles/currency 
+* Protector solar FPS 50, 16,00 USD [38,275 485x367]
+  16,00 USD [56,478 449x54]
+  ≈ 15.520 CUP [56,548 449x43]
+* Labial mate de larga duración, 9,00 USD [557,275 485x367]
+  9,00 USD [575,528 449x54]
+  ≈ 8.730 CUP [575,598 449x43]
+* Champú de coco, 7,00 USD [38,833 485x680]
+  7,00 USD [56,1399 449x54]
+  ≈ 6.790 CUP [56,1469 449x43]
+* Perfume floral, 30,00 USD [557,833 485x679]
+  30,00 USD [575,1399 449x54]
+  ≈ 29.100 CUP [575,1469 449x43]
+* Crema hidratante facial, 14,00 USD [38,1703 485x456]
+[salida 0]
