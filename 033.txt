@@ -1,0 +1,10 @@
+* Navigate up [0,128 147x147]
+  Detalles del producto [189,166 504x71]
+  Blusa de algodón bordada a mano con encaje de bolillos, manga tres cuartos y cuello redondo para ocasiones esp [42,1244 734x370]
+*F blusa [149,324 496x107]
+Pedido entregado|Tu pedido de Demo · Moda Malecón se ha entregado.
+Pedido recibido|Hemos recibido tu pedido. Te avisaremos de cada novedad.
+Pedido nuevo|Ha entrado un pedido nuevo en Demo · Moda Malecón.
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+[salida 0]
