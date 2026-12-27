@@ -1,0 +1,109 @@
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"Propietario","email":"agestylesdevelop+demo-electrohogar@gmail.com","password":"Demo--BbV2jGHF-tQ"}
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"role_seller_inventory_management","email":"agestylesdevelop+demo-electrohogar-almacen@gmail.com","password":"Demo-fdT3FhE899WS"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"Propietario","email":"agestylesdevelop+demo-moda-malecon@gmail.com","password":"Demo-5ZHX3recSIKc"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"role_seller_order_management","email":"agestylesdevelop+demo-moda-gestor@gmail.com","password":"Demo-dX1jv56jR-l5"}
+DEMO_CREDENTIAL {"store":"Demo · Bodega La Esquina","role":"Propietario","email":"agestylesdevelop+demo-bodega@gmail.com","password":"Demo-Az2yMK14tdjx"}
+DEMO_CREDENTIAL {"store":"Demo · Belleza Vedado","role":"Propietario","email":"agestylesdevelop+demo-belleza@gmail.com","password":"Demo-ipjOGML5Ftnb"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"Propietario","email":"agestylesdevelop+demo-jugueteria@gmail.com","password":"Demo-fCq-mMIvRfOO"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-Hw42xvBRF6rK"}
+#!/usr/bin/env bash
+# entra.sh <tienda>: inicia sesión en Negocio con la cuenta ficticia de esa tienda
+P=$(grep "demo-$1@" "$T/cuentas.txt" | grep -oE '"password":"[^"]+' | cut -d'"' -f4)
+adb shell pm clear com.eavlabs.agestyles.businesslab >/dev/null
+tel abre negocio; tel campo 0 "agestylesdevelop+demo-$1@gmail.com"; tel campo 1 "$P"; tel tap Continuar; sleep 7
+#!/usr/bin/env python3
+"""tel ui | tap TEXTO [n] | xy X Y | foto NOMBRE | escribe TEXTO | borra N | baja [n] | sube [n] | atras | abre tienda|negocio | cierra tienda|negocio | espera TEXTO [s] | campo N TEXTO | fallos"""
+import subprocess as S, sys, re, time, xml.etree.ElementTree as E, io
+from PIL import Image
+P={"tienda":"com.eavlabs.agestyles.buyerlab","negocio":"com.eavlabs.agestyles.businesslab"}
+def sh(*a,b=False):
+    r=S.run(["adb",*a],capture_output=True); return r.stdout if b else r.stdout.decode("utf8","replace")
+def nodos():
+    for _ in range(4):
+        x=sh("exec-out","uiautomator","dump","/dev/tty"); i=x.find("<?xml"); j=x.rfind("</hierarchy>")
+        if i>=0 and j>0: break
+        time.sleep(1)
+    else: return []
+    out=[]
+    for n in E.fromstring(x[i:j+12]).iter("node"):
+        if n.get("package") in("com.android.systemui",): continue
+        x1,y1,x2,y2=map(int,re.findall(r"-?\d+",n.get("bounds"))); t=(n.get("text") or n.get("content-desc") or n.get("hint") or "").replace("\n"," / ")
+        out.append(dict(t=t,d=n.get("content-desc") or "",c=n.get("clickable")=="true",e=n.get("enabled")=="true",f="EditText" in n.get("class"),b=(x1,y1,x2,y2),s=n.get("selected")=="true" or n.get("checked")=="true"))
+    return out
+def busca(t):
+    N=[n for n in nodos() if n["b"][2]>n["b"][0] and n["b"][3]>n["b"][1]]; q=t.casefold()
+    for f in (lambda n:q in(n["t"].casefold(),n["d"].casefold()),lambda n:n["t"].casefold().startswith(q) or n["d"].casefold().startswith(q),lambda n:q in n["t"].casefold() or q in n["d"].casefold()):
+        m=[n for n in N if f(n)]
+        if m: return m
+    return []
+def toca(n): x1,y1,x2,y2=n["b"]; sh("shell","input","tap",str((x1+x2)//2),str((y1+y2)//2))
+def escribe(t): sh("shell","input text '"+t.replace(" ","%s").replace("'","")+"'")
+a=sys.argv[1]; r=sys.argv[2:]
+if a=="ui":
+    vistos=set()
+    for n in nodos():
+        k=(n["t"],n["b"])
+        if (n["t"] or n["f"] or n["c"]) and k not in vistos and n["b"][3]>n["b"][1]:
+            vistos.add(k); x1,y1,x2,y2=n["b"]; print(("*" if n["c"] else " ")+("F" if n["f"] else "")+("" if n["e"] else "!")+("+" if n["s"] else ""),n["t"][:110] or "(sin nombre)",f"[{x1},{y1} {x2-x1}x{y2-y1}]")
+elif a=="tap":
+    m=busca(r[0]); i=int(r[1]) if len(r)>1 else 0
+    if len(m)<=i: print("NO ENCONTRADO:",r[0]); sys.exit(1)
+    toca(m[i]); time.sleep(1.5)
+elif a=="xy": sh("shell","input","tap",*r); time.sleep(1.2)
+elif a=="foto":
+    im=Image.open(io.BytesIO(sh("exec-out","screencap","-p",b=True))).convert("RGB"); im.resize((540,im.height*540//im.width),Image.LANCZOS).save(r[0]+".jpg",quality=82)
+elif a=="escribe": escribe(r[0])
+elif a=="campo":
+    f=[n for n in nodos() if n["f"]]
+    if len(f)<=int(r[0]): print("SIN CAMPO",r[0],len(f)); sys.exit(1)
+    toca(f[int(r[0])]); time.sleep(.8); sh("shell","input","keyevent","123"); escribe(r[1]); time.sleep(.5)
+elif a=="borra": [sh("shell","input","keyevent","67") for _ in range(int(r[0]))]
+elif a in("baja","sube"):
+    for _ in range(int(r[0]) if r else 1):
+        y=("1700","700") if a=="baja" else ("700","1700"); sh("shell","input","swipe","540",y[0],"540",y[1],"500"); time.sleep(.8)
+elif a=="atras": sh("shell","input","keyevent","4"); time.sleep(1.2)
+elif a=="abre": sh("shell","monkey","-p",P[r[0]],"-c","android.intent.category.LAUNCHER","1"); time.sleep(8)
+elif a=="cierra": sh("shell","am","force-stop",P[r[0]])
+elif a=="espera":
+    for _ in range(int(r[1]) if len(r)>1 else 20):
+        if busca(r[0]): break
+        time.sleep(1)
+    else: print("NO APARECE:",r[0]); sys.exit(1)
+elif a=="fallos": print(sh("logcat","-d","-s","AndroidRuntime:E","ReactNativeJS:E","ReactNativeJS:W")[-3000:]); sh("logcat","-c")
+* Abrir menú de navegación [11,143 126x126]
+  Resumen [158,171 755x71]
+* Notificaciones, 1 sin leer [949,149 115x115]
+  1 [1027,164 17x39]
+  Demo · Belleza Vedado [94,380 891x92]
+  Propietario · @demo-belleza [94,485 891x47]
+* Pedidos, 0 [58,585 321x241]
+  Pedidos [181,627 128x47]
+  0 [198,689 41x95]
+* Productos, 5 [379,585 322x241]
+  Productos [486,627 160x47]
+  5 [519,689 41x95]
+* Inventario, 8 [701,585 321x241]
+  Inventario [810,627 155x47]
+  8 [841,689 41x95]
+  Por atender [42,864 996x61]
+* 3 artículos con stock bajo, Quedan 2 unidades o menos por artículo. [45,952 990x200]
+  3 artículos con stock bajo [216,996 702x54]
+  Quedan 2 unidades o menos por artículo. [216,1060 702x48]
+  Accesos rápidos [42,1190 996x61]
+* Análisis de ventas [45,1278 990x152]
+  Análisis de ventas [171,1327 748x54]
+* Movimientos de inventario [45,1430 990x152]
+  Movimientos de inventario [171,1479 748x54]
+* Equipo y permisos [45,1582 990x152]
+  Equipo y permisos [171,1631 748x54]
+*+ Resumen [0,2188 216x136]
+  Resumen [51,2274 113x37]
+* Productos [216,2188 216x136]
+  Productos [262,2274 124x37]
+* Inventario [432,2188 216x136]
+  Inventario [479,2274 121x37]
+* Pedidos [648,2188 216x136]
+  Pedidos [707,2274 97x37]
+* Más [864,2188 216x136]
+  Más [945,2274 53x37]
+[salida 0]
