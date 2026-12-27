@@ -1,0 +1,48 @@
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  Invitación enviada por correo. Aparecerá en el equipo cuando la acepte. @152,362
+  Miembros · 4 @42,520
+* Invitar @801,498
+  Invitar @895,530
+  Invitaciones sin aceptar · 2 @42,645
+  nuevo1@lab.example · Gestor de pedidos @42,726
+  colado-244pau4y85e@lab.example · Administración @42,866
+*F Nombre, correo o rol @152,1041
+*! MD, Marta Demo Moda, agestylesdevelop+demo-moda-malecon@gmail.com, Propietario @84,1243
+  Marta Demo Moda @215,1243
+  MD @104,1332
+  agestylesdevelop+demo-moda-malecon@gmail.com @215,1307
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  No se pudo invitar a la persona. @165,394
+* Recargar datos @87,478
+  Recargar datos @395,512
+  Miembros · 4 @42,702
+* Cerrar @804,680
+  Cerrar @898,712
+  Equipo @158,171
+* Notificaciones, 27 sin leer @949,149
+  Miembros · 4 @42,350
+* Cerrar @804,328
+  Cerrar @898,360
+  Invitar a la tienda @42,475
+  Correo electrónico @87,620
+*F nuevo1@lab.example @87,688
+  Permisos iniciales @87,864
+* Gestor de inventario @87,946
+  Gestor de inventario @197,983
+*+ Gestor de pedidos @87,1093
+member_invite
+invite
+invite_rbac_role
+ERROR:  column "token" does not exist
+LINE 1: select email,token,role_id,expires_at,accepted from member_i...
+                     ^
+Traceback (most recent call last):
+  File "/home/runner/work/agestyles-testers/agestyles-testers/agestyles/lab/hoja", line 5, in <module>
+    I = [Image.open(f) for f in sys.argv[2:]]
+         ~~~~~~~~~~^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'e2.jpg'
+[salida 1]
