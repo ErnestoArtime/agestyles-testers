@@ -1,0 +1,16 @@
+* Navigate up | Finalizar compra | Paso 3 de 3: Pago | Entrega | Envío | 3 | Pago | Tu pedido | 1 × Sombrero de yarey | 13,50 USD | * Ver los 3 productos | Subtotal | 86,00 USD | Descuento | -7,90 USD | 3,00 USD | Total | 81,10 USD | Método de pago | *+ Acordar el pago con la tienda. No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda | Acordar el pago con la tienda | No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda te confirme. | Código de gestor (opcional) | *F Por ejemplo, ANA24 | *! Aplicar | La venta quedará a nombre del gestor de la tienda que te atendió. | * Atrás | * Realizar pedido | 
+*+ Acordar el pago con la tienda. No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda  [42,1458 996x250]
+  Acordar el pago con la tienda [182,1503 760x57]
+  No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda te confirme. [182,1567 760x96]
+  Código de gestor (opcional) [86,1804 908x57]
+*F ZZZ9 [87,1892 648x119]
+* Aplicar [760,1888 233x126]
+  Aplicar [809,1922 134x57]
+  La venta quedará a nombre del gestor de la tienda que te atendió. [86,2040 908x88]
+* Atrás [53,2180 471x126]
+  Atrás [238,2214 101x57]
+* Realizar pedido [556,2180 472x126]
+  Realizar pedido [644,2214 294x57]
+ de pago | *+ Acordar el pago con la tienda. No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda | Acordar el pago con la tienda | No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda te confirme. | Código de gestor (opcional) | *F ZZZ9 | * Aplicar | No encontramos ese código. Revísalo con quien te atendió. | * Atrás | * Realizar pedido | 
+* Abrir menú de navegación | Carrito | 4 artículos | * Ver Sombrero de yarey | Sombrero de yarey | 15,00 USD | Cantidad de Sombrero de yarey | *! Reducir cantidad de sombrero de yarey | 1 | * Aumentar cantidad de sombrero de yarey | * Quitar Sombrero de yarey del carrito | * Ver Champú de coco | Champú de coco | 7,00 USD | Cantidad de Champú de coco | *! Reducir cantidad de champú de coco | * Aumentar cantidad de champú de coco | * Quitar Champú de coco del carrito | * Ver Vestido de lino | Vestido de lino | 64,00 USD | M · 32,00 USD c/u | Cupón MODA10 | * Quitar | Subtotal | 86,00 USD | Descuento | -7,90 USD | Envío | 3,00 USD | Total | 81,10 USD | ≈ 78.667 CUP · referencia | * Información sobre la tasa de cambio | * Ver catálogo | * Ir a pagar | * Catálogo | *+ 3, Carrito | + 3 | * Favoritos | * Cuenta | 
+[salida 0]
