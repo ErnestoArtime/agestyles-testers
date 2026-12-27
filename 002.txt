@@ -1,0 +1,107 @@
+
+1. Compra en dos tiendas a la vez
+  ✔ la compra termina
+  ✔ cada pedido lleva número y tienda
+  ✔ el total es productos + envíos
+  ✔ reserva las unidades sin descontarlas aún
+  ✔ cada tienda ve su pedido
+  ✔ ninguna ve el de la otra
+  ✔ subtotal − envío = productos
+  ✔ otro comprador no ve el grupo
+
+2. Pago manual: comprobante, rechazo, reenvío y verificación
+  ✔ sin comprobante la tienda no ve ninguno
+  ✔ un importe mayor se rechaza
+  ✔ se envía el comprobante
+  ✔ no se puede enviar otro a la vez
+  ✔ la tienda ve «en revisión»
+  ✔ la otra tienda no lo ve
+  ✔ administración lo rechaza con motivo
+  ✔ la tienda ve «rechazado»
+  ✔ el comprador puede reenviarlo
+  ✔ administración lo verifica
+  ✔ la tienda ve «cobrado»
+
+3. Preparar, despachar, entregar y seguimiento
+  ✔ solo lectura no puede preparar
+  ✔ las cuatro etapas avanzan
+  ✔ al preparar se descuenta y se libera la reserva
+  ✔ el comprador ve la entrega
+  ✔ nadie más ve el seguimiento
+  ✔ administración puede devolver lo entregado
+  ✔ la devolución se registra
+  ✔ la unidad vuelve al stock
+  ✔ no se puede devolver más de lo entregado
+
+4. Última unidad: dos compradores a la vez
+  ✔ hay un artículo con una unidad
+  ✔ solo uno la compra
+  ✔ no queda reservado de más
+  ✔ pedir más de lo que hay se rechaza
+
+5. Cupones
+  ✔ la tienda crea un cupón
+  ✔ un cupón del 200 % se rechaza
+  ✔ el gestor no puede crear cupones
+  ✔ descuenta solo en su tienda
+  ✔ la compra con cupón termina
+  ✔ no se puede usar dos veces
+  ✔ en pausa deja de servir
+
+6. Gestor de venta: código, comisión y retiro
+  ✔ existe el gestor DEMOMODA
+  ✔ el código es válido para el comprador
+  ✔ la compra con código termina
+  ✔ la comisión (8 %) llega solo al verificar el pago
+  ✔ no puede retirar más de lo que tiene
+  ✔ pide un retiro
+  ✔ no se lo puede aprobar a sí mismo
+  ✔ la dueña lo paga
+
+7. Avísame cuando vuelva
+  ✔ hay un producto agotado
+  ✔ el comprador pide el aviso
+  ✔ la tienda da de alta 3 unidades
+  ✔ le llega el aviso
+
+8. Movimientos de inventario
+  ✔ alta de 2
+  ✔ baja de 2
+  ✔ no deja bajar de cero
+  ✔ un ajuste sin motivo se rechaza
+  ✔ no deja ajustar por debajo de lo reservado
+  ✔ otra tienda no puede moverlo
+  ✔ exporta el historial
+
+9. Producto: alta, revisión, edición y retirada
+  ✔ la dueña crea un producto
+    estado: published
+  ✔ edita nombre, SKU y retira una talla a la vez
+  ✔ avisa de que hay cambios en revisión
+  ✔ un segundo cambio se rechaza con mensaje claro
+  ✔ aparece en revisión de administración
+  ✔ administración lo aprueba
+  ✔ queda aplicado
+  ✔ otra tienda no puede editarlo
+  ✔ el gestor de almacén no puede editar productos
+
+10. Tienda solo catálogo y tienda suspendida
+  ✔ activa «solo catálogo» (necesita WhatsApp)
+  ✔ administración la suspende
+  ✔ desaparece del directorio
+  ✔ sus productos no se pueden comprar
+  ✔ sus productos salen del catálogo
+  ✔ se reactiva
+
+11. Seguir tienda, direcciones y permisos
+  ✖ sigue una tienda 
+  ✔ deja de seguirla
+  ✔ guarda una dirección
+  ✔ un invitado no ve direcciones
+  ✔ solo lectura no registra movimientos
+  ✔ el almacén no ve pedidos
+  ✔ una tienda no entra en administración
+
+79 bien, 1 mal
+ ✖ sigue una tienda
+[salida 0]
