@@ -1,0 +1,14 @@
+3
+5|2026-12-27 07:29:20.307+00
+6|2026-12-27 07:29:20.307+00
+4|2026-12-27 07:07:20.831+00
+cart_01MAV56KWK4MSE415097C6WGT5|2026-12-27 07:29:20.394+00
+cart_01MAV4QMRFZ2WE9TGZQ91ETXC3|2026-12-27 07:07:20.892+00
+07:29:19 POST 200 /store/payment-collections/pay_col_01MAV6ESKZD5DASSB1XZJH3W0S/payment-sessions 
+07:29:21 POST 200 /store/carts/cart_01MAV56KWK4MSE415097C6WGT5/complete?fields=id%2Corders.id%2Corders.display_id%2Corders.seller.id 
+07:29:21 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:29:21 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+ AgeStyles | ¡Pedido confirmado! | Cada tienda gestiona su parte de la compra. | Números de pedido | #5 · #6 | Díselo a la tienda si le escribes: ella lo ve con el mismo número. | Tiendas · 2 | Demo · Bodega La Esquina · Pedido #5 | Demo · Moda Malecón · Pedido #6 | Todavía no has pagado: acuerda el pago con la tienda. Consulta los detalles y el estado en Mis pedidos. | * Abrir constancia en Tienda web | Inicia sesión en el navegador y abre Mis pedidos si se solicita. | * Ver mis pedidos | * Seguir comprando | 
+NO ENCONTRADO: Carrito
+ AgeStyles | ¡Pedido confirmado! | Cada tienda gestiona su parte de la compra. | Números de pedido | #5 · #6 | Díselo a la tienda si le escribes: ella lo ve con el mismo número. | Tiendas · 2 | Demo · Bodega La Esquina · Pedido #5 | Demo · Moda Malecón · Pedido #6 | Todavía no has pagado: acuerda el
+[salida 0]
