@@ -1,0 +1,34 @@
+ms=0 fallo=503
+NO ENCONTRADO: Guardar información
+* Abrir menú de navegación [11,143 126x126]
+  Información de la tienda [158,171 755x71]
+* Notificaciones, 7 sin leer [949,149 115x115]
+  7 [1027,164 17x39]
+*F La Habana [82,286 918x86]
+  Con el municipio apareces cuando los compradores buscan tiendas por zona. [81,404 918x96]
+  Referencia [82,532 918x51]
+*F Al lado del antiguo DHL [82,598 918x126]
+  Punto en el mapa [81,756 918x51]
+  Toca el mapa y rellenamos la dirección por ti. [81,838 918x48]
+* Usar mi ubicación actual [82,918 918x126]
+  Usar mi ubicación actual [342,952 464x57]
+*F 52221133 [82,1438 918x126]
+*F +53 5 123 4567 [82,1820 918x126]
+*F tienda@ejemplo.com [82,2150 918x126]
+ms=0 fallo=0
+ms=3000 fallo=0
+NO ENCONTRADO: Guardar información
+NO ENCONTRADO: Guardar información
+ms=0 fallo=0
+07:06:14 GET 200 /negocio/vendor/members/me?fields=id,is_owner,role_id,permissions,member.email,member.first_name,member
+07:06:15 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:06:15 GET 200 /negocio/vendor/inventory-items?fields=id,location_levels.stocked_quantity&limit=100&offset=0 
+07:06:15 GET 200 /negocio/vendor/products?limit=50&fields=id 
+07:06:15 GET 200 /negocio/vendor/orders?order=-created_at&fields=id,status,fulfillment_status,fulfillments.delivered_at,
+07:06:15 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+07:06:50 GET 200 /negocio/vendor/agestyles/store-info 
+07:06:50 GET 200 /negocio/vendor/agestyles/notifications?limit=1&offset=0 
+ms=0 fallo=401
+ms=0 fallo=0
+Success
+[salida 0]
