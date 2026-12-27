@@ -1,0 +1,21 @@
+* Abrir menú de navegación [11,143 126x126]
+  Información de la tienda [158,171 755x71]
+* Notificaciones, 25 sin leer [949,149 115x115]
+  25 [1014,164 34x39]
+  Cómo atiende [112,365 926x61]
+  Recogida en tienda [82,490 765x51]
+*F Calle 26 #102A e/ 1ra y 3ra [82,289 918x126]
+  Municipio o barrio [82,447 918x51]
+  Con el municipio apareces cuando los compradores buscan tiendas por zona. [81,895 918x96]
+  Punto en el mapa [81,1247 918x51]
+  Toca el mapa y rellenamos la dirección por ti. [81,1329 918x48]
+  Mapa para elegir la ubicación [82,1567 918x833]
+  Toca el mapa para colocar el punto. [103,2307 879x44]
+== distancia propia 0/0
+Plaza de la Revolución sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Plaza de la Revolución con mapa Recogida en tienda=0 | Entrega a domicilio=2.6 
+Cerro sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Cerro con mapa Recogida en tienda=0 | Entrega a domicilio=2.6 
+Playa sin mapa Recogida en tienda=0 | Entrega a domicilio=undefined 
+Playa con mapa Recogida en tienda=0 | Entrega a domicilio=2.6 
+[salida 0]
