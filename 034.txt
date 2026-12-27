@@ -1,0 +1,30 @@
+NO ENCONTRADO: Reintentar
+stock 8
+asale_01MAV5GM00FYYNPNQT3R4EAG72|14|2026-12-27 07:12:50.688+00
+asale_01MAV5JANS895PTMJ7NNSAY0QR|14|2026-12-27 07:13:46.681+00
+asale_01MAV5MNRD49ZKEH4PD0JQ411H|14|2026-12-27 07:15:03.565+00
+  Pelota de fútbol talla 5 [82,1740 792x51]
+  SKU DEMO-JUGUETERIA-PELOTA-1 [82,1801 792x43]
+  8 [905,1740 95x78]
+* Historial de Default [82,1861 138x116]
+  Historial [82,1893 138x51]
+* Registrar baja de una unidad [611,1861 116x116]
+* Registrar alta de una unidad [748,1861 115x116]
+* Registrar otro movimiento [884,1861 116x116]
+  Cuadernos escolares (paquete de 5) · Rayado [82,2029 792x51]
+ms=3000 fallo=0
+ms=0 fallo=0
+stock 9
+07:15:11 GET 200 /negocio/vendor/products?fields=id,title&limit=100&offset=0 
+07:15:11 GET 200 /negocio/store/offers?region_id=reg_01MAV2F9Q476W1A3T4317ZMX4N&seller_id=sel_01MAV2FXV05MVWH0FB72HF8PWE
+07:15:26 POST 201 /negocio/vendor/agestyles/inventory-movements 
+ms=3000 fallo=0
+ms=0 fallo=0
+07:15:10 GET 200 /negocio/vendor/inventory-items?fields=id,title,sku,location_levels.id,location_levels.location_id,loca
+07:15:10 GET 200 /negocio/store/regions 
+07:15:11 GET 200 /negocio/vendor/products?fields=id,title&limit=100&offset=0 
+07:15:11 GET 200 /negocio/store/offers?region_id=reg_01MAV2F9Q476W1A3T4317ZMX4N&seller_id=sel_01MAV2FXV05MVWH0FB72HF8PWE
+07:15:26 POST 201 /negocio/vendor/agestyles/inventory-movements 
+07:15:52 GET 200 /negocio/vendor/sellers?limit=1 
+stock 9
+[salida 0]
