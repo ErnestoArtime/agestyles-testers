@@ -1,0 +1,114 @@
+  Dentro de [42,833 996x51]
+* Dentro de: Zapatos Lab [42,900 996x115]
+  Zapatos Lab [76,930 855x54]
+*F electronica [42,1031 996x126]
+* Categoría principal [42,1173 996x105]
+  Categoría principal [76,1200 928x51]
+* Electrónica [42,1294 996x105]
+  Electrónica [76,1321 928x51]
+* Electrónica › Audio [42,1415 996x105]
+  Electrónica › Audio [76,1442 928x51]
+* Electrónica › Telefonía [42,1535 996x105]
+  Electrónica › Telefonía [76,1562 928x51]
+  Descripción (opcional) [42,1682 996x51]
+*F Descripción (opcional) [42,1748 996x126]
+  Usa género [42,1933 838x54]
+  Dentro de [42,1457 996x51]
+* Dentro de: Electrónica [42,1524 996x115]
+  Codificadores [158,201 332x71]
+  «Sandalias LabgTexto largo Verano» guardada. [42,502 996x53]
+*F Buscar categoría [149,596 536x107]
+* Nueva categoría [750,587 288x126]
+  Nueva [868,621 120x57]
+* Plegar las subcategorías de Electrónica [56,856 116x126]
+* Electrónica: opciones [171,838 864x163]
+  Electrónica [171,864 744x54]
+  0 productos · 3 subcategorías [171,925 744x48]
+* Audio: opciones [218,1001 817x162]
+  Audio [218,1027 698x54]
+  2 productos [218,1088 698x48]
+* Telefonía: opciones [218,1164 817x162]
+  Telefonía [218,1190 698x54]
+  2 productos [218,1251 698x48]
+* Sandalias LabgTexto largo Verano: opciones [218,1328 817x163]
+  Codificadores [158,201 332x71]
+  «Sandalias LabgTexto largo Verano» guardada. [42,502 996x53]
+*F electronica [149,596 468x107]
+* Borrar búsqueda [637,626 47x47]
+* Nueva categoría [750,587 288x126]
+  Nueva [868,621 120x57]
+  Resultados (1) [42,750 996x61]
+* Electrónica: opciones [82,838 954x163]
+  Electrónica [82,864 834x54]
+  0 productos · 3 subcategorías [82,925 834x48]
+  Codificadores [158,201 332x71]
+  «Sandalias LabgTexto largo Verano» guardada. [42,502 996x53]
+*F sandalias [149,596 468x107]
+* Borrar búsqueda [637,626 47x47]
+* Nueva categoría [750,587 288x126]
+  Nueva [868,621 120x57]
+  Resultados (2) [42,750 996x61]
+* Sandalias Dos: opciones [82,838 954x219]
+  Zapatos Lab [82,864 834x48]
+  Sandalias Dos [82,919 834x54]
+  0 productos [82,981 834x48]
+* Sandalias LabgTexto largo Verano: opciones [82,1057 954x218]
+  Electrónica [82,1083 834x48]
+  Sandalias LabgTexto largo Verano [82,1138 834x54]
+  Nueva [868,621 120x57]
+* Ver las subcategorías de Electrónica [56,856 116x126]
+* Electrónica: opciones [171,838 864x163]
+  Electrónica [171,864 744x54]
+  0 productos · 3 subcategorías [171,925 744x48]
+  Posición 7 de 8 [42,1925 765x57]
+  Posición 6 de 8 [42,1925 765x57]
+  Posición 7 de 8 [42,1925 765x57]
+* Electrónica: opciones [171,838 864x163]
+* Electrodomésticos: opciones [171,1001 864x162]
+* Moda: opciones [171,1164 864x162]
+* Alimentos y bebidas: opciones [171,1328 864x163]
+* Belleza y cuidado personal: opciones [171,1491 864x162]
+* Juguetes: opciones [171,1655 864x163]
+* Zapatos Lab: opciones [171,1818 864x162]
+* Sandalias Dos: opciones [218,1981 817x162]
+* Papelería: opciones [171,2145 864x163]
+Electrónica|0|t|t|{"agestyles_demo": true}
+Electrodomésticos|1|t|t|{"agestyles_demo": true}
+Moda|2|t|t|{"agestyles_demo": true}
+Alimentos y bebidas|3|t|t|{"agestyles_demo": true}
+Belleza y cuidado personal|4|t|t|{"agestyles_demo": true}
+Juguetes|5|t|t|{"agestyles_demo": true}
+Zapatos Lab|6|t|t|{"uses_gender": false}
+Papelería|7|t|t|{"agestyles_demo": true}
+Audio|0|f|t|{"agestyles_demo": true}
+Moda mujer|0|f|t|{"agestyles_demo": true}
+Sandalias Dos|0|f|t|{"uses_gender": false}
+Moda hombre|1|f|t|{"agestyles_demo": true}
+Telefonía|1|f|t|{"agestyles_demo": true}
+Sandalias LabgTexto largo Verano|2|f|t|{"uses_gender": false}
+06:32:10 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+06:32:41 GET 200 /admin-app/admin/agestyles/notifications?limit=1&offset=0 
+06:33:00 GET 200 /admin-app/admin/users/me 
+06:33:00 GET 401 /negocio/vendor/sellers?limit=50 {"type":"unauthorized","message":"You must be authenticated to access seller information."}
+06:33:01 GET 200 /admin-app/admin/agestyles/overview?days=30 
+06:33:33 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+06:33:33 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+06:34:08 POST 200 /admin-app/admin/product-categories 
+06:34:08 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+06:34:08 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+06:35:44 POST 200 /admin-app/admin/product-categories/pcat_01MAV363RNP80EVRC5NCG73FVN 
+06:35:45 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+06:35:45 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+06:36:34 POST 200 /admin-app/admin/product-categories/pcat_01MAV33XPJ3VEMDDZP8VNDKDPW 
+06:36:34 POST 200 /admin-app/admin/product-categories/pcat_01MAV2FHBKTS7E98JPPFE185M8 
+06:36:34 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+06:36:34 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+06:36:44 POST 200 /admin-app/admin/product-categories/pcat_01MAV33XPJ3VEMDDZP8VNDKDPW 
+06:36:45 POST 200 /admin-app/admin/product-categories/pcat_01MAV2FHBCFTEZNGJAB7NPWM8X 
+06:36:45 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+06:36:45 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+06:36:55 POST 200 /admin-app/admin/product-categories/pcat_01MAV2FHBCFTEZNGJAB7NPWM8X 
+06:36:56 POST 200 /admin-app/admin/product-categories/pcat_01MAV33XPJ3VEMDDZP8VNDKDPW 
+06:36:56 GET 200 /admin-app/admin/agestyles/codifiers/categories 
+06:36:56 GET 200 /admin-app/admin/product-attributes?limit=200&fields=id,name,type,is_active,is_variant_axis,is_filterable,product_id,metadata,*values 
+[salida 0]
