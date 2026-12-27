@@ -1,0 +1,85 @@
+  Administración de AgeStyles @205,141
+* Usuarios. Secciones de Administración @158,184
+  Usuarios @158,201
+* Notificaciones, 20 sin leer @949,157
+  Vista de usuarios @42,345
+*+ Personas (35) @42,345
+  Personas (35) @81,382
+* Invitaciones (0) @376,345
+  Invitaciones (0) @415,382
+*F Buscar personas, tiendas o roles @149,501
+* Filtrar @42,644
+  Filtrar @76,674
+* Invitar @305,639
+  Invitar @423,673
+  Directorio @112,807
+*+ Nombre @153,932
+  Nombre @187,962
+* Fecha de alta @453,932
+  Fecha de alta @487,962
+* Ver permisos de Adela Prueba @45,1084
+  A @116,1139
+  Adela Prueba @208,1110
+  admin-moda@lab.example @208,1171
+  Equipo de tienda · 2 tiendas @82,1251
+  Activo @562,1254
+* Ver permisos de admin@lab.example @45,1337
+  A @116,1384
+  admin@lab.example @208,1383
+  Administración @82,1489
+  Activo @366,1492
+* Ver permisos de Ana Demo Belleza @45,1576
+  A @116,1631
+  Ana Demo Belleza @208,1602
+  agestylesdevelop+demo-belleza@gmail.com @208,1663
+  Equipo de tienda · 1 tienda @82,1743
+  Activo @544,1746
+* Ver permisos de ana Prueba @45,1829
+  A @116,1884
+  ana Prueba @208,1855
+  ana-1798372622400@lab.example @208,1916
+  Cliente @82,1996
+  Activo @238,1999
+* Ver permisos de ana Prueba @45,2083
+  A @116,2138
+  ana Prueba @208,2109
+* Cerrar @0,0
+  Adela Prueba @42,252
+* Cerrar @923,234
+  admin-moda@lab.example @78,386
+  ADMINISTRACIÓN DEL MARKETPLACE @89,566
+  No administra el marketplace. @89,640
+* Dar administración @89,714
+  Dar administración @138,748
+  TIENDAS @89,882
+  Demo · Bodega La Esquina @123,989
+* Quitar de la tienda @652,991
+* Administración @123,1064
+  Administración @162,1101
+* Gestor de inventario @471,1064
+  Gestor de inventario @510,1101
+* Gestor de pedidos @123,1211
+  Gestor de pedidos @162,1248
+*+ Contabilidad @524,1211
+  Contabilidad @563,1248
+* Solo lectura @123,1358
+  Solo lectura @162,1395
+  Demo · Moda Malecón @123,1579
+* Quitar de la tienda @652,1581
+*+ Administración @123,1654
+  Administración @162,1691
+* Gestor de inventario @477,1654
+  Gestor de inventario @516,1691
+* Gestor de pedidos @123,1801
+  Gestor de pedidos @162,1838
+* Contabilidad @524,1801
+  Contabilidad @563,1838
+* Solo lectura @123,1948
+  Solo lectura @162,1985
+  Añadir a una tienda @123,2168
+  Tienda @123,2243
+* Demo · Belleza Vedado @123,2243
+  Demo · Belleza Vedado @162,2280
+* Demo · ElectroHogar Habana @603,2243
+  Demo · ElectroHogar Habana @642,2280
+[salida 0]
