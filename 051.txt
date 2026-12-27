@@ -1,0 +1,9 @@
+  Imagen JPG, PNG o WebP de hasta 4 MB. [81,1438 918x51]
+* Cambiar imagen [81,1516 918x126]
+  Cambiar imagen [385,1550 309x57]
+  1000000018.png [81,1667 918x51]
+* Navigate up | Detalles de compra | Compra #3 | 27 de diciembre de 2026 | Total | 17,00 USD | * Abrir constancia en Tienda web | Inicia sesión en el navegador y abre Mis pedidos si se solicita. | Demo · Bodega La Esquina | Pedido #4 | Pendiente | Seguimiento: Pedido recibido, paso 1 de 5. La tienda empezará a preparar tu pedido. | Pedido recibido | Paso 1 de 5 | La tienda empezará a preparar tu pedido. | Pago del pedido | Importe de esta tienda | Comprobante en revisión | * Actualizar estado | Café molido de Sierra Maestra | Cant. 1 | 15,00 USD | Seguimiento del artículo | Sin preparar | * Catálogo | * Carrito | * Favoritos | *+ Cuenta | 
+07:10:40 GET 200 /store/agestyles/maintenance 
+07:10:43 POST 201 /store/orders/order_01MAV56HVVRT3JCAFZVS0D5C9S/manual-payments 
+* Abrir menú de navegación | Resumen | * Notificaciones, 6 sin leer | 6 | Demo · Bodega La Esquina | Propietario · @demo-bodega | * Pedidos, 1 | Pedidos | 1 | * Productos, 5 | Productos | 5 | * Inventario, 7 | Inventario | 7 | Por atender | * 1 pedido necesita atención, Revisar pedidos pendientes | 1 pedido necesita atención | Revisar pedidos pendientes | * 3 artículos con stock bajo, Quedan 2 unidades o menos por artículo. | 3 artículos con stock bajo | Quedan 2 unidades o menos por artículo. | Accesos rápidos | * Análisis de ventas | * Movimientos de inventario | * Equipo y permisos | * Más | 
+[salida 0]
