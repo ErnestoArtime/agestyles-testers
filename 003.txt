@@ -1,0 +1,39 @@
+*! Reducir cantidad [42,2185 116x115]
+  1 [157,2212 95x61]
+* Aumentar cantidad [252,2185 116x115]
+* Agregar al carrito [399,2180 639x126]
+  Agregar al carrito [553,2214 330x57]
+* Abrir menú de navegación [53,143 115x116]
+  AgeStyles [168,168 870x65]
+  AgeStyles [262,168 192x65]
+*F Buscar productos [149,324 564x107]
+* Filtros [778,317 260x121]
+  Filtros [885,350 113x54]
+  AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. [136,508 870x90]
+  Explora las tiendas [94,735 494x158]
+  Compara precios y encuentra tu próxima compra. [94,924 494x100]
+* Ver catálogo ￼ [95,1056 311x115]
+  Ver catálogo ￼ [126,1089 248x48]
+* Ver Mochila escolar [640,675 398x556]
+== favorites
+== stores
+CHICO * Cerca de mí [42,501 267x105]
+CHICO * Con envío [330,501 237x105]
+CHICO * Recogida [588,501 225x105]
+== notifications
+== compare
+CHICO * Añadir Pantalón chino a la comparación [42,2081 996x78]
+== account/login
+CHICO * Mostrar contraseña [864,1102 105x126]
+== account/register
+CHICO * Mostrar contraseña [864,1510 105x126]
+== ?x=1
+CHICO *F Buscar productos [149,324 564x107]
+CHICO * Guardar Mochila escolar en favoritos [398,1688 105x105]
+CHICO * Guardar Lápices de colores (24 unidades) en favoritos [917,1688 105x105]
+*F Buscar productos [149,324 564x107]
+* Filtros [778,317 260x121]
+  Filtros [885,350 113x54]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+[salida 0]
