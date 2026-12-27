@@ -1,0 +1,17 @@
+* Cerrar menú [0,0 1080x2400]
+* Notificaciones, 2 sin leer [725,160 115x115]
+*F Buscar en Negocio [139,311 683x107]
+* Tu tienda [32,459 829x160]
+* Mi dirección web [32,640 829x72]
+* Cupones [32,717 829x105]
+* Diseño de mi tienda [32,827 829x105]
+* Portada de mi tienda [32,937 829x105]
+* Tu tienda [32,459 829x160]
+* Mi dirección web [32,640 829x56]
+* Cupones [32,701 829x105]
+  Importar filas [417,1918 246x54]
+  Resultado de importación [53,2083 975x61]
+  Fila 2: no se pudo procesar. Revisa si alguna corrección quedó enviada a revisión. [55,2170 970x112]
+Tulipanes|published|2026-12-27 08:34:23.322+00
+NO ENCONTRADO: Mi negocio
+[salida 0]
