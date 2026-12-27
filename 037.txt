@@ -1,0 +1,4 @@
+* Abrir menú de navegación [53,143 115x116]
+  AgeStyles [168,168 755x65]
+  AgeStyles [262,168 192x65]
+[salida 0]
