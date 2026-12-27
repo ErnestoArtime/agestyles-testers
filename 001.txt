@@ -1,0 +1,50 @@
+
+20. Administración: quitarla y volver a darla
+  ✔ se le da
+  ✔ entra en administración
+  ✔ se le quita
+  ✔ la sesión que tenía deja de servir
+  ✔ tampoco puede leer pedidos
+  ✔ se le puede volver a dar
+  ✔ y entra de nuevo
+  ✔ la administradora de siempre sigue dentro
+
+21. Producto creado por la administración de la tienda
+  ✔ se une a la tienda
+  ✔ queda en revisión
+  ✔ se aprueba una sola vez
+  ✔ queda publicado
+  ✔ se rechaza con motivo
+
+22. Invitaciones: caducada, reenviar, retirar y correo ajeno
+  ✔ invita
+  ✔ repetida: lo explica
+  ✔ la caducada deja invitar otra vez
+  ✔ otra tienda no la toca
+  ✔ el rol de almacén tampoco
+  ✔ con otro correo no se acepta
+  ✔ se reenvía
+  ✔ queda una sola
+  ✔ se retira
+
+23. Añadir una talla de la lista a un producto
+  ✖ hay una lista de tallas []
+
+24. Cupón con mínimo: bajar la cantidad después
+  ✔ se aplica con dos
+  ✔ con una ya no deja comprar con descuento
+  ✔ la app lo quita y avisa
+  ✖ y la compra termina sin él {"s":400,"d":{"type":"invalid_data","message":"Payment sessions are required to complete cart"}}
+
+25. Tienda suspendida con motivo
+  ✔ su equipo ve el estado y el motivo
+  ✔ y no puede operar
+
+26. Dos decisiones a la vez sobre una categoría
+  ✔ la tienda la solicita
+  ✔ se crea una sola
+
+29 bien, 2 mal
+ ✖ hay una lista de tallas
+ ✖ y la compra termina sin él
+[salida 0]
