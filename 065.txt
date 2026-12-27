@@ -1,0 +1,7 @@
+* Abrir menú de navegación | Carrito | 1 artículo | * Ver Café molido de Sierra 
+UPDATE 1
+Café molido de Sierra Maestra | Café molido de Sierra Maestra | 4,50 USD | 250 g
+* Abrir menú de navegación | Carrito | 2 artículos | * Ver Café molido de Sierra Maestra | Café molido de Sierra Maestra | 12,00 USD | 250 g · 6,00 USD c/u | Cantidad de Café molido de Sierra Maestra | * Reducir cantidad de café molido de sierra maestra | 2 | * Aumentar cantidad de café molido de sierra maestra | * Quitar Café m
+* Abrir menú de navegación | AgeStyles | * Notificaciones, 4 sin leer | 4 | *F Buscar productos | * Filtros | AgeStyles está en fase piloto. Los pedidos son reales; si algo falla, avísanos. | Explora 
+* Navigate up | Finalizar compra | Paso 3 de 3: Pago | Entrega | Envío | 3 | Pago | Tu pedido | 2 × Café molido de Sierra Maestra | 250 g | 12,00 USD | Subtotal | Gratis | Total | Método de pago | *+ Acordar el pago con la tienda. No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda | Acordar el pago con la tienda | No se cobra nada ahora. Pagas en efectivo o por transferencia cuando la tienda te confirme. | * Añadir código de gestor de venta | ¿Te atendió un gestor de venta? Añade su código | * Atrás | * Realizar pedido | 
+[salida 0]
