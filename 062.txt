@@ -1,0 +1,28 @@
+07:40:28 POST 200 /negocio/vendor/agestyles/notification-preferences 
+* Pedidos: en el móvil [852,833 122x71]
+--
+*+ Pagos: en el móvil [852,1153 122x71]
+--
+*+ Inventario: en el móvil [852,1472 122x71]
+--
+*+ Comisiones: en el móvil [852,1792 122x71]
+--
+*+ Catálogo y publicación: en el móvil [852,2112 122x71]
+* Abrir menú de navegación [11,143 126x126]
+  Pedidos [158,171 755x71]
+* Notificaciones, 6 sin leer [949,149 115x115]
+  6 [1027,164 17x39]
+* Nuevo pedido manual [42,328 996x126]
+  Nuevo pedido manual [369,362 410x57]
+  Demo · Belleza Vedado [147,522 435x57]
+  Etapa de entrega [733,527 265x47]
+* Abrir menú de navegación [11,143 126x126]
+  Notificaciones [158,171 755x71]
+* Notificaciones [949,149 115x115]
+* Ficha publicada. «Brocha de maquillaje» ya está publicado.. Hace 2 min [37,339 1006x190]
+  Ficha publicada [211,377 612x54]
+  Hace 2 min [843,382 162x43]
+  «Brocha de maquillaje» ya está publicado. [211,438 795x53]
+* Pedido nuevo. Ha entrado un pedido nuevo en Demo · Belleza Vedado.. Hace 42 min [37,550 1006x244]
+{"plans":[{"id":"gratis","name":"Gratis","description":"Para empezar","price_usd":0,"modules":[],"limits":{"products":3,"images_per_product":3,"members":1},"archived":false}],"stores":[{"seller_id":"sel_01MAV2FGEPW3TBBFDZBDNQW8KK","name":"Demo · Belleza Vedado","handle":"demo-belleza","status":"ope{"plans":[{"id":"gratis","name":"Gratis","description":"Para empezar","price_usd":0,"modules":[],"limits":{"products":3,"images_per_product":3,"members":1},"archived":false},{"id":"negocio","name":"Negocio","description":"Todo lo necesario","price_usd":10,"modules":["delivery","coupons","store_desig{"plans":[{"id":"gratis","name":"Gratis","description":"Para empezar","price_usd":0,"modules":[],"limits":{"products":3,"images_per_product":3,"members":1},"archived":false},{"id":"negocio","name":"Neexpired":false,"expired_plan":null,"unpaid_month":0}}],"payments":[],"billing":{"usd_instructions":"Zelle: pagos@lab.example","cup_instructions":"Transfiere a la tarjeta 0000 y envia la referencia"}}
+[salida 0]
