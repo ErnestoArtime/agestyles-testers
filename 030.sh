@@ -1,0 +1,1 @@
+tel campo 0 leo@lab.example; bash $T/kb.sh; tel campo 1 Leo; bash $T/kb.sh; tel campo 2 Diaz; bash $T/kb.sh; tel campo 3 "Calle 23 #100"; bash $T/kb.sh; tel tap "Municipio de La Habana, Sin" ; sleep 2; tel tap "Playa"; sleep 2; tel baja 2; tel ui | grep -n "F\|\*"; tel foto a1
