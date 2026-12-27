@@ -1,0 +1,50 @@
+* Cerrar @0,0
+  Demo · Bodega La Esquina @42,357
+* Cerrar @923,339
+  No se pudo cambiar el estado de la tienda. @84,507
+  Abierta @110,595
+  @demo-bodega · agestylesdevelop+demo-bodega@gmail.com · +5350000003 @84,687
+  Tienda de demostración: alimentos y bebidas. @84,820
+* Suspender @84,905
+  Suspender @133,939
+* Cerrar definitivamente @413,905
+  Cerrar definitivamente @462,939
+* Eliminar tienda @84,1057
+* Cerrar @0,0
+  Suspender tienda @42,1844
+* Cerrar @923,1826
+  Demo · Bodega La Esquina: Sus productos dejan de venderse hasta que la reactives. @84,1994
+* Cancelar @84,2127
+  Cancelar @133,2161
+  Administración de AgeStyles @205,141
+* Tiendas del marketplace. Secciones de Administración @158,184
+  Tiendas del marketplace @158,201
+* Notificaciones, 13 sin leer @949,157
+  Tienda suspendida. @42,345
+*F Buscar tienda @149,434
+*+ Todas · 5 @42,577
+  Todas · 5 @81,614
+* Abiertas · 4 @294,577
+  Abiertas · 4 @333,614
+* Suspendidas · 1 @582,577
+  Suspendidas · 1 @621,614
+* Demo · Juguetería Arcoíris, Abierta @42,739
+  Demo · Juguetería Arcoíris @210,778
+  @demo-jugueteria @210,850
+  Desde 27 dic 2026 @210,914
+  Abierta @107,991
+* Demo · Belleza Vedado, Abierta @42,1119
+  BV @107,1223
+  Demo · Belleza Vedado @210,1158
+  @demo-belleza @210,1230
+  Desde 27 dic 2026 @210,1294
+  Abierta @107,1371
+* Demo · Bodega La Esquina, Suspendida @42,1499
+  Demo · Bodega La Esquina @210,1538
+11:34:07 GET 200 /admin-app/admin/sellers?limit=200&order=-created_at&fields=id,name,description,handle,logo,email,phone,status,status_reason,created_at 
+11:34:18 GET 200 /admin-app/admin/sellers/sel_01MAVK7TW665ZHHX7WQMRT8HQC/members?fields=id,is_owner,role_id,member.email,member.first_name,member.last_name 
+11:34:42 GET 200 /admin-app/admin/agestyles/notifications?limit=1&offset=0 
+11:34:50 POST 400 /admin-app/admin/sellers/sel_01MAVK7TW665ZHHX7WQMRT8HQC/terminate {"type":"not_allowed","message":"Cannot terminate an open seller. Suspend or close first."}
+11:35:08 POST 200 /admin-app/admin/sellers/sel_01MAVK7TW665ZHHX7WQMRT8HQC/suspend 
+11:35:09 GET 200 /admin-app/admin/sellers?limit=200&order=-created_at&fields=id,name,description,handle,logo,email,phone,status,status_reason,created_at 
+[salida 0]
