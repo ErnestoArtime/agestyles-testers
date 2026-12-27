@@ -1,0 +1,74 @@
+
+## admin revocado conserva token
+dar 200 
+entra 200 dos veces 409 Ya es administradora del marketplace.
+quitar 200 
+  con el token viejo GET /admin/users/me 404
+  con el token viejo GET /admin/orders?limit=1 200
+  con el token viejo GET /admin/agestyles/people 200
+  con el token viejo GET /admin/sellers?limit=1 200
+  con el token viejo GET /admin/agestyles/overview 200
+  escribir: hacerse admin otra vez 500 An unknown error occurred.
+  ahora 401 quitar de nuevo 409 No es administradora del marketplace.
+  token nuevo tras quitar 401
+dar de nuevo 500 An unknown error occurred.
+
+## miembro quitado que era gestor
+200 
+alta gestor 201 
+quitar 200 
+token de la persona quitada 403 comisiones 403
+código sigue válido para el comprador: {"s":200,"d":{"sales_agent":{"code":"VERA2026","seller_id":"sel_01MAVK7RX6MTZWW87XM4DZ1GE2","seller_name":"Demo · Moda Malecón"}}}
+verificar x2 a la vez + rechazo [
+  '400 El comprobante ya tiene otra decisión. undefined',
+  '200  rejected',
+  '400 El comprobante ya tiene otra decisión. undefined'
+]
+ERROR:  relation "agent_sale" does not exist
+LINE 1: ...rom commission_entry e where e.sale_id=s.id) from agent_sale...
+                                                             ^
+ERR Error: Command failed: docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c select s.status, s.total, (select sum(amount) from commission_entry e where e.sale_id=s.id) from agent_sale s where s.order_id='order_01MAVMAQSZ2KD29EX341V7D1MM'
+ERROR:  relation "agent_sale" does not exist
+L
+
+## dos administradores: solicitud de categoría
+201  {"category_request":{"id":"catreq_01MAVMB2YEH671DBG6WSMTG390","seller_id":"sel_01MAVK7RX6MTZWW87XM4DZ1GE2","requested_by":"mem_01MAVK7RXCS6FSW3DKVJ88TSFP","name":"Doble RQ0MM","description":null,"sugg
+[ '200 ', '200 ' ]
+categorías creadas: 2
+ERROR:  relation "category_request" does not exist
+LINE 1: select status from category_request where id='catreq_01MAVMB...
+                           ^
+ERR Error: Command failed: docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c select status from category_request where id='catreq_01MAVMB32FZARFXBMNWD0VQYDJ'
+ERROR:  relation "category_request" does not exist
+LINE 1: select status from category_request where id='catreq_01MAVMB...
+    
+
+## dos administradores: revisión de producto
+cambio prodch_01MAVMB39E0XCGPYX1WWPR4KBP|confirmed
+editar 202 
+[ 'approve', 'approve' ] [ '200 ', '200 ' ] confirmed|
+  tardío 400 Product change 'prodch_01MAVMB4CR4KM0PE6K2W3SMS9T' has status 'confirmed', expected 'pending'. confirmed|
+cambio prodch_01MAVMB4Q8ETTND5T5HKBDJARH|confirmed
+editar 202 
+[ 'approve', 'reject' ] [ '200 ', '200 ' ] canceled|Falta foto
+  tardío 400 Product change 'prodch_01MAVMB5SGAG3KEGWW7TH4CRVR' has status 'canceled', expected 'pending'. canceled|Falta foto
+
+## dos administradores: metadatos
+planes []
+[ '200 ', '200 ', '400 Indica si las tiendas pueden fijar su tasa.' ]
+mantenimiento guardado: false cobro guardado: true
+
+## límite de miembros por invitaciones
+200 
+asigna 200 
+invita 1 201 
+invita 2 201 
+invita 3 201 
+acepta 1 200 
+acepta 2 200 
+acepta 3 200 
+miembros con límite 2: 4
+catálogo público de belleza 5 Crema hidratante facial|published / Champú de coco|published / Protector solar FPS 50|published / Labial mate de larga duración|published / Perfume floral|published
+mi plan {"access":{"plan":{"id":"lab-mini","name":"Mini","description":"Lab","price_usd":5},"unrestricted":false,"modules":["coupons"],"limits":{"products":2,"images_per_product":3,"members":2},"added":[],"removed":[],"starts_at":null,"ends_at":null,"expired":false,"expired_plan":null,"unpaid_month":0},"payable":[{"id":"lab-mini","name":"Mini","description":"Lab","modules":["coupons"],"limits":{"products":2,"images_per_product":3,"members":2},"monthly":{"usd":5,"cup":4850},"annual":{"usd":50,"cup":48500}}],"cup_rate":970,"billing":{"usd_instructions":"Zelle RQ0MM","cup_instructions":"Transfermovil"},"payments":[],"credit_months":0,"hidden_products":0,"keep":[],"can_edit":true}
+producto nuevo 403 Tu plan Mini permite hasta 2 productos. Para ampliarlo, habla con AgeStyles.
+[salida 0]
