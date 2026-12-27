@@ -1,0 +1,21 @@
+* (sin nombre) | Elige un municipio | * Cerrar | *F Buscar municipio | * Arroyo Naranjo | * Boyeros | * Centro Habana | * Cerro | * Cotorro | * Diez de Octubre | 
+NO ENCONTRADO: Plaza
+NO ENCONTRADO: Guardar dir
+NO ENCONTRADO: Marcar en el mapa
+* (sin nombre) [0,0 1080x2400]
+  Elige un municipio [100,241 765x67]
+* Cerrar [865,217 115x115]
+*F Buscar municipio [74,359 933x122]
+* Arroyo Naranjo [74,501 933x126]
+  Arroyo Naranjo [100,535 882x57]
+* Boyeros [74,627 933x126]
+  Boyeros [100,661 882x57]
+* Centro Habana [74,753 933x126]
+  Centro Habana [100,787 882x57]
+* Cerro [74,879 933x126]
+  Cerro [100,913 882x57]
+* Cotorro [74,1005 933x126]
+  Cotorro [100,1039 882x57]
+* Diez de Octubre [74,1131 933x69]
+  Diez de Octubre [100,1165 882x35]
+[salida 0]
