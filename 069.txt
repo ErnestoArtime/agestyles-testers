@@ -1,0 +1,23 @@
+400 {"type":"invalid_data","message":"Acción no válida."}
+400 {"type":"invalid_data","message":"Acción no válida."}
+400 {"type":"invalid_data","message":"Acción no válida."}
+400 {"type":"invalid_data","message":"Acción no válida."}
+  Marianao [82,1365 545x54]
+*F — [658,1329 342x126]
+  Playa [82,1517 545x54]
+*F — [658,1481 342x126]
+  Plaza de la Revolución [82,1669 545x54]
+*F — [658,1633 342x126]
+  Regla [82,1821 545x54]
+*F — [658,1785 342x126]
+  San Miguel del Padrón [82,1974 545x54]
+*F — [658,1938 342x126]
+* Guardar [42,2133 252x126]
+  Guardar [91,2167 152x57]
+Plaza de la Revolución sin mapa Recogida en tienda=0 | Entrega a domicilio=3 
+Plaza de la Revolución con mapa Recogida en tienda=0 | Entrega a domicilio=3 
+Cerro sin mapa Recogida en tienda=0 | Entrega a domicilio=3 
+Cerro con mapa Recogida en tienda=0 | Entrega a domicilio=3 
+Playa sin mapa Recogida en tienda=0 | Entrega a domicilio=3 
+Playa con mapa Recogida en tienda=0 | Entrega a domicilio=3 
+[salida 0]
