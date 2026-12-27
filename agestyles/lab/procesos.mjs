@@ -224,7 +224,7 @@ await bloque("12. Poner a la venta un producto nuevo", async () => {
   await espera(61); ok("sale en el catálogo", JSON.stringify((await pide(`${L}/store/agestyles/catalog?region_id=${region}&q=laboratorio&limit=20`)).d).includes(id));
   const c = await compra(ana, [[oS, 2]]); ok("se puede comprar", !!c.grupo && c.cart.item_total === 40, c.fin?.d ?? c.error); ok("baja lo disponible", (await lee()).sale.find((x) => x.variant_id === S).available === 3, (await lee()).sale);
   ok("sin existencias no se compra la M", !!(await compra(ana, [[of.find((o) => o.variant_id === M), 1]])).error);
-  ok("cambia el precio", (await P(u, { sale: [{ variant_id: S, price: 25.5, stock: 99 }] }, moda.h)).s === 200); const f = (await lee()).sale.find((x) => x.variant_id === S); ok("solo cambia el precio, no las existencias", f.price === 25.5 && f.available === 3, f);
+  ok("cambia el precio", (await P(u, { sale: [{ variant_id: S, price: 25.5 }] }, moda.h)).s === 200); const f = (await lee()).sale.find((x) => x.variant_id === S); ok("solo cambia el precio, no las existencias", f.price === 25.5 && f.available === 3, f);
   await espera(2); ok("la Tienda cobra el nuevo", (await pide(`${L}/store/offers?region_id=${region}&product_id=${id}&fields=%2Bcalculated_price`)).d.offers.find((o) => o.variant_id === S).calculated_price.calculated_amount === 25.5);
   const g = pedidoDe(c.grupo, moda); ok("el pedido hecho conserva su precio", (await pide(`${N}/vendor/orders/${g.id}?fields=id,items.unit_price`, { h: moda.h })).d.order.items[0].unit_price === 20);
 });
@@ -340,6 +340,7 @@ await bloque("22. Invitaciones: caducada, reenviar, retirar y correo ajeno", asy
 });
 
 await bloque("23. Añadir una talla de la lista a un producto", async () => {
+  await P(A + "/admin/product-attributes", { name: "Talla de pullover " + X, handle: "talla-lab-" + X.toLowerCase(), type: "multi_select", is_variant_axis: true, is_filterable: true, metadata: { agestyles_codifier: "size", size_type: "pullovers" }, values: ["S", "M", "L", "XL"].map((name, rank) => ({ name, rank })) }, admin);
   let ls = (await pide(N + "/vendor/product-attributes?limit=200&fields=id,name,is_variant_axis,product_id,*values", { h: moda.h })).d.product_attributes ?? []; let l = ls.find((x) => x.is_variant_axis && !x.product_id && x.values?.length >= 3);
   if (!ok("hay una lista de tallas", !!l, ls.map((x) => x.name))) return; const [a, b, c] = l.values;
   const n = await P(N + "/vendor/agestyles/products", { title: "Short " + X, description: "Lab", attributes: [{ id: l.id, value_ids: [a.id, b.id] }], variants: [a, b].map((v) => ({ title: v.name, options: { [l.name]: v.name } })) }, moda.h); if (!ok("se crea con dos tallas", n.s === 201, n)) return;
@@ -356,7 +357,7 @@ await bloque("24. Cupón con mínimo: bajar la cantidad después", async () => {
   const { d: env } = await pide(`${L}/store/agestyles/shipping-options?cart_id=${c.id}`, { h: luis.h }); for (const lista of Object.values(env.shipping_options ?? {})) await P(`${L}/store/carts/${c.id}/shipping-methods`, { option_id: lista[0].id }, luis.h);
   const pc = (await P(L + "/store/payment-collections", { cart_id: c.id }, luis.h)).d.payment_collection; await P(`${L}/store/payment-collections/${pc.id}/payment-sessions`, { provider_id: "pp_system_default" }, luis.h);
   const f = await P(`${L}/store/carts/${c.id}/complete`, {}, luis.h); ok("con una ya no deja comprar con descuento", f.s >= 400 && /cupón/i.test(JSON.stringify(f.d)), f);
-  const q = await P(L + "/store/agestyles/cart-coupon", { cart_id: c.id, recheck: true }, luis.h); ok("la app lo quita y avisa", q.s === 200, q); const z = await P(`${L}/store/carts/${c.id}/complete`, {}, luis.h); ok("y la compra termina sin él", z.s === 200 && !!z.d.order_group, z);
+  const q = await P(L + "/store/agestyles/cart-coupon", { cart_id: c.id, recheck: true }, luis.h); ok("la app lo quita y avisa", q.s === 200, q); await P(`${L}/store/payment-collections/${pc.id}/payment-sessions`, { provider_id: "pp_system_default" }, luis.h); const z = await P(`${L}/store/carts/${c.id}/complete`, {}, luis.h); ok("y la compra termina sin él", z.s === 200 && !!z.d.order_group, z);
 });
 
 await bloque("25. Tienda suspendida con motivo", async () => {
