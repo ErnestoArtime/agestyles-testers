@@ -1,0 +1,23 @@
+Vestido de lino 200
+Blusa de algodón bordada 200
+Guayabera clásica 200
+file:///home/runner/work/_temp/r.mjs:12
+ console.log("detalle",JSON.stringify(await j(A+"/admin/agestyles/product-changes/"+x.id,0,a)).slice(0,900));
+                                                                                      ^
+
+TypeError: Cannot read properties of undefined (reading 'id')
+    at file:///home/runner/work/_temp/r.mjs:12:87
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.18.0
+NO ENCONTRADO: ver qué cambia
+NO ENCONTRADO: Rechazar
+NO ENCONTRADO: Rechazar
+Stock bajo | «Pantalón chino · XL» tiene pocas unidades (2 unidades).
+Stock bajo | «Pantalón chino · L» tiene pocas unidades (3 unidades).
+Stock bajo | «Pantalón chino · M» tiene pocas unidades (3 unidades).
+Producto agotado | «Pantalón chino · S» se ha quedado sin unidades.
+Stock bajo | «Guayabera clásica · XL» tiene pocas unidades (1 unidad).
+Stock bajo | «Guayabera clásica · S» tiene pocas unidades (2 unidades).
+
+[salida 0]
