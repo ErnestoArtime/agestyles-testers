@@ -1,0 +1,105 @@
+* Cerrar [0,0 1080x2400]
+* Cerrar [923,327 115x116]
+  Camisa de prueba lab [42,1390 734x74]
+* Guardar Camisa de prueba lab en favoritos [791,1370 116x116]
+* Compartir Camisa de prueba lab [923,1370 115x116]
+  desde 20,00 USD [42,1501 367x71]
+  ≈ 19.400 CUP [435,1515 215x47]
+* Información sobre la tasa de cambio [658,1502 68x68]
+  Camisa de algodon para el laboratorio, manga corta y corte recto. [42,1603 996x112]
+  Talla de camiseta · Elige una opción [42,1747 996x54]
+  Talla de camiseta [42,1822 996x126]
+* S [42,1822 126x126]
+  S [94,1859 22x51]
+* M · Agotada [189,1822 278x126]
+  M · Agotada [228,1859 199x51]
+* XXL [488,1822 145x126]
+  XXL [527,1859 66x51]
+* Ver ficha completa [42,1990 996x115]
+  Ver ficha completa [42,2022 312x51]
+*! Reducir cantidad [42,2185 116x115]
+  1 [157,2212 95x61]
+* Aumentar cantidad [252,2185 116x115]
+* Elige talla de camiseta [399,2180 639x126]
+  Elige talla de camiseta [505,2214 426x57]
+* Cerrar [0,0 1080x2400]
+* Cerrar [923,327 115x116]
+  Camisa de prueba lab [42,1390 734x74]
+* Guardar Camisa de prueba lab en favoritos [791,1370 116x116]
+* Compartir Camisa de prueba lab [923,1370 115x116]
+  desde 20,00 USD [42,1501 367x71]
+  ≈ 19.400 CUP [435,1515 215x47]
+* Información sobre la tasa de cambio [658,1502 68x68]
+  Camisa de algodon para el laboratorio, manga corta y corte recto. [42,1603 996x112]
+  Talla de camiseta · Elige una opción [42,1747 996x54]
+  Talla de camiseta [42,1822 996x126]
+* S [42,1822 126x126]
+  S [94,1859 22x51]
+* M · Agotada [189,1822 278x126]
+  M · Agotada [228,1859 199x51]
+* XXL [488,1822 145x126]
+  XXL [527,1859 66x51]
+* Ver ficha completa [42,1990 996x115]
+  Ver ficha completa [42,2022 312x51]
+*! Reducir cantidad [42,2185 116x115]
+  1 [157,2212 95x61]
+* Aumentar cantidad [252,2185 116x115]
+* Elige talla de camiseta [399,2180 639x126]
+  Elige talla de camiseta [505,2214 426x57]
+DEMO-MODA-MALECON-VESTIDO-LINO-1 3 35.5
+DEMO-MODA-MALECON-VESTIDO-LINO-2 5 32
+DEMO-MODA-MALECON-VESTIDO-LINO-3 2 32
+DEMO-MODA-MALECON-VESTIDO-LINO-4 0 32
+DEMO-MODA-MALECON-BLUSA-ALGODON-1 4 18
+DEMO-MODA-MALECON-BLUSA-ALGODON-2 6 18
+DEMO-MODA-MALECON-BLUSA-ALGODON-3 1 18
+DEMO-MODA-MALECON-BLUSA-ALGODON-4 2 18
+DEMO-MODA-MALECON-BLUSA-ALGODON-5 0 18
+DEMO-MODA-MALECON-BLUSA-ALGODON-6 3 18
+DEMO-MODA-MALECON-GUAYABERA-1 2 40
+DEMO-MODA-MALECON-GUAYABERA-2 4 40
+DEMO-MODA-MALECON-GUAYABERA-3 4 40
+DEMO-MODA-MALECON-GUAYABERA-4 1 40
+DEMO-MODA-MALECON-PANTALON-CHINO-1 0 27
+DEMO-MODA-MALECON-PANTALON-CHINO-2 3 27
+DEMO-MODA-MALECON-PANTALON-CHINO-3 5 27
+DEMO-MODA-MALECON-PANTALON-CHINO-4 2 27
+DEMO-MODA-MALECON-SOMBRERO-YAREY-1 9 15
+AS-BKG8YFZM 1 20
+AS-5E2QET0V 4 22.5
+{"id":"og_01MAV470Z9HCP42FFR10FF8E4B","orders":[{"id":"order_01MAV470ZHXBXAFNPY78PR07AD","display_id":1,"seller":{"id":"sel_01MAV2FQGERT03WZM2EQ52FWP5"}}]} [ 'Recogida en tienda 0', 'Entrega a domicilio 3' ]
+{
+  id: 'order_01MAV470ZHXBXAFNPY78PR07AD',
+  display_id: 1,
+  total: 57.5,
+  status: 'pending',
+  version: 1,
+  payment_collections: [
+    {
+      id: 'pay_col_01MAV470S53RRQZ313CRQ2BZP8',
+      currency_code: 'usd',
+      completed_at: null,
+      status: 'authorized',
+      metadata: null,
+      raw_amount: [Object],
+      raw_authorized_amount: [Object],
+      raw_captured_amount: [Object],
+      raw_refunded_amount: [Object],
+      created_at: '2026-12-27T06:50:07.525Z',
+      updated_at: '2026-12-27T06:50:07.880Z',
+      deleted_at: null,
+      payment_sessions: [Array],
+      payments: [Array],
+      amount: 57.5,
+      authorized_amount: 57.5,
+      captured_amount: 0,
+      refunded_amount: 0
+    }
+  ],
+  fulfillments: [],
+  payment_status: 'authorized',
+  fulfillment_status: 'not_fulfilled'
+}
+201
+{"id":"og_01MAV472HGANQHVX3S5B4YC3F7","orders":[{"id":"order_01MAV472HNNDPN7RHW7Z6NKC0K","display_id":2,"seller":{"id":"sel_01MAV2FQGERT03WZM2EQ52FWP5"}}]}
+[salida 0]
