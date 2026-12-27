@@ -1,0 +1,11 @@
+  Finalizar compra [189,166 400x71]
+*F Nombre [42,653 483x126]
+*F Apellido [556,653 483x126]
+*F Calle, número y entrecalles [42,863 996x126]
+*F Número de teléfono [42,1611 996x126]
+*F Correo electrónico [42,1405 996x126]
+*F PepeInvitado [42,1791 483x126]
+*F San Rafael 5 [556,1791 483x126]
+*F xx [42,1948 996x122]
+* Navigate up | Finalizar compra | Paso 1 de 3: Entrega | 1 | Entrega | 2 | Envío | 3 | Pago | *F pepe@malo | Escribe un correo válido, por ejemplo nombre@ejemplo.com. | Dirección de envío | *F PepeInvitado | *F San Rafael 5 | *F xx | Municipio de La Habana | * Municipio de La Habana, Centro Habana | Centro Habana | Ubicación en el mapa (opcional). Algunas tiendas calculan la entrega por distancia. | * Marcar en el mapa | * Usar mi ubicación | *F Número de teléfono | Escribe un número de teléfono. | Usar misma dirección para facturación | Revisa 2 campos. Escribe un correo válido, por ejemplo nombre@ejemplo.com. | * Continuar | 
+[salida 0]
