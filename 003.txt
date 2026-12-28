@@ -1,0 +1,5 @@
+* Cerrar el mensaje [0,0 1080x2400]
+* Salir sin guardar [117,1282 847x126]
+* Seguir editando [117,1434 847x126]
+
+[salida 0]
