@@ -1,0 +1,25 @@
+0
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  No hay conexión con AgeStyles [90,318 900x79]
+  Tu sesión sigue abierta. Entraremos en cuanto haya conexión. [90,423 900x122]
+* Reintentar [90,588 900x126]
+  Reintentar [441,622 196x57]
+* Vender sin conexión [90,740 900x126]
+  Vender sin conexión [382,774 382x57]
+0|||
+|3
+  Vestido de lino · XL [239,1879 476x54]
+  Quedan 3 · DEMO-MODA-MALECON-VESTIDO-LINO-4 [239,1933 476x43]
+  32,00 USD [745,1901 170x51]
+* Añadir Blusa de algodón bordada · S / Blanco, quedan 4 [45,2011 990x187]
+  Blusa de algodón bordada · S / Blanco [239,2033 476x101]
+  18,00 USD [745,2079 170x51]
+  Quedan 4 · DEMO-MODA-MALECON-BLUSA-ALGODON-1 [239,2134 476x43]
+* Añadir Blusa de algodón bordada · M / Blanco, quedan 6 [45,2198 990x187]
+  Blusa de algodón bordada · M / Blanco [239,2220 476x101]
+  18,00 USD [745,2266 170x51]
+  Quedan 6 · DEMO-MODA-MALECON-BLUSA-ALGODON-2 [239,2321 476x43]
+* Añadir Blusa de algodón bordada · L / Blanco, quedan 1 [45,2385 990x15]
+
+[salida 0]
