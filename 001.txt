@@ -1,0 +1,221 @@
+
+33. Trae tu catálogo
+  ✔ sin sesión no se puede pedir
+  ✔ un gestor no puede pedirlo ni verlo
+  ✔ solo lectura tampoco, ni en otra tienda
+  ✔ un enlace javascript se rechaza
+  ✔ doble toque al crear: una sola solicitud
+  ✔ no se envía vacía si no hay enlaces ni archivos
+  ✔ doble toque al subir: un solo archivo
+  ✔ sube un PDF de 9 MB
+  ✔ un programa disfrazado de PDF se rechaza
+  ✔ otra tienda no puede subir ni leer
+  ✔ administración no ve lo que no se ha enviado
+  ✔ se envía, también con doble toque
+  ✔ administración recibe un solo aviso
+  ✔ no se puede abrir otra a la vez
+  ✔ lo enviado ya no se quita
+  ✔ aparece en la lista con sus cantidades y sin contenido
+  ✔ el resumen cuenta los pendientes
+  ✔ la descarga es idéntica
+  ✔ y es privada: adjunto, nosniff y no-store
+  ✔ la tienda descarga lo suyo; un gestor o alguien sin sesión, no
+  ✔ una tienda no entra en las rutas de administración
+  ✔ pedir información exige decir cuál
+  ✔ falta información, con doble toque
+  ✔ la tienda recibe el aviso
+  ✔ la tienda responde
+  ✔ vuelve a preparación y no se repite ningún mensaje
+  ✔ otra tienda no puede responder ni cancelar
+  ✔ doble toque al preparar: dos creados y dos que ya estaban
+  ✔ son borradores, uno de cada
+  ✔ con sus existencias
+  ✔ la tienda ve el precio y las existencias en su ficha
+  ✔ el comprador aún no lo ve
+  ✔ el titular lo publica
+  ✔ una tienda no puede usar la ruta de preparar
+  ✔ el SKU de otra tienda no choca
+  ✔ CUP pasa a USD con la tasa de la tienda
+  ✔ con el plan lleno avisa y no crea
+  ✔ la tienda puede cancelar, y repetirlo no falla
+  ✔ lista: se cierra
+  ✔ cerrada no admite respuestas, archivos ni productos
+  ✔ y la tienda puede abrir otra
+
+34. Opiniones con pedido entregado
+  ✔ hay un producto con existencias
+  ✔ compra
+  ✔ sin entregar no se puede opinar y lo explica
+  ✔ se entrega la mitad
+  ✔ con la mitad no se invita ni se puede opinar
+  ✔ se entrega el resto
+  ✔ una sola invitación a opinar
+  ✔ el pedido ofrece el producto y la tienda, y dice cómo se firma
+  ✔ sin sesión no
+  ✔ otro comprador no ve el pedido ni opina
+  ✔ ni sobre algo que no está en el pedido
+  ✔ la nota va de 1 a 5
+  ✔ las rutas de Mercur están cerradas
+  ✔ doble toque: una sola opinión
+  ✔ devuelve la opinión
+  ✔ también opina de la tienda
+  ✔ se publica firmada con nombre e inicial, sin nada más
+  ✔ la tienda tiene su media
+  ✔ la tienda recibe un aviso por opinión
+  ✔ la cambia y sale como «Comprador»
+  ✔ la tienda la ve entre las pendientes, sin el pedido
+  ✔ otra tienda no la ve ni la responde
+  ✔ solo lectura las ve, pero no responde ni denuncia
+  ✔ el almacén no entra
+  ✔ sin sesión tampoco
+  ✔ doble toque al responder
+  ✔ corrige su respuesta
+  ✔ el comprador recibe un solo aviso
+  ✔ la tienda no puede ocultar
+  ✔ denuncia, y sigue a la vista
+  ✔ administración la ve la primera
+  ✔ ocultar pide un motivo
+  ✔ se oculta y deja de contar
+  ✔ el comprador lee el motivo
+  ✔ reescribirla no la devuelve
+  ✔ administración la vuelve a mostrar
+  ✔ la tarjeta del catálogo trae la media
+  ✔ sin opiniones la tarjeta no trae nada
+  ✔ pasados 30 días ya no se cambia
+  ✔ la de la tienda iba firmada
+  ✔ borra su cuenta
+  ✔ la opinión se queda como «Comprador»
+  ✔ con la cuenta borrada ya no se opina
+
+35. Rebaja con fechas y precio por cantidad
+  ✔ hay una oferta con existencias
+  ✔ sin sesión no
+  ✔ solo lectura no
+  ✔ otra tienda no
+  ✔ y nada ha cambiado
+  ✔ rechaza: sin fecha de fin
+  ✔ rechaza: más de 90 días
+  ✔ rechaza: fecha pasada
+  ✔ rechaza: más cara que la normal
+  ✔ rechaza: porcentaje imposible
+  ✔ doble toque: una sola rebaja
+  ✔ la oferta cuesta un 20 % menos
+  ✔ el catálogo lo enseña al momento, con el precio de antes
+  ✔ y tiene filtro de rebajas
+  ✔ el público ve el precio normal real y la fecha
+  ✔ Productos lo señala
+  ✔ rechaza una cantidad más cara
+  ✔ guarda desde 3 unidades
+  ✔ una unidad: precio rebajado
+  ✔ tres unidades: precio por cantidad
+  ✔ al bajar a dos vuelve a la rebaja
+  ✔ al añadir otra suma tres y baja
+  ✔ el pedido cobra el precio rebajado
+  ✔ el cupón descuenta sobre él
+  ✔ con un precio normal menor manda el normal
+  ✔ subir el precio no infla el «antes»
+  ✔ sigue rebajado hasta su hora
+  ✔ al acabar, el catálogo vuelve al precio normal
+  ✔ no cobra el precio caducado y lo explica
+  ✔ el carrito ya enseña el normal
+  ✔ al confirmar de nuevo compra al precio normal
+  ✔ repetir la confirmación devuelve el mismo pedido
+  ✔ terminar antes de tiempo, también con doble toque
+  ✔ una futura no se aplica ni se publica
+
+36. Caja sin internet
+  ✔ la app sabe qué persona vende
+  ✔ el catálogo que se guarda trae precio, SKU y existencias
+  ✔ y la tasa se puede leer
+  ✔ dos envíos de la misma venta son una
+  ✔ y descuentan una sola vez
+  ✔ queda con la hora a la que se cobró
+  ✔ y con el precio cobrado
+  ✔ el movimiento lleva la misma hora y dice que fue sin conexión
+  ✔ sale en los informes de su día
+  ✔ con el reloj adelantado se guarda la hora de verdad
+  ✔ una hora futura se rechaza
+  ✔ más de 7 días se rechaza
+  ✔ sin existencias se rechaza con el motivo
+  ✔ un producto retirado se rechaza
+  ✔ no se envía como otra persona
+  ✔ ni a otra tienda
+  ✔ solo lectura no puede vender
+  ✔ sin sesión tampoco
+  ✔ nada de eso movió existencias
+  ✔ el gestor no lee la venta de la dueña repitiendo su clave
+  ✔ corregida y reenviada con la misma clave, se registra
+  ✔ una app anterior sigue vendiendo
+
+37. Foto con precio y enlace con una selección
+  ✔ sale un JPEG de 1080×1350
+  ✔ los ajustes cambian la imagen
+  ✔ quien solo consulta también puede
+  ✔ no se hace la de otra tienda
+  ✔ ni con la cuenta de una tienda y el id de otra
+  ✔ ni sin sesión
+  ✔ el enlace enseña solo los marcados, en su orden
+  ✔ con precio y su forma de comprar
+  ✔ uno inventado no enseña toda la tienda
+
+38. Clientes
+  ✔ se añade a mano y el doble toque deja una
+  ✔ otro nombre con ese teléfono avisa
+  ✔ sin teléfono válido no se guarda
+  ✔ compra dos veces
+  ✔ se une a la ficha con sus pedidos y su gasto
+  ✔ se busca por nombre
+  ✔ no enseña el correo
+  ✔ el cancelado no cuenta
+  ✔ ordena por gasto
+  ✔ la nota se cambia
+  ✔ la ficha lista sus pedidos
+  ✔ otra tienda no la ve ni la abre
+  ✔ ni usando el id de la tienda ajena
+  ✔ solo lectura ve pero no escribe
+  ✔ almacén no entra
+  ✔ sin sesión tampoco
+  ✔ titular exporta el CSV
+  ✔ quien no administra no exporta
+  ✔ el comprador borra su cuenta
+  ✔ con un pedido en camino sigue en la lista
+  ✔ otra compradora compra
+  ✔ al anonimizarse desaparecen la ficha y la nota
+
+39. Ayudas con IA: borradores desde fotos, texto para anunciar y lector de catálogos
+  ✔ el estado dice cuántos usos quedan
+  ✔ doble toque: los dos responden con el mismo borrador
+  ✔ solo existe uno, con una sola oferta
+  ✔ guarda precio y existencias
+  ✔ repetir el intento no crea ni cambia el precio
+  ✔ el mismo intento en otra tienda es otro producto
+  ✔ precio 0 se rechaza sin crear nada
+  ✔ solo lectura no puede crear
+  ✔ sin sesión tampoco
+  ✔ el alta de siempre sigue publicando
+  ✔ la foto tiene que ser de AgeStyles, o la IA no está configurada
+  ✔ el gestor no puede usar la IA
+  ✔ solo lectura tampoco
+  ✔ sin sesión tampoco
+  ✔ nada de eso gastó el cupo
+  ✔ un borrador no se anuncia
+  ✔ la dueña lo publica
+  ✔ sin IA sale igual, con nombre, precio en USD y CUP y enlace
+    *Tenis desde foto*
+    Tenis blancos.
+    Precio: 12,50 USD (≈ 12.125 CUP)
+    https://catalogo.eav-labs.com/productos/tenis-desde-foto
+  ✔ otra tienda no puede anunciarlo
+  ✔ más de 10 se rechaza
+  ✔ el gestor no puede
+  ✔ sin sesión tampoco
+  ✔ no se lee antes de enviarla
+  ✔ una tienda no puede leer catálogos
+  ✔ sin sesión tampoco
+  ✔ un archivo que no es PDF ni foto se rechaza
+  ✔ 40 páginas se rechazan
+  ✔ sin IA configurada lo dice en español
+  ✔ nada de eso gastó el tope diario
+
+200 bien, 0 mal
+[salida 0]
