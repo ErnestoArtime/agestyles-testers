@@ -1,0 +1,23 @@
+LAB=/home/runner/work/agestyles-testers/agestyles-testers
+AGENT_BRIEF.md
+LICENSE
+NOTICE
+PRIVACY.md
+README.md
+SECURITY.md
+SYSTEM_PROMPT.md
+agestyles
+briefs
+business.apk
+buyer.apk
+personas.json
+results_public.pem
+scripts
+skills
+src
+traces
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 2374 ms
+[salida 0]
