@@ -1,0 +1,3 @@
+tel abre negocio; sleep 6; entra.sh moda-malecon | tail -1; sleep 4; tel tap Más; sleep 3; tel foto a; tel tap "Abrir menú"; sleep 2; tel tap "Configurar tienda"; sleep 1; tel tap "Moneda y tasa"; sleep 4; tel foto b; tel tap Volver; sleep 2; tel tap Pedidos; sleep 4; tel tap "Ver Pedido #4"; sleep 4; tel foto c; tel tap Cerrar; tel tap Productos; sleep 4; tel tap Guayabera; sleep 4; tel foto d; tel atras
+adb shell cmd uimode night yes; sleep 2; tel tap Inventario; sleep 4; tel foto e; adb shell settings put system font_scale 1.3; sleep 3; tel tap Pedidos; sleep 3; tel tap "Ver Pedido #4"; sleep 4; tel foto f; adb shell settings put system font_scale 1.0; adb shell cmd uimode night no
+hoja h.jpg a.jpg b.jpg c.jpg d.jpg e.jpg f.jpg; tel fallos
