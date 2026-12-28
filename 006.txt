@@ -1,0 +1,22 @@
+*! Confirmar pedido cobrado [82,1920 918x126]
+  Confirmar pedido cobrado [305,1956 471x54]
+  Guardada en este teléfono. Se enviará sola cuando haya conexión. [42,2038 996x163]
+  Guardada en este teléfono. Se enviará sola cuando haya conexión. [160,2072 834x94]
+* Sin conexión. 1 venta por enviar en este teléfono. [110,2221 684x115]
+  Sin conexión. 1 venta por enviar en este teléfono. [110,2225 684x106]
+* Reintentar [820,2221 218x115]
+  Reintentar [841,2253 176x51]
+en servidor: 0
+07:50:38
+  Precios de hoy, 7:49. Sin conexión puedes seguir vendiendo: las ventas se guardan aquí. [42,443 996x106]
+* Añadir Vestido de lino · S, quedan 3 [45,1251 990x169]
+  Quedan 3 · DEMO-MODA-MALECON-VESTIDO-LINO-1 [239,1342 476x43]
+* Añadir Vestido de lino · M, quedan 4 [45,1420 990x169]
+1|32|2026-12-28 07:50:30.262+00|2026-12-28 07:51:58.307+00
+Venta directa · hecha sin conexión|4|2026-12-28 07:50:30.262+00
+* Añadir Vestido de lino · S, quedan 3 [45,1335 990x169]
+  Quedan 3 · DEMO-MODA-MALECON-VESTIDO-LINO-1 [239,1426 476x43]
+* Añadir Vestido de lino · M, quedan 4 [45,1504 990x169]
+  Quedan 4 · DEMO-MODA-MALECON-VESTIDO-LINO-2 [239,1595 476x43]
+
+[salida 0]
