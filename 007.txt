@@ -1,0 +1,22 @@
+Performing Incremental Install
+Success
+Install command complete in 2030 ms
+NO APARECE: Gestiona
+  Rebaja (%) [42,1472 996x51]
+*F 20 [42,1538 996x126]
+  Cuánto dura [42,1696 996x51]
+* 3 días [42,1763 178x126]
+  3 días [81,1800 99x51]
+* 7 días [241,1763 178x126]
+  7 días [280,1800 99x51]
+*+ 15 días [440,1763 199x126]
+ + 15 días [479,1800 121x51]
+* 30 días [660,1763 199x126]
+  30 días [699,1800 120x51]
+* Otras fechas [42,1910 287x126]
+  Otras fechas [81,1947 208x51]
+  Dura hasta el final de ese día en La Habana, 90 días como máximo, y termina sola. La Tienda enseña tachado tu  [42,2067 996x80]
+* Editar producto [42,2180 996x126]
+  Editar producto [429,2214 290x57]
+
+[salida 0]
