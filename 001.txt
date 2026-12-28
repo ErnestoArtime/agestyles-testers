@@ -1,0 +1,6 @@
+UPDATE 1
+UPDATE 1
+SIN CAMPO 0 0
+NO ENCONTRADO: Guardar
+
+[salida 0]
