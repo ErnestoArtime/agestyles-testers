@@ -370,4 +370,24 @@ await bloque("26. Dos decisiones a la vez sobre una categoría", async () => {
   const d = await Promise.all([1, 2].map(() => P(`${A}/admin/agestyles/category-requests/${id}`, { action: "approve", name, parent_id: null }, admin))); ok("se crea una sola", d.filter((x) => x.s === 200).length === 1 && sql(`select count(*) from product_category where name='${name}' and deleted_at is null`) === "1", d);
 });
 
+await bloque("27. La tienda registra que cobró en mano", async () => {
+  const u = (id) => `${N}/vendor/agestyles/orders/${id}/collect`, estado = async (id, t = moda) => (await pide(`${N}/vendor/agestyles/order-payments?order_id=${id}`, { h: t.h })).d.order_payments?.[0];
+  const o = (await ofertas(moda.id)).filter((x) => x.inventory_quantity >= 3)[0]; const x = await compra(ana, [[o, 1]], { codigo: "DEMOMODA" }); if (!ok("compra con código de gestor", !!x.grupo, x.fin?.d ?? x.error)) return; await espera(6);
+  const id = pedidoDe(x.grupo, moda).id; const saldo = async () => { const s = (await pide(N + "/vendor/agestyles/commissions/balance", { h: gestor.h })).d; return Number(s.balance ?? 0); }; const s0 = await saldo();
+  ok("otra tienda no puede", (await P(u(id), { method: "cash" }, bodega.h)).s === 404); ok("solo lectura tampoco", (await P(u(id), { method: "cash" }, lectura.h)).s === 403); ok("pide la forma de pago", (await P(u(id), {}, moda.h)).s === 400);
+  const r = await Promise.all([1, 2].map(() => P(u(id), { method: "cash" }, moda.h))); ok("doble toque: un solo cobro", r.every((a) => a.s === 200) && r.filter((a) => a.d.changed).length === 1 && sql(`select count(*) from agestyles_manual_payment where order_id='${id}'`) === "1", r);
+  const e = await estado(id); ok("queda quién, cómo y cuándo", e?.status === "verified" && e.collected?.by && e.collected.method === "cash" && !!e.collected.at, e); ok("administración lo ve también", !!(await pide(`${A}/admin/agestyles/order-payments?order_id=${id}`, { h: admin })).d.order_payments?.[0]?.collected);
+  await espera(8); const s1 = await saldo(); ok("el gestor recibe su comisión (8 %)", Math.abs(s1 - s0 - o.calculated_price.calculated_amount * 0.08) < 0.02, { s0, s1 }); ok("ya no se puede cancelar", (await P(`${N}/vendor/agestyles/orders/${id}/cancel`, {}, moda.h)).s === 400);
+  const y = await compra(ana, [[o, 1]]); const id2 = pedidoDe(y.grupo, moda).id; await P(`${L}/store/orders/${id2}/manual-payments`, { amount: 1, currency_code: "usd", method: "cash", reference: "A cuenta" }, ana.h); const q = await P(u(id2), { method: "cash" }, moda.h); ok("con un comprobante parcial del comprador lo explica", q.s === 400 && /otro importe/.test(q.d.message ?? ""), q);
+  const z = await compra(ana, [[o, 1]]); const id3 = pedidoDe(z.grupo, moda).id; ok("se cancela uno sin cobrar", (await P(`${N}/vendor/agestyles/orders/${id3}/cancel`, {}, moda.h)).s === 200); ok("y uno cancelado no se cobra", (await P(u(id3), { method: "cash" }, moda.h)).s === 400);
+});
+
+await bloque("28. Recoger sin escribir una dirección", async () => {
+  const o = (await ofertas(moda.id)).filter((x) => x.inventory_quantity >= 1)[0]; let c = (await P(L + "/store/carts", { region_id: region }, ana.h)).d.cart; await P(`${L}/store/carts/${c.id}/line-items`, { offer_id: o.id, quantity: 1 }, ana.h);
+  const antes = (await pide(`${L}/store/agestyles/shipping-options?cart_id=${c.id}`, { h: ana.h })).d; const lista = antes.shipping_options?.[moda.id] ?? []; ok("antes de la dirección ya se sabe si hay recogida", lista.some((x) => /recogida/i.test(x.name) && typeof x.amount === "number"), antes);
+  const a = { first_name: "Ana", last_name: "Prueba", address_1: "Recogida en la tienda", city: "La Habana", province: "La Habana", country_code: "cu", phone: "51234567", metadata: { location: null } }; ok("acepta los datos de quien recoge", (await P(`${L}/store/carts/${c.id}`, { email: ana.email, shipping_address: a, billing_address: a }, ana.h)).s === 200);
+  const r = (await pide(`${L}/store/agestyles/shipping-options?cart_id=${c.id}`, { h: ana.h })).d.shipping_options[moda.id].find((x) => /recogida/i.test(x.name)); await P(`${L}/store/carts/${c.id}/shipping-methods`, { option_id: r?.id }, ana.h);
+  const pc = (await P(L + "/store/payment-collections", { cart_id: c.id }, ana.h)).d.payment_collection; await P(`${L}/store/payment-collections/${pc.id}/payment-sessions`, { provider_id: "pp_system_default" }, ana.h); const f = await P(`${L}/store/carts/${c.id}/complete`, {}, ana.h); ok("la compra termina", !!f.d.order_group, f);
+});
+
 console.log(`\n${bien} bien, ${malos.length} mal`); for (const m of malos) console.log(" ✖", m);
