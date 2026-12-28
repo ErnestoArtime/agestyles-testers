@@ -1,0 +1,2 @@
+tel tap "Compartir fotos con precio"; sleep 2; tel tap "Vestido de lino"; tel tap "Guayabera"; tel foto a; tel ui | grep "^\*" | grep -i "compart\|marcad"; tel tap Compartir; sleep 7; tel foto b; tel baja 1; tel foto c; tel tap Enlace; sleep 2; tel foto d; tel tap Cerrar; sleep 2; adb shell input keyevent 4; sleep 1; tel tap Productos; sleep 3; tel ui | grep -q "Dejar\|Cancelar" && tel tap Cancelar; tel tap "Vestido de lino"; sleep 4; tel baja 2; tel foto e; tel tap Rebaja; sleep 2; tel foto f; tel ui | tail -30
+hoja h.jpg a.jpg b.jpg c.jpg d.jpg e.jpg f.jpg; tel fallos
