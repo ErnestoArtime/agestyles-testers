@@ -1,0 +1,1 @@
+tel abre tienda; sleep 5; tel foto a; tel baja 1; tel foto b; tel ui | grep -i "rebaj\|antes\|estrella\|opini\| de 5" | head; tel tap "Guayabera" ; sleep 5; tel foto c; tel baja 1; tel foto d; tel ui | tail -25; hoja h.jpg a.jpg b.jpg c.jpg d.jpg; tel fallos
