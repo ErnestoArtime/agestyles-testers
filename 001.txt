@@ -1,0 +1,36 @@
+
+23. Añadir una talla de la lista a un producto
+  ✔ hay una lista de tallas
+  ✔ se crea con dos tallas
+  ✔ admite una tercera
+  ✔ tiene tres
+  ✔ una retirada se puede reponer
+  ✔ una que no existe se explica
+
+24. Cupón con mínimo: bajar la cantidad después
+  ✔ se aplica con dos
+  ✔ con una ya no deja comprar con descuento
+  ✔ la app lo quita y avisa
+  ✔ y la compra termina sin él
+
+27. La tienda registra que cobró en mano
+  ✔ compra con código de gestor
+  ✔ otra tienda no puede
+  ✔ solo lectura tampoco
+  ✔ pide la forma de pago
+  ✔ doble toque: un solo cobro
+  ✔ queda quién, cómo y cuándo
+  ✔ administración lo ve también
+  ✔ el gestor recibe su comisión (8 %)
+  ✔ ya no se puede cancelar
+  ✔ con un comprobante parcial del comprador lo explica
+  ✔ se cancela uno sin cobrar
+  ✔ y uno cancelado no se cobra
+
+28. Recoger sin escribir una dirección
+  ✔ antes de la dirección ya se sabe si hay recogida
+  ✔ acepta los datos de quien recoge
+  ✔ la compra termina
+
+25 bien, 0 mal
+[salida 0]
