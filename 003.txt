@@ -1,0 +1,6 @@
+* Navigate up [0,128 147x147]
+*+ Recogida en tienda, Gratis [42,1195 996x207]
+* Atrás [53,2180 471x126]
+* Ir al pago [556,2180 472x126]
+
+[salida 0]
