@@ -1,0 +1,1 @@
+entra.sh moda-malecon | tail -1; tel espera Accesos 40; sleep 2; tel tap Pedidos; sleep 4; tel ui | grep "^\*" | head -14; tel tap "Nuevo pedido"; sleep 5; tel foto a; tel ui | grep "^\*" | head -24; adb shell cmd connectivity airplane-mode enable; sleep 4; tel foto b; tel ui | head -40; hoja h.jpg a.jpg b.jpg; tel fallos
