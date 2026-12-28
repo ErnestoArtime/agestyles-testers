@@ -1,0 +1,4 @@
+q() { docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c "$1"; }
+E=$(q "select c.email from customer c join \"order\" o on o.customer_id=c.id join order_item i on i.order_id=o.id where i.delivered_quantity>=i.quantity and c.has_account order by o.created_at desc limit 1"); echo "$E"
+tel abre tienda; sleep 5; tel tap Cuenta; sleep 3; tel tap "Iniciar sesión"; sleep 3; tel campo 0 "$E"; tel campo 1 "Laboratorio-2026"; adb shell input keyevent 4; sleep 1; tel xy 540 1328; sleep 7; tel tap "Ver todos"; sleep 4; tel foto a; tel ui | grep "^\*" | cut -c1-120 | head -12; tel tap "Entregado" || tel xy 540 600; sleep 5; tel foto b; tel baja 2; tel foto c; tel ui | grep -i "opin\|parecido" | head; tel tap Opinar || tel tap Cambiar; sleep 3; tel foto d; tel ui | grep "^\*" | cut -c1-90
+hoja h.jpg a.jpg b.jpg c.jpg d.jpg; tel fallos
