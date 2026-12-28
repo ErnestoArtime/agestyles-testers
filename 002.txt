@@ -1,0 +1,10 @@
+* Volver [11,143 126x126]
+* Notificaciones, 6 sin leer [813,149 116x115]
+* Abrir menú de navegación [954,143 126x126]
+*+ Llevo pedidos a domicilio [877,532 122x71]
+*F 3.5 [82,746 683x126]
+* Guardar [786,2185 252x126]
+Night mode: yes
+Night mode: no
+
+[salida 0]
