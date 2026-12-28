@@ -1,0 +1,7 @@
+agotado DEMO-MODA-MALECON-VESTIDO-LINO-4 prod_01MAXRSQ1PW2FYMC2CR092V74Z moda existencias { fisico: 0, reservado: 0 }
+admin 404 {"message":"Route not available"}
+sin elegirlo {"s":404,"d":{"type":"not_found","message":"Este producto no ofrece avisos de reposición."}}
+tienda {"s":200,"d":{"products":[{"id":"prod_01MAXRSQH0269ZSE0E5RNCPGR9","title":"Blusa de algodón bordada","thumbnail":"http://10.0.2.2:8787/media/1798442913673-demo-moda-malecon-blusa-algodon.webp","sold_out":false,"sold_out_options":["M / Azul"],"enabled":false,"waiting":0,"total":0,"recent":0,"last_request_at":null,"variants":[]},{"id":"prod_01MAXRSRPFQMEVHGH3754602Y9","title":"Pantalón chino","thumbnail":"http://10.0.2.2:8787/media/1798442914040-demo-moda-malecon-pantalon-chino.webp","sold_out":fa
+la tienda lo elige {"s":200,"d":{"product_id":"prod_01MAXRSQ1PW2FYMC2CR092V74Z","enabled":true}}
+elegido {"s":200,"d":{"requests":[{"product_id":"prod_01MAXRSQ1PW2FYMC2CR092V74Z","variant_id":"variant_01MAXRSQ4B9D6RGPSSWBM0ADHN"}]}}
+[salida 0]
