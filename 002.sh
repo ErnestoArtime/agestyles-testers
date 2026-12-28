@@ -1,0 +1,5 @@
+API=http://127.0.0.1:19081; K=pk_1ab0000000000000000000000000000000000000000000000000000000000001; E=marta@lab.example; PW=Laboratorio-2026
+J=$(curl -s -XPOST $API/auth/customer/emailpass/register -H 'content-type: application/json' -d "{\"email\":\"$E\",\"password\":\"$PW\"}" | grep -oE '"token":"[^"]+' | cut -d'"' -f4)
+curl -s -o /dev/null -w "alta %{http_code}\n" -XPOST $API/store/customers -H "authorization: Bearer $J" -H "x-publishable-api-key: $K" -H 'content-type: application/json' -d "{\"email\":\"$E\",\"first_name\":\"Marta\",\"last_name\":\"Prueba\"}"
+tel abre tienda; sleep 4; tel tap Cuenta; sleep 3; tel tap "Iniciar sesión"; sleep 3; tel campo 0 "$E"; tel campo 1 "$PW"; adb shell input keyevent 4; sleep 1; tel ui | grep "^\*" | tail -6; tel tap "Iniciar sesión" 0 || tel tap Entrar; sleep 6; tel foto a; tel tap "Datos personales"; sleep 3; tel baja 1; tel foto b; tel tap "Borrar mi cuenta"; sleep 2; tel foto c; tel campo 0 "malamala"; adb shell input keyevent 4; sleep 1; tel tap "Borrar para siempre"; sleep 4; tel foto d
+tel ui | tail -14; hoja h.jpg a.jpg b.jpg c.jpg d.jpg; tel fallos
