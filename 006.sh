@@ -1,0 +1,2 @@
+adb shell pm clear com.eavlabs.agestyles.businesslab >/dev/null; tel abre negocio; tel campo 0 "admin@lab.example"; tel campo 1 "Laboratorio-2026"; adb shell input keyevent 4; sleep 1; tel tap Continuar; sleep 9; tel foto a; tel ui | grep "^\*" | cut -c1-90 | head -30; tel tap "Abrir menú"; sleep 2; tel ui | grep "^\*" | cut -c1-80 | head -40; tel tap "Catálogos por preparar"; sleep 4; tel foto b; tel xy 540 700; sleep 5; tel foto c; tel baja 1; tel foto d; tel baja 1; tel foto e; tel ui | grep "^\*" | cut -c1-100
+hoja h.jpg a.jpg b.jpg c.jpg d.jpg e.jpg; tel fallos
