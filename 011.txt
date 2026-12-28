@@ -1,0 +1,8 @@
+Night mode: yes
+  Pedidos [158,165 755x83]
+  Pedidos · 5 [42,795 996x61]
+* Ver Pedido #5 [63,901 954x319]
+  Pedido #5 [102,940 192x57]
+Night mode: no
+
+[salida 0]
