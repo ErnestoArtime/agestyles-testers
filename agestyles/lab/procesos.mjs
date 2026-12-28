@@ -164,7 +164,7 @@ await bloque("6. Gestor de venta: código, comisión y retiro", async () => {
 
 await bloque("7. Avísame cuando vuelva", async () => {
   const i = om.find((o) => o.inventory_quantity === 0) ?? (await ofertas(belleza.id)).find((o) => o.inventory_quantity === 0); if (!ok("hay un producto agotado", !!i)) return; const t = om.includes(i) ? moda : belleza;
-  await P(A + "/admin/agestyles/restock-alerts", { product_id: i.product_id, enabled: true }, admin);
+  await P(N + "/vendor/agestyles/restock-alerts", { product_id: i.product_id, enabled: true }, t.h);
   ok("el comprador pide el aviso", (await P(L + "/store/agestyles/restock-alerts", { product_id: i.product_id, variant_id: i.variant_id }, ana.h)).s === 200);
   const item = sql(`select i.id||'|'||l.location_id from inventory_item i join inventory_level l on l.inventory_item_id=i.id where i.sku='${i.sku}'`).split("|"); const antes = (await pide(L + "/store/agestyles/notifications?limit=50", { h: ana.h })).d;
   const mov = await P(N + "/vendor/agestyles/inventory-movements", { inventory_item_id: item[0], location_id: item[1], type: "alta", quantity: 3 }, t.h); ok("la tienda da de alta 3 unidades", mov.s < 300, mov);
