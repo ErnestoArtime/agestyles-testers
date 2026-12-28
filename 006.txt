@@ -1,0 +1,11 @@
+NO ENCONTRADO: Continuar
+NO ENCONTRADO: Abrir menú
+NO ENCONTRADO: Más
+NO ENCONTRADO: Cerrar sesión
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Gestiona tu tienda [90,318 900x79]
+  Entra con tu cuenta de equipo para continuar. [90,423 900x61]
+  Correo del equipo [90,558 900x51]
+
+[salida 0]
