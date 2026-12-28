@@ -1,0 +1,2 @@
+adb shell settings put system font_scale 1.3; tel cierra negocio; tel abre negocio; tel espera Accesos 40; tel tap Pedidos; sleep 5; tel tap "Ver Pedido #3"; sleep 5; tel foto a; tel baja 1; tel foto b; tel tap Cerrar; sleep 1; tel tap Productos; sleep 4; tel foto c; tel tap Inventario; sleep 4; tel baja 1; tel foto d
+hoja h.jpg a.jpg b.jpg c.jpg d.jpg; adb shell settings put system font_scale 1.0
