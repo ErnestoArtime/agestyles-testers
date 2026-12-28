@@ -1,0 +1,9 @@
+dirname: missing operand
+Try 'dirname --help' for more information.
+/home/runner
+error: apps/business-app/app/(tabs)/inventory.tsx: No such file or directory
+error: apps/business-app/app/(tabs)/orders.tsx: No such file or directory
+error: apps/business-app/components/operation-list.tsx: No such file or directory
+error: apps/business-app/components/product-sheet.tsx: No such file or directory
+bash: /home/runner/work/_temp/rehacer.sh: No such file or directory
+[salida 0]
