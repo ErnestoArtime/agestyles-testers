@@ -1,0 +1,9 @@
+q() { docker exec pg psql -U agestyles_lab -d agestyles_mercur_lab -XAt -c "$1"; }
+cat > $T/prep.mjs <<'E'
+E
+P=$(grep "demo-moda-malecon@" $T/cuentas.txt | grep -oE '"password":"[^"]+' | cut -d'"' -f4); K=pk_1ab0000000000000000000000000000000000000000000000000000000000001; J='content-type: application/json'; N=http://127.0.0.1:8787/negocio
+TK=$(curl -s -XPOST http://127.0.0.1:19081/auth/member/emailpass -H "$J" -d "{\"email\":\"agestylesdevelop+demo-moda-malecon@gmail.com\",\"password\":\"$P\"}" | grep -oE '"token":"[^"]+' | cut -d'"' -f4); SE=$(q "select id from seller where name like '%Moda Male%'"); 
+R=$(q "select o.product_id||' '||o.variant_id from offer o join product p on p.id=o.product_id where p.title='Guayabera clásica' and o.deleted_at is null limit 1"); set -- $R; FIN=$(date -d '+6 days' +%F)
+curl -s -XPOST $N/vendor/agestyles/products/$1/discounts -H "authorization: Bearer $TK" -H "x-seller-id: $SE" -H "$J" -d "{\"action\":\"sale\",\"variant_ids\":[\"$2\"],\"percent\":25,\"ends_on\":\"$FIN\"}" | head -c 400; echo
+curl -s -XPOST $N/vendor/agestyles/products/$1/discounts -H "authorization: Bearer $TK" -H "x-seller-id: $SE" -H "$J" -d "{\"action\":\"tiers\",\"variant_ids\":[\"$2\"],\"tiers\":[{\"min_quantity\":5,\"percent\":40}]}" | head -c 300; echo; q "select count(*), max(rating) from review where status='published'"; q "select distinct p.title from product_product_review_review l join product p on p.id=l.product_id join review r on r.id=l.review_id where r.status='published'"
+sleep 62; tel cierra tienda; tel abre tienda; sleep 5; tel ui | grep -i "rebaj" ; tel tap "Buscar productos" ; tel campo 0 "guayabera"; adb shell input keyevent 66; sleep 5; tel foto a; tel ui | grep -i "guayabera\|antes"; tel xy 280 1200; sleep 5; tel foto b; tel baja 1; tel foto c; tel baja 2; tel foto d; tel ui | tail -20; hoja h.jpg a.jpg b.jpg c.jpg d.jpg; tel fallos
