@@ -1,0 +1,116 @@
+
+6. Gestor de venta: código, comisión y retiro
+  ✔ existe el gestor DEMOMODA
+  ✔ el código es válido para el comprador
+  ✔ la compra con código termina
+  ✔ la comisión (8 %) llega solo al verificar el pago
+  ✔ no puede retirar más de lo que tiene
+  ✔ pide un retiro
+  ✔ no se lo puede aprobar a sí mismo
+  ✔ la dueña lo paga
+
+12. Poner a la venta un producto nuevo
+  ✔ admite otro producto con el mismo nombre
+  ✔ empieza sin precio
+  ✔ precio 0 se rechaza
+  ✔ otra tienda no puede ponerle precio
+  ✔ el gestor sin permiso tampoco
+  ✔ doble toque: guarda una sola vez
+  ✔ precio y existencias quedan
+  ✔ las existencias iniciales salen en Movimientos
+  ✔ se ve en la Tienda con su precio
+  ✔ sale en el catálogo
+  ✔ se puede comprar
+  ✔ baja lo disponible
+  ✔ sin existencias no se compra la M
+  ✔ cambia el precio
+  ✔ solo cambia el precio, no las existencias
+  ✔ la Tienda cobra el nuevo
+  ✔ el pedido hecho conserva su precio
+
+17. Tienda recién aprobada, sin almacén
+  ✔ crea el producto
+  ✔ le pone precio y existencias
+  ✔ se crea un solo almacén
+  ✔ con forma de entrega
+  ✔ un comprador lo compra
+  ✔ y la tienda lo entrega
+
+19. Cupón válido hasta hoy
+  ✔ se crea
+  ✔ descuenta durante todo el día
+
+24. Cupón con mínimo: bajar la cantidad después
+  ✔ se aplica con dos
+  ✔ con una ya no deja comprar con descuento
+  ✔ la app lo quita y avisa
+  ✔ y la compra termina sin él
+
+27. La tienda registra que cobró en mano
+  ✔ compra con código de gestor
+  ✔ otra tienda no puede
+  ✔ solo lectura tampoco
+  ✔ pide la forma de pago
+  ✔ doble toque: un solo cobro
+  ✔ queda quién, cómo y cuándo
+  ✔ administración lo ve también
+  ✔ el gestor recibe su comisión (8 %)
+  ✔ ya no se puede cancelar
+  ✔ con un comprobante parcial del comprador lo explica
+  ✔ se cancela uno sin cobrar
+  ✔ y uno cancelado no se cobra
+
+28. Recoger sin escribir una dirección
+  ✔ antes de la dirección ya se sabe si hay recogida
+  ✔ acepta los datos de quien recoge
+  ✔ la compra termina
+
+29. La tienda pone su precio de domicilio
+    empieza: {
+  mode: 'fixed',
+  offered: false,
+  price: null,
+  decided: false,
+  can_edit: true
+} almacén sloc_01MAXEMZ67Q0DEC2JRKPB62H4J
+  ✔ sin precio no se ofrece
+  ✔ no deja ofrecerlo sin precio
+  ✔ solo lectura no puede
+  ✔ doble toque: se crea una sola
+  ✔ cambia el precio
+  ✔ el comprador paga ese envío
+  ✔ deja de ofrecerlo
+  ✔ la información de la tienda lo refleja
+  ✔ vuelve a ofrecerlo gratis
+  ✔ la recogida no se toca
+
+30. WhatsApp o teléfono para vender
+  ✔ puede crear el producto
+  ✔ sin contacto no se pone a la venta y lo explica
+  ✔ lo que ya vendía sigue y puede cambiar de precio
+  ✔ y se puede comprar
+  ✔ añade su WhatsApp
+  ✔ ya puede vender
+  ✔ con ventas no puede quedarse sin contacto
+
+31. Comisión sobre lo pagado con cupón
+  ✔ compra con cupón y gestor
+  ✔ cobra el 8 % de lo pagado
+  ✔ la venta guarda el total pagado
+
+32. Borrar la cuenta
+  ✔ compra dos veces
+  ✔ sin sesión no
+  ✔ con otra contraseña tampoco
+  ✔ se borra
+  ✔ la sesión del otro móvil se cierra
+  ✔ ya no se puede entrar
+  ✔ el pedido en camino conserva la entrega
+  ✔ el cerrado queda sin nombre pero con su importe
+  ✔ la tienda lo entrega igual
+  ✔ administración sigue abriendo usuarios y pedidos
+  ✔ no queda ninguna dirección ni aviso
+  ✔ puede registrarse de nuevo con el mismo correo
+
+84 bien, 0 mal
+[salida 0]
