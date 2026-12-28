@@ -1,0 +1,18 @@
+NO ENCONTRADO: Continuar
+NO ENCONTRADO: Más
+NO ENCONTRADO: Abrir menú
+NO ENCONTRADO: Configurar tienda
+NO ENCONTRADO: Moneda y tasa
+NO ENCONTRADO: Volver
+NO ENCONTRADO: Pedidos
+NO ENCONTRADO: Ver Pedido #4
+NO ENCONTRADO: Cerrar
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Guayabera
+Night mode: yes
+NO ENCONTRADO: Inventario
+NO ENCONTRADO: Pedidos
+NO ENCONTRADO: Ver Pedido #4
+Night mode: no
+
+[salida 0]
