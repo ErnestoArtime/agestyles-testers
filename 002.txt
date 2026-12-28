@@ -1,0 +1,12 @@
+* Ver Pedido #5 [63,901 954x319]
+* Ver Pedido #4 [63,1241 954x319]
+* Ver Pedido #3 [63,1581 954x404]
+* Ver Pedido #2 [63,2006 954x168]
+* Cerrar [820,170 218x126]
+* Llamar [82,1352 446x126]
+* WhatsApp [554,1352 446x126]
+* Registrar cobro [37,2174 490x126]
+* Iniciar preparación [553,2174 490x126]
+NO ENCONTRADO: Registrar 1
+
+[salida 0]
