@@ -1,0 +1,84 @@
+  12 [1014,164 34x39]
+  Marketplace · Todas las tiendas [42,328 996x47]
+  Pago del pedido #1 verificado. [42,401 996x53]
+  Pagos por verificar (3) [42,523 996x61]
+  Pedido #2 · 35,00 USD [82,663 625x54]
+  Transferencia · referencia TRF-1002-2 · 29 dic 2026 [82,724 625x96]
+* Verificar [738,643 261x126]
+  Verificar [787,677 161x57]
+* Rechazar [843,790 156x51]
+  Pedido #3 · 6,50 USD [82,925 625x54]
+  Transferencia · referencia TRF-1002-3 · 29 dic 2026 [82,986 625x96]
+* Verificar [738,905 261x126]
+  Verificar [787,939 161x57]
+* Rechazar [843,1052 156x51]
+  Pedido #4 · 11,00 USD [82,1187 625x54]
+  Transferencia · referencia TRF-1003-4 · 29 dic 2026 [82,1248 625x96]
+* Verificar [738,1167 261x126]
+  Verificar [787,1201 161x57]
+* Cerrar [0,0 1080x2400]
+  Ropa Falsa SA [42,405 881x78]
+* Cerrar [923,387 115x116]
+  Pendiente de aprobación [110,558 357x43]
+  @ropa-falsa-sa-01mb18gvc9a0pnmp7z38kzkjef · ropafalsa-1798560050351@lab.example [84,651 912x96]
+  Tienda de prueba con descripcion suficiente [84,783 912x48]
+* Aprobar [84,869 252x126]
+  Aprobar [133,903 152x57]
+* Cerrar definitivamente [362,869 521x126]
+  Cerrar definitivamente [411,903 421x57]
+* Eliminar tienda [84,1021 382x126]
+  Eliminar tienda [133,1055 282x57]
+* Editar información pública [84,1173 912x126]
+  Editar información pública [292,1207 496x57]
+  Equipo [84,1362 912x57]
+  ropafalsa Prueba [84,1461 674x57]
+  ropafalsa-1798560050351@lab.example [84,1528 674x48]
+  Propietario [810,1474 160x43]
+  Invitar a la tienda [84,1655 912x57]
+*F Buscar por nombre o escribir un correo [84,1738 912x126]
+  Elige el rol que tendrá en Ropa Falsa SA. [84,1901 912x48]
+  Rol en la tienda [84,1976 912x126]
+* Administración [84,1976 327x126]
+  Administración [123,2013 248x51]
+  12 [1014,164 34x39]
+  Tienda cerrada. [42,328 996x53]
+*F Buscar tienda [149,417 849x107]
+*+ Todas · 7 [42,560 231x126]
+  Todas · 7 [81,597 152x51]
+* Pendientes · 1 [294,560 312x126]
+  Pendientes · 1 [333,597 233x51]
+* Abiertas · 5 [627,560 266x126]
+  Abiertas · 5 [666,597 188x51]
+* Cerradas · 1 [42,707 278x126]
+  Cerradas · 1 [81,744 199x51]
+* Ropa Falsa SA, Cerrada [42,869 996x348]
+  RF [109,973 48x54]
+  Ropa Falsa SA [210,908 789x57]
+  @ropa-falsa-sa-01mb18gvc9a0pnmp7z38kzkjef [210,980 789x48]
+  Desde 29 dic 2026 [210,1044 789x48]
+  Cerrada [107,1121 114x43]
+* Calzado Yusimi, Pendiente de aprobación [42,1249 996x348]
+  CY [108,1353 51x54]
+  Calzado Yusimi [210,1288 789x57]
+Demo · ElectroHogar Habana|open|
+Demo · Belleza Vedado|open|
+Demo · Juguetería Arcoíris|open|
+Demo · Bodega La Esquina|open|
+Calzado Yusimi|pending_approval|
+Demo · Moda Malecón|open|
+Ropa Falsa SA|terminated|No vendemos falsificaciones
+admin_category_request|1
+admin_payment_proof|4
+admin_store_registered|7
+order_placed|3
+payment_verified|1
+seller_order_placed|4
+seller_payment_proof|4
+seller_payment_verified|1
+seller_product_approved|1
+seller_store_approved|6
+seller_store_suspended|1
+solicitante ve {"application":{"name":"Ropa Falsa SA","description":"Tienda de prueba con descripcion suficiente","public_email":"ropafalsa-1798560050351@lab.example","status":"terminated"}}
+reintenta {"s":409,"d":{"code":"invalid_state_error","type":"conflict","message":"The request conflicted with another request. You may retry the request with the provided Idempotency-Key."}}
+avisos {"notifications":[],"count":0,"unread_count":0,"limit":20,"offset":0}
+[salida 0]
