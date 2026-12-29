@@ -1,0 +1,28 @@
+pedidos [["order_01MB18GPX38JXD1RKN3BXV8BMR",1,35,201],["order_01MB18GS0QE6YCX2WHZJSMC0G7",2,35,201],["order_01MB18GS0QYDNG17RW8TJ4QH3Q",3,6.5,201],["order_01MB18GTFVEG661ZWWJHDYF48Y",4,11,201]]
+Calzado Yusimi calzadoyusimi-1798560050069@lab.example 200 200 {"application":{"name":"Calzado Yusimi","description":"Tienda de prueba con descripcion suficiente","public_email":"calzadoyusimi-1798560050069@lab.example","status":"pending_approval"}}
+Ropa Falsa SA ropafalsa-1798560050351@lab.example 200 200 {"application":{"name":"Ropa Falsa SA","description":"Tienda de prueba con descripcion suficiente","public_email":"ropafalsa-1798560050351@lab.example","status":"pending_approval"}}
+cat 201
+sub {"s":200,"d":{"subdomain":{"requested":"modamalecon","status":"pending","reason":null,"requested_at":"2026-12-29T16:00:50.692Z","decided_at":null,"label":"En revisión","host":null},"can_request":true,"can_edit":true}}
+planes {"access":{"plan":{"id":"completo","name":"Completo","description":"Todas las funciones, sin límites. Lo tienen las tiendas sin plan asignado.","price_usd":null},"unrestricted":true,"modules":["delivery","whatsapp_catalog","coupons","referrals","store_design","subdomain","analytics","pos","sales_agents","ai_studio","catalog_import"],"limits":{"products":null,"images_per_product":null,"members":null},"added":[],"removed":[],"starts_at":null,"ends_at":null,"expired":false,"expired_plan":null,"unpaid_month":0},"payable":[],"cup_rate":970,"billing":{"usd_instructions":"","cup_instructions":""},"payments":[],"credit_months":0,"hidden_products":0,"keep":[],"can_edit":true}
+prod 201 published {"product":{"id":"prod_01MB18GVKS08P3WFM1TFWR8E27","status":"published"}}
+admin_category_request|1
+admin_payment_proof|4
+admin_store_registered|7
+order_placed|3
+seller_order_placed|4
+seller_payment_proof|4
+seller_product_approved|1
+seller_store_approved|5
+seller_store_suspended|1
+pcat_01MB185V63CTCSFG14Z6Z8601F|Moda mujer|pcat_01MB185V5WMP4P3T9CCPTG5HXF|t
+pcat_01MB185V4RVDKEJ7J3DGXFMTWD|Electrónica||t
+pcat_01MB185V57YV3HSG4V4QZPSJN1|Audio|pcat_01MB185V4RVDKEJ7J3DGXFMTWD|t
+pcat_01MB185V5Q516QD8JBXYA6CM58|Electrodomésticos||t
+pcat_01MB185V5FK4S7MG1F0R8RZZAV|Telefonía|pcat_01MB185V4RVDKEJ7J3DGXFMTWD|t
+pcat_01MB185V69S1BR0THZA5F2G1X8|Moda hombre|pcat_01MB185V5WMP4P3T9CCPTG5HXF|t
+pcat_01MB185V5WMP4P3T9CCPTG5HXF|Moda||t
+pcat_01MB185V6FFC7SKVD8R0PSJHPP|Alimentos y bebidas||t
+pcat_01MB185V6MA7SY0T01X748P17H|Belleza y cuidado personal||t
+pcat_01MB185V6T96NF9AGG32ANJMXQ|Juguetes||t
+pcat_01MB185V70VX8E5FN53QHAE9S9|Papelería||t
+[salida 0]
