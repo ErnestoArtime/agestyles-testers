@@ -1,0 +1,14 @@
+* Cerrar [820,170 218x126]
+* Llamar [82,471 446x126]
+* WhatsApp [554,471 446x126]
+* Cancelar pedido [82,1928 918x126]
+* Registrar cobro [37,2174 490x126]
+* Iniciar preparación [553,2174 490x126]
+pending
+* Abrir menú de navegación [954,143 126x126]
+* Añadir la foto de portada [87,286 906x434]
+  Añade la foto de portada [309,382 463x57]
+  Producto centrado, buena luz y fondo liso. Se reduce y comprime antes de subir. [173,460 735x96]
+* Hacer foto con la cámara [87,752 906x126]
+prod_01MB1AQWV6TJ52V134VTG9TDYJ|Gorra cuarta|published
+[salida 0]
