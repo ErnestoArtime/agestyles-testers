@@ -1,0 +1,77 @@
+* Equipo y cuenta, Equipo y permisos, mi plan, notificaciones y preferencias de avisos [45,1208 990x212]
+  Equipo y permisos, mi plan, notificaciones y preferencias de avisos [208,1299 708x96]
+* Preferencias de avisos, Elige qué avisos recibes y cómo. [45,1950 990x161]
+  Preferencias de avisos [82,1974 834x54]
+  Pagos [149,578 849x57]
+  Comprobantes de pago verificados o rechazados. [81,650 918x50]
+  Móvil [104,749 717x51]
+*+ Pagos: en el móvil [852,739 122x71]
+  Inventario [149,897 849x57]
+  Productos con pocas unidades. [81,969 918x50]
+  Móvil [104,1068 717x51]
+*+ Inventario: en el móvil [852,1058 122x71]
+  Comisiones [149,1217 849x57]
+  Solicitudes y entregas de retiros de comisión. [81,1289 918x50]
+  Móvil [104,1388 717x51]
+*+ Comisiones: en el móvil [852,1378 122x71]
+  Catálogo y publicación [149,1537 849x57]
+  Productos aprobados, rechazados o con cambios pedidos. [81,1609 918x50]
+  Móvil [104,1708 717x51]
+*+ Catálogo y publicación: en el móvil [852,1698 122x71]
+  Aviso de existencias [42,1919 996x61]
+  Avisamos una vez cuando un artículo se agota. [42,2006 996x53]
+*+ Solo al agotarse [42,2086 348x126]
+  Solo al agotarse [81,2123 269x51]
+* Queda 1 [411,2086 215x126]
+  Queda 1 [450,2123 136x51]
+* Quedan 2 [647,2086 234x126]
+  Quedan 2 [686,2123 156x51]
+* Quedan 3 [42,2233 235x126]
+  Quedan 3 [81,2270 156x51]
+* Quedan 5 [298,2233 235x126]
+  Quedan 5 [337,2270 156x51]
+* Quedan 10 [554,2233 255x126]
+  Quedan 10 [593,2270 177x51]
+  Avisamos una vez cuando queda 1 unidad, y otra cuando se agota. [42,2006 996x106]
+*+ Queda 1 [408,2139 217x126]
+ + Queda 1 [447,2176 138x51]
+* Quedan 2 [646,2139 234x126]
+  Quedan 2 [685,2176 156x51]
+* Quedan 3 [42,2286 235x114]
+  Quedan 3 [81,2323 156x51]
+* Quedan 5 [298,2286 235x114]
+  Quedan 5 [337,2323 156x51]
+* Quedan 10 [554,2286 255x114]
+  Quedan 10 [593,2323 177x51]
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS          PORTS                       NAMES
+f124ee43f346   redis:7-alpine       "docker-entrypoint.s…"   17 minutes ago   Up 17 minutes   127.0.0.1:16392->6379/tcp   rd
+a318500f6008   postgres:17-alpine   "docker-entrypoint.s…"   17 minutes ago   Up 17 minutes   127.0.0.1:15472->5432/tcp   pg
+runner      3751  0.0  0.0   2912  2004 ?        S    01:42   0:00 sh -c medusa start --host 127.0.0.1 --port 19081
+runner      3752  1.1  2.6 28576016 441836 ?     Sl   01:42   0:10 node /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/node_modules/.bin/../@medusajs/cli/cli.js start --ho
+runner      8228  0.0  0.0   7152  2356 ?        S    01:57   0:00 grep -i medusa
+357a6b73-9a16-4182-afa5-6726ab83aff8.sh
+5db6ca39-8132-496e-9d6a-afe076c00801.sh
+5f63a4c4-5d0b-45db-8256-286c6d82f61d.sh
+88d86489-a7c4-4cce-baa2-a6e8aaae23f6
+_github_workflow
+_runner_file_commands
+api.env
+api.log
+build.log
+cuentas.txt
+e3957da5-0c07-4db1-9f6f-a91c17d710f0
+f1009706-036b-4a01-9eb0-2c78d005e639.sh
+fotos
+g1.log
+g2.log
+g3.log
+lab-api.log
+mando
+media
+migrate.log
+p.json
+puerta.log
+ruta.log
+salida
+seed.log
+[salida 0]
