@@ -1,0 +1,168 @@
+agestyles_inventory_movement agestyles_product_event cart_line_item_offer_offer inventory_inventory_item_seller_seller inventory_item inventory_level offer offer_condition offer_inventory_item offer_offer_pricing_price offer_product offer_seller order_order_line_item_offer_offer product product_attribute product_attribute_value product_attribute_value_link product_category product_category_attribute product_category_product product_change product_change_action product_collection product_option product_option_value product_product_category_media_media_image product_product_category_seller_seller product_product_collection_media_media_image product_product_option product_product_option_value product_product_review_review product_sales_channel product_seller product_shipping_profile product_tag product_tags product_type product_variant product_variant_inventory_item product_variant_option product_variant_price_set product_variant_product_image pattr_01MB18606DHCG3DTS3GWJT9HB9|Color|t|t
+pattr_01MB18606DT6W59W37M1YSPSS9|Marca|f|t
+pattr_01MB1860K5Q87BF20FEZB22QMV|Marca|f|t
+pattr_01MB1860S9HW25E99DA4495KV0|Marca|f|t
+pattr_01MB1860ZBTVP3B9E4R1F8W856|Modelo|t|t
+pattr_01MB1860ZB3817GNHQBWGD23WY|Marca|f|t
+pattr_01MB1861BJ00W79EXTVQKWTH8B|Marca|f|t
+pattr_01MB1861HCG0ZVQMSXBKDF2XKM|Marca|f|t
+pattr_01MB18621HB9W51QEG20B9E40R|Talla|t|t
+pattr_01MB18621HYV24YFF7NK5PJ2RB|Marca|f|t
+pattr_01MB1862FCPP86D0XQ707946F3|Talla|t|t
+pattr_01MB1862FCS58WZ95JS6012J4G|Color|t|t
+pattr_01MB1862FCFS30GZV3EMGD0W4D|Marca|f|t
+pattr_01MB18633ZGHM1MHCBD4QY4V6S|Talla|t|t
+pattr_01MB18633ZBAJGW3T4N7TKKE4P|Marca|f|t
+pattr_01MB1863MFFZJE8WC0TGS259M9|Talla|t|t
+pattr_01MB1863MFHJEJPFC857BTWM0V|Marca|f|t
+pattr_01MB186424K0MX07TQQASRV5YC|Marca|f|t
+pattr_01MB1864DPFCYNRQZV32S110D0|Tamaño|t|t
+pattr_01MB1864DPNK9SB3JFCFQZB86N|Marca|f|t
+#!/usr/bin/env bash
+# API real de AgeStyles con base propia y datos ficticios, en esta máquina desechable.
+set -euo pipefail
+[ "${RUNNER_ENVIRONMENT:-}" = github-hosted ]
+T=$RUNNER_TEMP; P=$(openssl rand -hex 24); mkdir -p "$T/media" "$T/fotos"
+cat > "$T/api.env" <<E
+export DATABASE_URL=postgres://agestyles_lab:$P@127.0.0.1:15472/agestyles_mercur_lab REDIS_URL=redis://127.0.0.1:16392
+export JWT_SECRET=$(openssl rand -hex 32) COOKIE_SECRET=$(openssl rand -hex 32) MEDUSA_DISABLE_TELEMETRY=true
+export AGESTYLES_MEDIA_DIR=$T/media AGESTYLES_MEDIA_URL=https://media.lab.invalid AGESTYLES_NOTIFICATIONS_QUIET_HOURS=off AGESTYLES_EXPO_API_URL=http://127.0.0.1:19290/--/api/v2
+export AGESTYLES_DEMO_CONFIRM=yes AGESTYLES_DEMO_PHOTOS_DIR=$T/fotos
+E
+. "$T/api.env"
+docker run -d --name pg -p 127.0.0.1:15472:5432 -e POSTGRES_USER=agestyles_lab -e POSTGRES_PASSWORD="$P" -e POSTGRES_DB=agestyles_mercur_lab postgres:17-alpine >/dev/null
+docker run -d --name rd -p 127.0.0.1:16392:6379 redis:7-alpine >/dev/null
+# Fotos de las tiendas de demostración: públicas en Tienda.
+e=$(curl -fsS https://tienda.eav-labs.com/ | grep -oE '/_expo/static/js/web/entry-[a-f0-9]+\.js' | sed -n 1p)
+k=$(curl -fsS --compressed "https://tienda.eav-labs.com$e" | grep -oE 'pk_[a-z0-9]{28,}' | sort -u | sed -n 1p)
+curl -fsS -H "x-publishable-api-key: $k" "https://agestyles-api.eav-labs.com/store/products?limit=100&fields=external_id,thumbnail" > "$T/p.json"
+python3 - "$T" <<'PY'
+import json,sys,urllib.request
+T=sys.argv[1]; n=0
+for p in json.load(open(T+"/p.json"))["products"]:
+    k=p.get("external_id") or ""
+    if k.startswith("agestyles-demo-") and p.get("thumbnail"):
+        try:
+            q=urllib.request.Request(p["thumbnail"],headers={"User-Agent":"curl/8"}); open(f"{T}/fotos/{k[15:]}.{p['thumbnail'].rsplit('.',1)[-1]}","wb").write(urllib.request.urlopen(q,timeout=30).read()); n+=1
+        except Exception as e: print("foto",k,e)
+print("fotos",n)
+PY
+cp agestyles/lab/cuba.ts src/apps/commerce-api/src/scripts/lab-cuba.ts
+rd 127.0.0.1:16392->6379/tcp
+pg 127.0.0.1:15472->5432/tcp
+Local
+127.0.0.1:19081
+127.0.0.1:19188
+127.0.0.1:19186
+127.0.0.1:19187
+127.0.0.1:43221
+127.0.0.1:3108
+127.0.0.54:53
+127.0.0.1:8787
+127.0.0.1:53
+127.0.0.1:16392
+127.0.0.1:39483
+127.0.0.1:6402
+0.0.0.0:22
+127.0.0.53%lo:53
+127.0.0.1:15472
+127.0.0.1:5037
+127.0.0.1:5554
+127.0.0.1:5555
+[::1]:42419
+[::1]:34379
+[::ffff:127.0.0.1]:36427
+[::1]:36427
+[::1]:43221
+[::1]:5555
+[::1]:5554
+[::]:22
+* Volver [11,143 126x126]
+  Nuevo producto [158,171 618x71]
+* Notificaciones, 1 sin leer [813,149 116x115]
+  1 [891,164 17x39]
+* Abrir menú de navegación [954,143 126x126]
+  Fotos [87,373 112x61]
+  0/6 [939,384 54x47]
+* Añadir la foto de portada [87,465 906x680]
+  Añade la foto de portada [309,807 463x57]
+  Producto centrado, buena luz y fondo liso. Se reduce y comprime antes de subir. [173,885 735x96]
+* Hacer foto con la cámara [87,1177 906x126]
+  Hacer foto con la cámara [337,1211 474x57]
+  Datos del producto [87,1429 377x61]
+  La ficha se publicará en tu tienda. Al terminar podrás poner el precio y las existencias. [86,1521 908x106]
+  Nombre [87,1659 127x47]
+  0/120 [908,1659 85x47]
+*F Ej.: Camiseta deportiva de tirantes [87,1721 908x126]
+  Categoría [87,1879 908x51]
+* Categoría: Elegir categoría [87,1946 906x116]
+  Elegir categoría [121,1976 765x54]
+  Marca · opcional [87,2093 261x6]
+  Portada [291,2126 112x43]
+  Nombre [477,2126 115x43]
+  Descripción [665,2126 170x43]
+*! Publicar ficha [42,2190 996x126]
+  Publicar ficha [410,2224 259x57]
+* Volver [11,143 126x126]
+  Nuevo producto [158,171 618x71]
+* Notificaciones, 1 sin leer [813,149 116x115]
+  1 [891,164 17x39]
+* Abrir menú de navegación [954,143 126x126]
+* Categoría: Elegir categoría [87,286 906x1]
+  Marca · opcional [87,318 261x47]
+  Activa Marcas en Administración → Codificadores. [87,381 908x51]
+  Descripción [87,558 237x61]
+*F Material, medidas, uso, cuidados… Solo datos que puedas confirmar. [86,650 908x368]
+  Ayuda para escribir [182,1081 325x51]
+  Estilo del texto [119,1158 844x126]
+*+ Comercial [119,1158 248x126]
+  Comercial [158,1195 169x51]
+* Técnico [388,1158 208x126]
+  Técnico [427,1195 129x51]
+* Directo [617,1158 196x126]
+  Directo [656,1195 118x51]
+*! Montar un texto básico con nombre, marca y tipo [119,1310 810x95]
+  Montar un texto básico con nombre, marca y tipo [119,1331 810x51]
+  Variante [87,1562 168x61]
+  Todavía no hay tipos de talla. Este producto tendrá una sola variante. [86,1654 908x96]
+  Nombre · opcional [87,1782 288x47]
+  SKU · opcional [554,1782 227x47]
+*F Única [87,1844 441x126]
+*F AGS-0001 [554,1844 441x126]
+  Portada [291,2126 112x43]
+  Nombre [477,2126 115x43]
+  Descripción [665,2126 170x43]
+*! Publicar ficha [42,2190 996x126]
+  Publicar ficha [410,2224 259x57]
+* Volver [11,143 126x126]
+  Nuevo producto [158,171 618x71]
+* Notificaciones, 1 sin leer [813,149 116x115]
+  1 [891,164 17x39]
+* Abrir menú de navegación [954,143 126x126]
+* Categoría: Elegir categoría [87,286 906x1]
+  Marca · opcional [87,318 261x47]
+  Activa Marcas en Administración → Codificadores. [87,381 908x51]
+  Descripción [87,558 237x61]
+*F Material, medidas, uso, cuidados… Solo datos que puedas confirmar. [86,650 908x368]
+  Ayuda para escribir [182,1081 325x51]
+  Estilo del texto [119,1158 844x126]
+*+ Comercial [119,1158 248x126]
+  Comercial [158,1195 169x51]
+* Técnico [388,1158 208x126]
+  Técnico [427,1195 129x51]
+* Directo [617,1158 196x126]
+  Directo [656,1195 118x51]
+*! Montar un texto básico con nombre, marca y tipo [119,1310 810x95]
+  Montar un texto básico con nombre, marca y tipo [119,1331 810x51]
+  Variante [87,1562 168x61]
+  Todavía no hay tipos de talla. Este producto tendrá una sola variante. [86,1654 908x96]
+  Nombre · opcional [87,1782 288x47]
+  SKU · opcional [554,1782 227x47]
+*F Única [87,1844 441x126]
+*F AGS-0001 [554,1844 441x126]
+  Portada [291,2126 112x43]
+  Nombre [477,2126 115x43]
+  Descripción [665,2126 170x43]
+*! Publicar ficha [42,2190 996x126]
+  Publicar ficha [410,2224 259x57]
+[salida 0]
