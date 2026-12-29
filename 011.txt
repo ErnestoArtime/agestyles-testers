@@ -1,0 +1,16 @@
+bien frio1 | 2 de 5 | DEMO-MODA-MALECON-BLUSA-ALGODON-
+bien luego1 | 3 de 5 | DEMO-MODA-MALECON-GUAYABERA-
+bien frio2 | 2 de 5 | DEMO-MODA-MALECON-BLUSA-ALGODON-
+bien luego2 | 3 de 5 | DEMO-MODA-MALECON-GUAYABERA-
+SIN CAMPO 0 0
+SIN CAMPO 1 0
+NO ENCONTRADO: Continuar
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Blusa de algodón
+NO ENCONTRADO: Guayabera
+-- con la CPU ocupada
+bien carga4 | 2 de 5 | DEMO-MODA-MALECON-BLUSA-ALGODON-
+bien carga4 | 3 de 5 | DEMO-MODA-MALECON-GUAYABERA-
+bien carga5 | 2 de 5 | DEMO-MODA-MALECON-BLUSA-ALGODON-
+bien carga5 | 3 de 5 | DEMO-MODA-MALECON-GUAYABERA-
+[salida 124]
