@@ -1,0 +1,17 @@
+
+1. Compra en dos tiendas a la vez
+
+2. Pago manual: comprobante, rechazo, reenvío y verificación
+
+3. Preparar, despachar, entregar y seguimiento
+
+23. Añadir una talla de la lista a un producto
+
+35. Rebaja con fechas y precio por cantidad
+
+40. Existencias desde la ficha y aviso al agotarse
+
+41. Codificadores: cambiar nombre y eliminar tallas, marcas y familias
+
+143 bien, 0 mal
+[salida 0]
