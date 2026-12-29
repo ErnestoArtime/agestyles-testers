@@ -1,0 +1,1 @@
+tel ui | grep -n "agestylesdevelop"; tel tap "agestylesdevelop+demo-moda-gestor" 0; tel tap "Añadir gestor"; sleep 4; tel foto a; tel ui | grep -iE "gestor|código|alert|No se" ; tel sube 6; tel ui | sed -n 5,9p; tel baja 2; tel foto b; tel ui | tail -40
