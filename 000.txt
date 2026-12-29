@@ -1,0 +1,9 @@
+Physical size: 1080x2400
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"Propietario","email":"agestylesdevelop+demo-electrohogar@gmail.com","password":"Demo--I-F1HdccEAb"}
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"role_seller_inventory_management","email":"agestylesdevelop+demo-electrohogar-almacen@gmail.com","password":"Demo-dBdmr2kgNzBy"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"Propietario","email":"agestylesdevelop+demo-moda-malecon@gmail.com","password":"Demo-wdR9RPKVFZWB"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"role_seller_order_management","email":"agestylesdevelop+demo-moda-gestor@gmail.com","password":"Demo-BJGmUHAZJ6Tw"}
+DEMO_CREDENTIAL {"store":"Demo · Bodega La Esquina","role":"Propietario","email":"agestylesdevelop+demo-bodega@gmail.com","password":"Demo-Qwm_HY68kVsm"}
+DEMO_CREDENTIAL {"store":"Demo · Belleza Vedado","role":"Propietario","email":"agestylesdevelop+demo-belleza@gmail.com","password":"Demo-UsOdGFsRxdS7"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"Propietario","email":"agestylesdevelop+demo-jugueteria@gmail.com","password":"Demo-PIsMoURTl5qe"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-5XyHvp-VORZu"}
