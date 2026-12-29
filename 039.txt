@@ -1,0 +1,15 @@
+* Abrir menú de navegación [954,143 126x126]
+  Falta un paso: ponle precio y existencias para que se pueda comprar. [81,530 918x116]
+* Poner precio y existencias [81,683 918x126]
+  Poner precio y existencias [291,717 497x57]
+* Crear otro producto [81,846 918x126]
+prod_01MB1AQWV6TJ52V134VTG9TDYJ|Gorra cuarta|gorra-cuarta|published
+prod_01MB1ASNHQMWJTS4AQEQZ7KJAQ|Gorra cuarta|gorra-cuarta-fb4735|published
+  ¿Cancelar el pedido #1? [256,965 569x69]
+  Se deshará la preparación, se liberarán las reservas y se avisará al comprador. Los pedidos de otras tiendas s [117,1055 847x232]
+* Cancelar pedido [117,1340 847x126]
+  Cancelar pedido [387,1374 307x57]
+* Conservar pedido [117,1492 847x126]
+  Conservar pedido [373,1526 334x57]
+canceled
+[salida 0]
