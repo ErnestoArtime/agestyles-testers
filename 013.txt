@@ -1,0 +1,21 @@
+DEMO-MODA-MALECON-BLUSA-ALGODON-1|4 DEMO-MODA-MALECON-VESTIDO-LINO-1|5 
+  Blusa de algodón bordada [42,252 881x78]
+* Cerrar [923,234 115x115]
+* Producto anterior [21,350 116x116]
+  2 de 5 [491,382 97x50]
+* Producto siguiente [944,350 115x116]
+  Publicado [68,479 143x43]
+  Existencias guardadas. [42,577 996x50]
+  Foto del producto [120,669 840x560]
+* Editar producto [551,1093 115x115]
+* Descargar foto [688,1093 116x115]
+* Compartir foto [824,1093 115x115]
+DEMO-MODA-MALECON-BLUSA-ALGODON-1|4 DEMO-MODA-MALECON-VESTIDO-LINO-1|6 
+1 DEMO-MODA-MALECON-BLUSA-ALGODON-
+NO ENCONTRADO: Blusa de algodón
+3 DEMO-MODA-MALECON-BLUSA-ALGODON-
+4 DEMO-MODA-MALECON-BLUSA-ALGODON-
+NO ENCONTRADO: Blusa de algodón
+6 DEMO-MODA-MALECON-BLUSA-ALGODON-
+sin esperar: 0 mal de 2; esperando 5 s: 0 mal de 2
+[salida 0]
