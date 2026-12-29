@@ -1,0 +1,6 @@
+* Cerrar [0,0 1080x2400]
+  Guayabera clásica [42,252 881x78]
+* Cerrar [923,234 115x115]
+* Producto anterior [21,350 116x116]
+  3 de 5 [491,382 97x50]
+* Producto siguiente [944,350 115x116]

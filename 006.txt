@@ -1,0 +1,4 @@
+MAL: Blusa (2 de 5) enseña DEMO-MODA-MALECON-VESTIDO
+MAL: Blusa (2 de 5) enseña DEMO-MODA-MALECON-VESTIDO
+bien 6 · mal 2 · sin medir 6
+[salida 0]
