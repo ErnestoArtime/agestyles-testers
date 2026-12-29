@@ -1,0 +1,4 @@
+Performing Incremental Install
+Success
+Install command complete in 550 ms
+[salida 0]
