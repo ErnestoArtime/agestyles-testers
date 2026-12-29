@@ -1,0 +1,46 @@
+1. Compra en dos tiendas a la vez
+  ✔ el total es productos + envíos
+  ✔ subtotal − envío = productos
+2. Pago manual: comprobante, rechazo, reenvío y verificación
+3. Preparar, despachar, entregar y seguimiento
+4. Última unidad: dos compradores a la vez
+5. Cupones
+6. Gestor de venta: código, comisión y retiro
+7. Avísame cuando vuelva
+  ✖ le llega el aviso {"notifications":[{"id":"anotif_01MAZMX13VDT686A50QPRN36CY","event_code":"payment_verified","group":"payments","title":"Pago verificado","body":"Demo · Moda Malecón ha verificado tu comprobante de pago.","target":{"params":{"id":"order_01MAZMWTSHP4BGYS8J3QK2MER0"},"screen":"order"},"read_at":null,"created_at":"2026-12-29T00:58:43.707Z"},{"id":"anotif_01MAZMWV2NTR337GH3K9QMR0D4","event_code":"order
+8. Movimientos de inventario
+9. Producto: alta, revisión, edición y retirada
+10. Tienda solo catálogo y tienda suspendida
+11. Seguir tienda, direcciones y permisos
+12. Poner a la venta un producto nuevo
+14. Dos productos distintos de una tienda
+15. Intento repetido tras perder la respuesta
+16. Gestor de pedidos
+17. Tienda recién aprobada, sin almacén
+18. Invitación al equipo
+19. Cupón válido hasta hoy
+13. Borrador con existencias, como las prendas importadas
+20. Administración: quitarla y volver a darla
+21. Producto creado por la administración de la tienda
+22. Invitaciones: caducada, reenviar, retirar y correo ajeno
+23. Añadir una talla de la lista a un producto
+24. Cupón con mínimo: bajar la cantidad después
+25. Tienda suspendida con motivo
+26. Dos decisiones a la vez sobre una categoría
+27. La tienda registra que cobró en mano
+28. Recoger sin escribir una dirección
+29. La tienda pone su precio de domicilio
+30. WhatsApp o teléfono para vender
+31. Comisión sobre lo pagado con cupón
+  ✔ la venta guarda el total pagado
+32. Borrar la cuenta
+33. Trae tu catálogo
+34. Opiniones con pedido entregado
+35. Rebaja con fechas y precio por cantidad
+36. Caja sin internet
+37. Foto con precio y enlace con una selección
+38. Clientes
+39. Ayudas con IA: borradores desde fotos, texto para anunciar y lector de catálogos
+421 bien, 1 mal
+ ✖ le llega el aviso
+[salida 0]
