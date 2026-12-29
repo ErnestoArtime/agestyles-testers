@@ -1,0 +1,29 @@
+  25,60 USD 32,00 USD [42,1434 424x71]
+  25,60 USD 32,00 USD [42,1434 424x71]
+--- fallos tienda
+
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Blusa de algodón
+NO ENCONTRADO: Añadir una unidad de S / Blanco
+--- deslizar con cambio sin guardar
+  AgeStyles [42,147 287x65]
+  AgeStyles [136,147 192x65]
+  Gestiona tu tienda [90,318 900x79]
+  Entra con tu cuenta de equipo para continuar. [90,423 900x61]
+  Correo del equipo [90,558 900x51]
+*F nombre@tienda.com [90,633 900x137]
+  Contraseña [90,824 900x51]
+*F Tu contraseña [90,899 900x138]
+* Mostrar contraseña [869,899 105x136]
+* Mantener mi sesión iniciada [90,1086 900x121]
+  Mantener mi sesión iniciada [179,1119 811x54]
+*! Continuar [90,1275 900x137]
+  Continuar [448,1314 183x57]
+* ¿Olvidaste tu contraseña? Recupérala [90,1445 900x115]
+  ¿Olvidaste tu contraseña? [308,1475 462x54]
+  Crear mi tienda o consultar mi solicitud [90,1584 900x54]
+  Crear mi tienda o consultar mi solicitud [190,1584 701x54]
+  Los permisos se comprueban en el servidor para cada tienda. [166,1766 824x100]
+--- fallos
+
+[salida 0]
