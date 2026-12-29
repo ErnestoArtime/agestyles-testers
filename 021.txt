@@ -1,0 +1,128 @@
+                                         Table "public.selle
+          Column          |           Type           | Colla
+--------------------------+--------------------------+------
+ id                       | text                     |      
+ name                     | text                     |      
+ handle                   | text                     |      
+ email                    | text                     |      
+ description              | text                     |      
+ logo                     | text                     |      
+ banner                   | text                     |      
+ website_url              | text                     |      
+ external_id              | text                     |      
+ currency_code            | text                     |      
+ status                   | text                     |      
+ status_reason            | text                     |      
+ is_premium               | boolean                  |      
+ closed_from              | timestamp with time zone |      
+ closed_to                | timestamp with time zone |      
+ metadata                 | jsonb                    |      
+ created_at               | timestamp with time zone |      
+ updated_at               | timestamp with time zone |      
+ deleted_at               | timestamp with time zone |      
+ closure_note             | text                     |      
+ phone                    | text                     |      
+ approved_at              | timestamp with time zone |      
+ rejected_at              | timestamp with time zone |      
+ default_leadtime_to_ship | integer                  |      
+Indexes:
+    "seller_pkey" PRIMARY KEY, btree (id)
+    "IDX_seller_active_closure" btree (status, closed_from, 
+    "IDX_seller_deleted_at" btree (deleted_at) WHERE deleted
+    "IDX_seller_email_unique" UNIQUE, btree (email) WHERE de
+    "IDX_seller_external_id_unique" UNIQUE, btree (external_
+    "IDX_seller_handle_unique" UNIQUE, btree (handle) WHERE 
+    "IDX_seller_name_unique" UNIQUE, btree (name) WHERE dele
+Check constraints:
+    "seller_status_check" CHECK (status = ANY (ARRAY['open':
+Referenced by:
+    TABLE "member_invite" CONSTRAINT "member_invite_seller_i
+    TABLE "payment_details" CONSTRAINT "payment_details_sell
+    TABLE "professional_details" CONSTRAINT "professional_de
+    TABLE "seller_address" CONSTRAINT "seller_address_seller
+
+UPDATE 1
+SIN CAMPO 1 1
+SIN CAMPO 2 1
+SIN CAMPO 3 1
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 1 de 3: Entrega [0,275 1080x159]
+  1 [122,330 20x47]
+  Entrega [155,328 128x51]
+  2 [477,330 20x47]
+  Envío [510,328 92x51]
+  3 [818,330 20x47]
+  Pago [851,328 86x51]
+  Este pedido se recoge en la tienda: no necesitas escribir una dirección. [42,502 996x112]
+  Información de contacto [42,666 996x71]
+*F ana@lab.example [42,790 996x126]
+  Quién lo recoge [42,1000 996x71]
+*F Nombre [42,1124 483x126]
+*F Apellido [556,1124 483x126]
+  Revisa 3 campos. Recogida: Escribe el nombre. [52,1282 975x51]
+* Continuar [53,1360 975x126]
+  Continuar [449,1394 183x57]
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 1 de 3: Entrega [0,275 1080x159]
+  1 [122,330 20x47]
+  Entrega [155,328 128x51]
+  2 [477,330 20x47]
+  Envío [510,328 92x51]
+  3 [818,330 20x47]
+  Pago [851,328 86x51]
+*F ana@lab.example [42,434 996x95]
+  Quién lo recoge [42,613 996x71]
+*F Nombre [42,737 483x126]
+*F Apellido [556,737 483x126]
+  Escribe el nombre. [42,876 483x47]
+  Escribe el apellido. [556,876 483x47]
+*F Número de teléfono [42,946 996x126]
+  Escribe un número de teléfono. [42,1085 996x47]
+  Revisa 3 campos. Recogida: Escribe el nombre. [52,1282 975x51]
+* Continuar [53,1360 975x126]
+  Continuar [449,1394 183x57]
+NO ENCONTRADO: Confirmar
+NO ENCONTRADO: Realizar
+NO ENCONTRADO: Finalizar
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 1 de 3: Entrega [0,275 1080x159]
+  1 [122,330 20x47]
+  Entrega [155,328 128x51]
+  2 [477,330 20x47]
+  Envío [510,328 92x51]
+  3 [818,330 20x47]
+  Pago [851,328 86x51]
+*F ana@lab.example [42,434 996x95]
+  Quién lo recoge [42,613 996x71]
+*F Nombre [42,737 483x126]
+*F Apellido [556,737 483x126]
+  Escribe el nombre. [42,876 483x47]
+  Escribe el apellido. [556,876 483x47]
+*F Número de teléfono [42,946 996x126]
+  Escribe un número de teléfono. [42,1085 996x47]
+  Revisa 3 campos. Recogida: Escribe el nombre. [52,1282 975x51]
+* Continuar [53,1360 975x126]
+  Continuar [449,1394 183x57]
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+  Paso 1 de 3: Entrega [0,275 1080x159]
+  1 [122,330 20x47]
+  Entrega [155,328 128x51]
+  2 [477,330 20x47]
+  Envío [510,328 92x51]
+  3 [818,330 20x47]
+  Pago [851,328 86x51]
+*F ana@lab.example [42,434 996x95]
+  Quién lo recoge [42,613 996x71]
+*F By [42,737 483x126]
+*F Apellido [556,737 483x126]
+  Escribe el apellido. [556,876 483x47]
+*F Número de teléfono [42,946 996x126]
+  Escribe un número de teléfono. [42,1085 996x47]
+  Revisa 2 campos. Recogida: Escribe el apellido. [52,1282 975x51]
+* Continuar [53,1360 975x126]
+  Continuar [449,1394 183x57]
+[salida 0]
