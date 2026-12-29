@@ -1,0 +1,187 @@
+
+31. Comisión sobre lo pagado con cupón
+  ✔ compra con cupón y gestor
+  ✔ cobra el 8 % de lo pagado
+  ✔ la venta guarda el total pagado
+
+32. Borrar la cuenta
+  ✔ compra dos veces
+  ✔ sin sesión no
+  ✔ con otra contraseña tampoco
+  ✔ se borra
+  ✔ la sesión del otro móvil se cierra
+  ✔ ya no se puede entrar
+  ✔ el pedido en camino conserva la entrega
+  ✔ el cerrado queda sin nombre pero con su importe
+  ✔ la tienda lo entrega igual
+  ✔ administración sigue abriendo usuarios y pedidos
+  ✔ no queda ninguna dirección ni aviso
+  ✔ puede registrarse de nuevo con el mismo correo
+
+33. Trae tu catálogo
+  ✔ sin sesión no se puede pedir
+  ✔ un gestor no puede pedirlo ni verlo
+  ✔ solo lectura tampoco, ni en otra tienda
+  ✔ un enlace javascript se rechaza
+  ✔ doble toque al crear: una sola solicitud
+  ✔ no se envía vacía si no hay enlaces ni archivos
+  ✔ doble toque al subir: un solo archivo
+  ✔ sube un PDF de 9 MB
+  ✔ un programa disfrazado de PDF se rechaza
+  ✔ otra tienda no puede subir ni leer
+  ✔ administración no ve lo que no se ha enviado
+  ✔ se envía, también con doble toque
+  ✔ administración recibe un solo aviso
+  ✔ no se puede abrir otra a la vez
+  ✔ lo enviado ya no se quita
+  ✔ aparece en la lista con sus cantidades y sin contenido
+  ✔ el resumen cuenta los pendientes
+  ✔ la descarga es idéntica
+  ✔ y es privada: adjunto, nosniff y no-store
+  ✔ la tienda descarga lo suyo; un gestor o alguien sin sesión, no
+  ✔ una tienda no entra en las rutas de administración
+  ✔ pedir información exige decir cuál
+  ✔ falta información, con doble toque
+  ✔ la tienda recibe el aviso
+  ✔ la tienda responde
+  ✔ vuelve a preparación y no se repite ningún mensaje
+  ✔ otra tienda no puede responder ni cancelar
+  ✔ doble toque al preparar: dos creados y dos que ya estaban
+  ✔ son borradores, uno de cada
+  ✔ con sus existencias
+  ✔ la tienda ve el precio y las existencias en su ficha
+  ✔ el comprador aún no lo ve
+  ✔ el titular lo publica
+  ✔ una tienda no puede usar la ruta de preparar
+  ✔ sin tasa, los precios en CUP se rechazan
+  ✔ con el plan lleno avisa y no crea
+  ✔ la tienda puede cancelar, y repetirlo no falla
+  ✔ lista: se cierra
+  ✔ cerrada no admite respuestas, archivos ni productos
+  ✔ y la tienda puede abrir otra
+
+37. Foto con precio y enlace con una selección
+  ✔ sale un JPEG de 1080×1350
+  ✔ los ajustes cambian la imagen
+  ✔ quien solo consulta también puede
+  ✔ no se hace la de otra tienda
+  ✔ ni con la cuenta de una tienda y el id de otra
+  ✔ ni sin sesión
+  ✔ el enlace enseña solo los marcados, en su orden
+  ✔ con precio y su forma de comprar
+  ✔ uno inventado no enseña toda la tienda
+
+38. Clientes
+  ✔ se añade a mano y el doble toque deja una
+  ✔ otro nombre con ese teléfono avisa
+  ✔ sin teléfono válido no se guarda
+  ✔ compra dos veces
+  ✔ se une a la ficha con sus pedidos y su gasto
+  ✔ se busca por nombre
+  ✔ no enseña el correo
+  ✔ el cancelado no cuenta
+  ✔ ordena por gasto
+  ✔ la nota se cambia
+  ✔ la ficha lista sus pedidos
+  ✔ otra tienda no la ve ni la abre
+  ✔ ni usando el id de la tienda ajena
+  ✔ solo lectura ve pero no escribe
+  ✔ almacén no entra
+  ✔ sin sesión tampoco
+  ✔ titular exporta el CSV
+  ✔ quien no administra no exporta
+  ✔ el comprador borra su cuenta
+  ✔ con un pedido en camino sigue en la lista
+  ✔ otra compradora compra
+  ✔ al anonimizarse desaparecen la ficha y la nota
+
+39. Ayudas con IA: borradores desde fotos, texto para anunciar y lector de catálogos
+  ✔ el estado dice cuántos usos quedan
+  ✔ doble toque: los dos responden con el mismo borrador
+  ✔ solo existe uno, con una sola oferta
+  ✔ guarda precio y existencias
+  ✔ repetir el intento no crea ni cambia el precio
+  ✔ el mismo intento en otra tienda es otro producto
+  ✔ precio 0 se rechaza sin crear nada
+  ✔ solo lectura no puede crear
+  ✔ sin sesión tampoco
+  ✔ el alta de siempre sigue publicando
+  ✔ la foto tiene que ser de AgeStyles, o la IA no está configurada
+  ✔ el gestor no puede usar la IA
+  ✔ solo lectura tampoco
+  ✔ sin sesión tampoco
+  ✔ nada de eso gastó el cupo
+  ✔ un borrador no se anuncia
+  ✔ la dueña lo publica
+  ✔ sin IA sale igual, con nombre, precio en USD y CUP y enlace
+    *Tenis desde foto*
+    Tenis blancos.
+    Precio: 12,50 USD
+    https://catalogo.eav-labs.com/productos/tenis-desde-foto
+  ✔ otra tienda no puede anunciarlo
+  ✔ más de 10 se rechaza
+  ✔ el gestor no puede
+  ✔ sin sesión tampoco
+  ✔ no se lee antes de enviarla
+  ✔ una tienda no puede leer catálogos
+  ✔ sin sesión tampoco
+  ✔ un archivo que no es PDF ni foto se rechaza
+  ✔ 40 páginas se rechazan
+  ✔ sin IA configurada lo dice en español
+  ✔ nada de eso gastó el tope diario
+
+40. Existencias desde la ficha y aviso al agotarse
+  ✔ la dueña crea un producto con dos tallas
+  ✔ sin inventario no hay dónde sumar
+  ✔ pone precio a las dos y existencias a una
+  ✔ la ficha dice dónde se cambian las existencias de cada talla
+  ✔ trae las fotos
+  ✔ trae las rebajas y las características
+  ✔ sin full=1 responde lo de siempre
+  ✔ alta de 3: quedan 8
+  ✔ baja de 2: quedan 6
+  ✔ repetir los dos intentos devuelve lo ya guardado
+  ✔ cinco envíos a la vez del mismo intento suman una vez
+  ✔ tres intentos distintos a la vez cuentan los tres
+  ✔ dos tallas a la vez, cada una lo suyo
+  ✔ un intento mal formado se rechaza
+  ✔ cantidad 0 se rechaza
+  ✔ cantidad -1 se rechaza
+  ✔ cantidad 1.5 se rechaza
+  ✔ cantidad x se rechaza
+  ✔ no se puede bajar de cero
+  ✔ dos bajas a la vez de las últimas: solo una
+  ✔ un pedido reserva 2
+  ✔ no se puede bajar de lo reservado
+  ✔ tampoco con un ajuste
+  ✔ sí hasta dejar justo lo reservado
+  ✔ solo lectura no puede, ni en su tienda
+  ✔ otra tienda no puede
+  ✔ ni usando el id de esta
+  ✔ ni repitiendo un intento de esta
+  ✔ el gestor de pedidos no puede
+  ✔ sin sesión tampoco
+  ✔ la ficha tampoco la abre otra tienda
+  ✔ nada de eso quedó en el historial
+  ✔ por defecto avisa solo al agotarse
+  ✔ la titular lo cambia
+  ✔ sin tocar los demás datos de la tienda
+  ✔ ni el de otra tienda
+  ✔ rechaza -1
+  ✔ rechaza 21
+  ✔ rechaza 1.5
+  ✔ rechaza "5"
+  ✔ rechaza "muchas"
+  ✔ rechaza null
+  ✔ rechaza vacío
+  ✔ y sigue en 3
+  ✔ el gestor lo ve pero no lo cambia
+  ✔ almacén tampoco lo cambia
+  ✔ solo lectura tampoco
+  ✔ otra tienda no cambia el de esta
+  ✔ sin sesión tampoco
+  ✔ la administración de la tienda sí, hasta 20
+  ✔ vuelve a 0
+
+166 bien, 0 mal
+[salida 0]
