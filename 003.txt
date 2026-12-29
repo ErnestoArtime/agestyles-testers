@@ -1,0 +1,135 @@
+
+17. Tienda recién aprobada, sin almacén
+  ✔ crea el producto
+  ✔ le pone precio y existencias
+  ✔ se crea un solo almacén
+  ✔ con forma de entrega
+  ✔ un comprador lo compra
+  ✔ y la tienda lo entrega
+
+18. Invitación al equipo
+  ✔ la tienda invita
+  ✔ se ve como pendiente
+  ✔ otra tienda no la ve
+  ✔ crea su acceso
+  ✔ sin el enlace no se acepta
+  ✔ acepta la invitación
+  ✔ entra a su tienda
+  ✔ no se acepta dos veces
+
+19. Cupón válido hasta hoy
+  ✔ se crea
+  ✔ descuenta durante todo el día
+
+13. Borrador con existencias, como las prendas importadas
+    tabla: inventory_inventory_item_seller_seller inventory_item_id,seller_id,id,created_at,updated_at,deleted_at
+  ✔ ve sus 4 unidades y sin precio
+  ✔ no se publica sin precio
+  ✔ le pone precio
+  ✔ no duplica el inventario
+  ✔ en borrador no sale en la Tienda
+  ✔ se publica
+  ✔ aparece con sus existencias
+  ✔ se puede comprar
+  ✔ reserva en el mismo artículo
+  ✔ otra tienda no puede venderlo
+
+20. Administración: quitarla y volver a darla
+  ✔ se le da
+  ✔ entra en administración
+  ✔ se le quita
+  ✔ la sesión que tenía deja de servir
+  ✔ tampoco puede leer pedidos
+  ✔ se le puede volver a dar
+  ✔ y entra de nuevo
+  ✔ la administradora de siempre sigue dentro
+
+21. Producto creado por la administración de la tienda
+  ✔ se une a la tienda
+  ✔ queda en revisión
+  ✔ se aprueba una sola vez
+  ✔ queda publicado
+  ✔ se rechaza con motivo
+
+22. Invitaciones: caducada, reenviar, retirar y correo ajeno
+  ✔ invita
+  ✔ repetida: lo explica
+  ✔ la caducada deja invitar otra vez
+  ✔ otra tienda no la toca
+  ✔ el rol de almacén tampoco
+  ✔ con otro correo no se acepta
+  ✔ se reenvía
+  ✔ queda una sola
+  ✔ se retira
+
+23. Añadir una talla de la lista a un producto
+  ✔ hay una lista de tallas
+  ✔ se crea con dos tallas
+  ✔ admite una tercera
+  ✔ tiene tres
+  ✔ una retirada se puede reponer
+  ✔ una que no existe se explica
+
+24. Cupón con mínimo: bajar la cantidad después
+  ✔ se aplica con dos
+  ✔ con una ya no deja comprar con descuento
+  ✔ la app lo quita y avisa
+  ✔ y la compra termina sin él
+
+25. Tienda suspendida con motivo
+  ✔ su equipo ve el estado y el motivo
+  ✔ y no puede operar
+
+26. Dos decisiones a la vez sobre una categoría
+  ✔ la tienda la solicita
+  ✔ se crea una sola
+
+27. La tienda registra que cobró en mano
+  ✔ compra con código de gestor
+  ✔ otra tienda no puede
+  ✔ solo lectura tampoco
+  ✔ pide la forma de pago
+  ✔ doble toque: un solo cobro
+  ✔ queda quién, cómo y cuándo
+  ✔ administración lo ve también
+  ✔ el gestor recibe su comisión (8 %)
+  ✔ ya no se puede cancelar
+  ✔ con un comprobante parcial del comprador lo explica
+  ✔ se cancela uno sin cobrar
+  ✔ y uno cancelado no se cobra
+
+28. Recoger sin escribir una dirección
+  ✔ antes de la dirección ya se sabe si hay recogida
+  ✔ acepta los datos de quien recoge
+  ✔ la compra termina
+
+29. La tienda pone su precio de domicilio
+    empieza: {
+  mode: 'fixed',
+  offered: false,
+  price: null,
+  decided: false,
+  can_edit: true
+} almacén sloc_01MB03ANAFC6BMQW8X3Z92J14G
+  ✔ sin precio no se ofrece
+  ✔ no deja ofrecerlo sin precio
+  ✔ solo lectura no puede
+  ✔ doble toque: se crea una sola
+  ✔ cambia el precio
+  ✔ el comprador paga ese envío
+  ✔ deja de ofrecerlo
+  ✔ la información de la tienda lo refleja
+  ✔ vuelve a ofrecerlo gratis
+  ✔ la recogida no se toca
+
+30. WhatsApp o teléfono para vender
+  ✔ puede crear el producto
+  ✔ sin contacto no se pone a la venta y lo explica
+  ✔ lo que ya vendía sigue y puede cambiar de precio
+  ✔ y se puede comprar
+  ✔ añade su WhatsApp
+  ✔ ya puede vender
+  ✔ con ventas no puede quedarse sin contacto
+
+94 bien, 0 mal
+[salida 0]
