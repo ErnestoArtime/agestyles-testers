@@ -742,4 +742,58 @@ await bloque("39. Ayudas con IA: borradores desde fotos, texto para anunciar y l
   ok("nada de eso gastó el tope diario", gastadas() === antes);
 });
 
+// AG-235 y AG-238.
+await bloque("40. Existencias desde la ficha y aviso al agotarse", async () => {
+  await contacto(moda); const u = N + "/vendor/agestyles/inventory-movements";
+  const alta = await P(N + "/vendor/agestyles/products", { title: "Existencias " + X, description: "Lab", attributes: [{ title: "Talla", values: ["S", "M"], is_variant_axis: true }], variants: [{ title: "S", options: { Talla: "S" } }, { title: "M", options: { Talla: "M" } }] }, moda.h);
+  if (!ok("la dueña crea un producto con dos tallas", alta.s === 201, alta)) return; const id = alta.d.product.id, f = `${N}/vendor/agestyles/products/${id}/changes`; const lee = async () => (await pide(f + "?full=1", { h: moda.h })).d;
+  const v = (await pide(`${N}/vendor/products/${id}?fields=id,variants.id,variants.title`, { h: moda.h })).d.product.variants; const S = v.find((x) => x.title === "S").id, M = v.find((x) => x.title === "M").id; const fila = (d, x) => d.sale?.find((e) => e.variant_id === x);
+  ok("sin inventario no hay dónde sumar", (await lee()).sale?.every((e) => e.stock_at === null && e.available === null));
+  const pon = await P(f, { sale: [{ variant_id: S, price: 20, stock: 5 }, { variant_id: M, price: 20 }] }, moda.h); if (!ok("pone precio a las dos y existencias a una", pon.s === 200, pon)) return;
+
+  // La ficha entera en una respuesta.
+  let d = await lee(); const s = fila(d, S)?.stock_at, m = fila(d, M)?.stock_at;
+  if (!ok("la ficha dice dónde se cambian las existencias de cada talla", !!s?.inventory_item_id && !!m?.inventory_item_id && s.inventory_item_id !== m.inventory_item_id && s.location_id === await almacenDe(moda), d.sale)) return;
+  const con = (await pide(`${N}/vendor/agestyles/products/${om[0].product_id}/changes?full=1`, { h: moda.h })).d; ok("trae las fotos", !!con.media?.thumbnail && Array.isArray(con.media.images), con.media);
+  ok("trae las rebajas y las características", Array.isArray(con.discounts) && con.discounts.length > 0 && Array.isArray(con.specifications?.fields) && typeof con.specifications.can_edit === "boolean", { r: con.discounts, c: con.specifications });
+  const corta = (await pide(f, { h: moda.h })).d; ok("sin full=1 responde lo de siempre", !("media" in corta) && !("discounts" in corta) && !("specifications" in corta) && corta.sale?.length === 2, Object.keys(corta));
+
+  // Alta y baja; el mismo intento no cuenta dos veces.
+  const mueve = (type, quantity, intento, donde = s, h = moda.h) => P(u, { ...donde, type, quantity, reason: "Desde la ficha", ...(intento ? { request_id: `lab-40-${X}-${intento}` } : {}) }, h); const hay = async (x = S) => fila(await lee(), x)?.available;
+  const historial = async (donde) => (await pide(`${u}?inventory_item_id=${donde.inventory_item_id}&limit=100`, { h: moda.h })).d.count;
+  const a = await mueve("alta", 3, "alta"); ok("alta de 3: quedan 8", a.s === 201 && a.d.inventory_movement.quantity_after === 8 && await hay() === 8, a);
+  const b = await mueve("baja", 2, "baja"); ok("baja de 2: quedan 6", b.s === 201 && b.d.inventory_movement.delta === -2 && await hay() === 6, b);
+  const a2 = await mueve("alta", 3, "alta"), b2 = await mueve("baja", 2, "baja"); ok("repetir los dos intentos devuelve lo ya guardado", a2.d.inventory_movement?.id === a.d.inventory_movement.id && b2.d.inventory_movement?.id === b.d.inventory_movement.id && await hay() === 6, [a2, b2]);
+  const n = await historial(s); const juntos = await Promise.all([1, 2, 3, 4, 5].map(() => mueve("alta", 4, "paralelo"))); const ids = new Set(juntos.map((r) => r.d.inventory_movement?.id));
+  ok("cinco envíos a la vez del mismo intento suman una vez", juntos.every((r) => r.s === 201) && ids.size === 1 && await hay() === 10 && await historial(s) === n + 1, juntos.map((r) => [r.s, r.d.message ?? r.d.inventory_movement?.id]));
+  const varios = await Promise.all([1, 2, 3].map((i) => mueve("baja", 1, "distinto-" + i))); ok("tres intentos distintos a la vez cuentan los tres", varios.every((r) => r.s === 201) && await hay() === 7, varios.map((r) => r.s));
+  const dos = await Promise.all([mueve("baja", 1, "dos-s"), mueve("alta", 2, "dos-m", m)]); ok("dos tallas a la vez, cada una lo suyo", dos.every((r) => r.s === 201) && await hay() === 6 && await hay(M) === 2, dos);
+  const raro = await P(u, { ...s, type: "alta", quantity: 1, request_id: "corto" }, moda.h); ok("un intento mal formado se rechaza", raro.s === 400, raro); for (const q of [0, -1, 1.5, "x"]) ok(`cantidad ${q} se rechaza`, (await mueve("alta", q, null)).s === 400);
+
+  // Ni por debajo de cero ni de lo reservado.
+  const cero = await mueve("baja", 7, "cero"); ok("no se puede bajar de cero", cero.s === 400 && await hay() === 6, cero);
+  const carrera = await Promise.all([1, 2].map((i) => mueve("baja", 2, "carrera-" + i, m))); ok("dos bajas a la vez de las últimas: solo una", carrera.filter((r) => r.s === 201).length === 1 && carrera.filter((r) => r.s === 400).length === 1 && await hay(M) === 0, carrera);
+  const o = (await ofertas(moda.id)).find((e) => e.variant_id === S); const c = o && await compra(ana, [[o, 2]]); if (ok("un pedido reserva 2", !!c?.grupo && await hay() === 4, c?.error ?? c?.fin?.d ?? "sin oferta")) {
+    const r = await mueve("baja", 5, "reserva"); ok("no se puede bajar de lo reservado", r.s === 400 && /reservadas/.test(r.d.message ?? ""), r); ok("tampoco con un ajuste", (await mueve("ajuste", 1, "ajuste")).s === 400);
+    const justo = await mueve("baja", 4, "justo"); ok("sí hasta dejar justo lo reservado", justo.s === 201 && justo.d.inventory_movement.quantity_after === 2 && await hay() === 0, justo);
+  }
+
+  // Permisos.
+  const antes = await historial(s); const [suyo, sitio] = sql(`select x.inventory_item_id||'|'||l.location_id from ${sql("select table_name from information_schema.columns where column_name='inventory_item_id' and table_name like '%seller%' limit 1")} x join inventory_level l on l.inventory_item_id=x.inventory_item_id and l.deleted_at is null where x.seller_id='${lectura.id}' and x.deleted_at is null limit 1`).split("|");
+  const nolee = await P(u, { inventory_item_id: suyo, location_id: sitio, type: "alta", quantity: 1 }, lectura.h); ok("solo lectura no puede, ni en su tienda", !!sitio && nolee.s === 403, [suyo, sitio, nolee]);
+  ok("otra tienda no puede", (await mueve("alta", 1, "ajena", s, bodega.h)).s === 404); ok("ni usando el id de esta", (await mueve("alta", 1, "ajena2", s, { ...bodega.h, "x-seller-id": moda.id })).s >= 400); ok("ni repitiendo un intento de esta", (await mueve("alta", 3, "alta", s, bodega.h)).s === 404);
+  ok("el gestor de pedidos no puede", (await mueve("alta", 1, "gestor", s, gestor.h)).s === 403); ok("sin sesión tampoco", (await mueve("alta", 1, "nadie", s, {})).s === 401); ok("la ficha tampoco la abre otra tienda", (await pide(f + "?full=1", { h: bodega.h })).s >= 400); ok("nada de eso quedó en el historial", await historial(s) === antes);
+
+  // Con cuántas unidades avisar.
+  const w = N + "/vendor/agestyles/stock-alert"; const aviso = async (t = moda) => (await pide(w, { h: t.h })).d; const meta = () => sql(`select metadata - 'agestyles_stock_alert' from seller where id='${moda.id}'`);
+  sql(`update seller set metadata = metadata - 'agestyles_stock_alert' where id='${moda.id}'`); const resto = meta(); ok("por defecto avisa solo al agotarse", (await aviso()).threshold === 0 && (await aviso()).can_edit === true, await aviso());
+  const tres = await P(w, { threshold: 3 }, moda.h); ok("la titular lo cambia", tres.s === 200 && tres.d.threshold === 3 && (await aviso()).threshold === 3, tres); ok("sin tocar los demás datos de la tienda", meta() === resto); ok("ni el de otra tienda", (await aviso(bodega)).threshold === 0);
+  for (const mal of [-1, 21, 1.5, "5", "muchas", null, undefined]) { const r = await P(w, { threshold: mal }, moda.h); ok(`rechaza ${JSON.stringify(mal) ?? "vacío"}`, r.s === 400, r); } ok("y sigue en 3", (await aviso()).threshold === 3);
+  ok("el gestor lo ve pero no lo cambia", (await aviso(gestor)).can_edit === false && (await P(w, { threshold: 1 }, gestor.h)).s === 403); ok("almacén tampoco lo cambia", (await P(w, { threshold: 1 }, almacen.h)).s === 403); ok("solo lectura tampoco", (await P(w, { threshold: 1 }, lectura.h)).s === 403);
+  ok("otra tienda no cambia el de esta", (await P(w, { threshold: 1 }, { ...bodega.h, "x-seller-id": moda.id })).s >= 400); ok("sin sesión tampoco", (await P(w, { threshold: 1 }, {})).s === 401 && (await aviso()).threshold === 3);
+  const persona = JSON.parse(Buffer.from(gestor.h.authorization.split(".")[1], "base64url")).actor_id, donde = `seller_id='${moda.id}' and member_id='${persona}'`, rol = sql(`select role_id from seller_member where ${donde}`);
+  try { sql(`update seller_member set role_id='role_seller_administration' where ${donde}`); const r = await P(w, { threshold: 20 }, gestor.h); ok("la administración de la tienda sí, hasta 20", !!rol && r.s === 200 && (await aviso()).threshold === 20, { rol, r }); } finally { sql(`update seller_member set role_id='${rol}' where ${donde}`); }
+  ok("vuelve a 0", (await P(w, { threshold: 0 }, moda.h)).d.threshold === 0);
+});
+
 console.log(`\n${bien} bien, ${malos.length} mal`); for (const m of malos) console.log(" ✖", m);
