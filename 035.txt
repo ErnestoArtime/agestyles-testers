@@ -1,0 +1,12 @@
+agestylesdevelop+demo-belleza@gmail.com|role_seller_administration|t|1
+agestylesdevelop+demo-bodega@gmail.com|role_seller_administration|t|1
+agestylesdevelop+demo-electrohogar-almacen@gmail.com|role_seller_inventory_management|f|0
+agestylesdevelop+demo-electrohogar@gmail.com|role_seller_administration|t|1
+agestylesdevelop+demo-jugueteria-lectura@gmail.com|role_seller_support|f|0
+agestylesdevelop+demo-jugueteria@gmail.com|role_seller_administration|t|1
+agestylesdevelop+demo-moda-gestor@gmail.com|role_seller_order_management|f|0
+agestylesdevelop+demo-moda-malecon@gmail.com|role_seller_administration|t|28
+NO ENCONTRADO: Más
+NO ENCONTRADO: Clientes
+NO ENCONTRADO: Añadir cliente
+[salida 0]
