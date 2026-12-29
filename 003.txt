@@ -1,0 +1,40 @@
+id recipient_type recipient_id seller_id event_code group title body target read_at dedupe_key created_at updated_at deleted_at 
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+primera pasada → 0|
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+baja a 1 (por defecto calla) → 0|
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+se agota S → 1|Producto agotado: «Vestido de lino · S» se ha quedado sin unidades.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+sigue agotada → 1|Producto agotado: «Vestido de lino · S» se ha quedado sin unidades.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+repuesta → 1|Producto agotado: «Vestido de lino · S» se ha quedado sin unidades.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+se agota otra vez → 2|Producto agotado: «Vestido de lino · S» se ha quedado sin unidades.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+la tienda elige 2: nada de golpe → 2|Producto agotado: «Vestido de lino · S» se ha quedado sin unidades.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    No workflow to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/workflows. skipped.
+M baja a 1 → 3|Producto agotado: «Vestido de lino · S» se ha quedado sin unidades. | Stock bajo: «Vestido de lino · M» tiene pocas unidades (1 unidad).
+|52
+0:ok|27
+2:ok|8
+2:empty|3
+2:low|8
+0:empty|6
+[salida 0]
