@@ -1,0 +1,11 @@
+171
+bloques 7
+
+7. Avísame cuando vuelva
+  ✔ hay un producto agotado
+  ✔ el comprador pide el aviso
+  ✔ la tienda da de alta 3 unidades
+  ✔ le llega el aviso
+
+4 bien, 0 mal
+[salida 0]
