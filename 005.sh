@@ -1,0 +1,1 @@
+tel tap "Borrar búsqueda"; tel campo 0 "guayabera"; sleep 3; adb shell input keyevent 111; tel tap "Guayabera" 1; sleep 4; tel foto a; tel ui | head -40; tel tap "Agregar" 0; sleep 3; tel foto b; tel ui | head -40
