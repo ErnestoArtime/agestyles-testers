@@ -1,0 +1,11 @@
+Night mode: yes
+  AgeStyles [42,147 322x77]
+  AgeStyles [136,147 227x77]
+  Gestiona tu tienda [90,330 900x79]
+  Entra con tu cuenta de equipo para continuar. [90,435 900x136]
+  Correo del equipo [90,645 900x67]
+*F nombre@tienda.com [90,736 900x137]
+  Contraseña [90,927 900x67]
+*F Tu contraseña [90,1018 900x138]
+
+[salida 0]
