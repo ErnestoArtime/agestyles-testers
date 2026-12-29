@@ -1,0 +1,42 @@
+  Salir sin guardar [386,1316 309x57]
+* Seguir editando [117,1434 847x126]
+  Seguir editando [391,1468 298x57]
+NO ENCONTRADO: Pago de Demo
+NO ENCONTRADO: Aprobar
+NO ENCONTRADO: Sí, aprobar
+NO ENCONTRADO: Tiendas (
+NO ENCONTRADO: Demo · Moda
+  Habana del Este [82,296 545x54]
+*F — [658,286 342x100]
+  La Habana Vieja [82,448 545x54]
+*F — [658,412 342x126]
+  La Lisa [82,600 545x54]
+*F — [658,564 342x126]
+  Marianao [82,753 545x54]
+*F — [658,717 342x126]
+  Playa [82,905 545x54]
+*F — [658,869 342x126]
+  Plaza de la Revolución [82,1057 545x54]
+*F — [658,1021 342x126]
+  Regla [82,1209 545x54]
+*F — [658,1173 342x126]
+  San Miguel del Padrón [82,1362 545x54]
+*F — [658,1326 342x126]
+  Entregas de las tiendas [112,1527 926x61]
+  0 de 5 entregas a domicilio usan estas reglas. [81,1651 918x54]
+  Para que el modo elegido se use, las entregas a domicilio de las tiendas deben aplicarse a estas reglas. Tambi [81,173
+  Cambios sin guardar [42,2223 713x50]
+* Guardar [786,2185 252x126]
+  Guardar [835,2219 152x57]
+NO ENCONTRADO: Cerrar
+NO ENCONTRADO: Planes (
+NO ENCONTRADO: Plan Basico
+  San Miguel del Padrón [82,1362 545x54]
+*F — [658,1326 342x126]
+  Entregas de las tiendas [112,1527 926x61]
+  0 de 5 entregas a domicilio usan estas reglas. [81,1651 918x54]
+  Para que el modo elegido se use, las entregas a domicilio de las tiendas deben aplicarse a estas reglas. Tambi [81,1737 918x240]
+  Cambios sin guardar [42,2223 713x50]
+* Guardar [786,2185 252x126]
+  Guardar [835,2219 152x57]
+[salida 0]
