@@ -1,0 +1,16 @@
+200
+24:export const CODIFIER_KEY = "agestyles_codifier";
+/tmp/roja.jpg: 1 file pushed, 0 skipped. 206.1 MB/s (24658 bytes in 0.000s)
+/tmp/azul.jpg: 1 file pushed, 0 skipped. 198.2 MB/s (24606 bytes in 0.000s)
+/tmp/verde.jpg: 1 file pushed, 0 skipped. 206.7 MB/s (23820 bytes in 0.000s)
+  This app can only access the photos you select [248,1013 584x39]
+  Recent [0,1262 1080x147]
+* Photo taken on Dec 29, 2026, 3:59:49 PM [0,1409 354x355]
+* Photo taken on Dec 29, 2026, 3:59:49 PM [362,1409 355x355]
+* Photo taken on Dec 29, 2026, 3:59:49 PM [725,1409 355x355]
+* Cancel [0,1104 147x147]
+ + Photos [267,1115 273x126]
+ + Photos [345,1152 116x51]
+* Albums [540,1115 273x126]
+  Albums [614,1152 125x51]
+[salida 0]
