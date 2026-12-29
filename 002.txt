@@ -1,0 +1,20 @@
+inicio 1 de 5
+izq 120 ms → 1 de 5
+der 120 ms → 1 de 5
+izq 220 ms → 2 de 5
+der 220 ms → 1 de 5
+izq 400 ms → 2 de 5
+der 400 ms → 1 de 5
+izq 700 ms → 2 de 5
+der 700 ms → 1 de 5
+por encima, sin tocar la foto (y=1900)
+→ 2 de 5
+→ 3 de 5
+→ 4 de 5
+por debajo de la foto, luego atrás
+→ 3 de 5
+→ 2 de 5
+→ 1 de 5
+/sdcard/v.mp4: 1 file pulled, 0 skipped. 146.6 MB/s (1054330 bytes in 0.007s)
+→ 2 de 5
+[salida 0]
