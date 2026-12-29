@@ -1,0 +1,1 @@
+tel tap Cerrar; tel tap Más 0; sleep 3; tel foto a; tel ui | sed -n 3,60p; tel tap "Análisis"; sleep 5; tel foto b; tel ui | sed -n 3,30p; tel tap Volver; tel tap Notificaciones 1 || tel tap Notificaciones 0; sleep 3; tel ui | sed -n 3,12p; tel foto c
