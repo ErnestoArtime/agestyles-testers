@@ -1,0 +1,43 @@
+2
+ 01:02:18 up 5 min,  0 users,  load average: 2.01, 4.36, 2.39
+== abrir y deslizar, 100 ms
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+== abrir y deslizar, 150 ms
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+== abrir y deslizar, 220 ms
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+NO ENCONTRADO: Productos
+NO ENCONTRADO: Vestido de lino
+1ª:  · 2ª: 
+[salida 0]
