@@ -1,0 +1,3 @@
+ir() { adb shell am start -a android.intent.action.VIEW -d "agestyles-business-lab://$1" com.eavlabs.agestyles.businesslab >/dev/null 2>&1; sleep ${2:-4}; }
+i=0; for p in agent-sale store-customers movements store-restock store-reviews analytics commissions store-coupons store-info store-currency cup-prices store-profile store-template store-home store-sections store-subdomain catalog-import catalog-request category-requests team my-plan notifications notification-preferences settings; do i=$((i+1)); ir $p; tel foto $(printf p%02d $i); done
+for k in 0 1 2 3; do a=""; for j in 1 2 3 4 5 6; do a="$a $(printf p%02d $((k*6+j))).jpg"; done; hoja h$k.jpg $a; done; tel fallos
