@@ -1,0 +1,53 @@
+{"pickup": false, "delivery": true, "delivery_note": null}
+* Entrega y recogida, Pon tu precio de domicilio o indica que solo hay recogida., Pendiente [45,1123 990x209]
+  Entrega y recogida [208,1147 509x54]
+  Pon tu precio de domicilio o indica que solo hay recogida. [208,1211 509x96]
+  Pendiente [747,1201 168x51]
+* Catálogo, 1 producto publicado, Completo [45,1332 990x161]
+  Información de la tienda [42,733 996x180]
+* Información de la tienda, Solo envío a domicilio [75,766 931x116]
+  Información de la tienda [212,766 714x54]
+  Solo envío a domicilio [212,827 714x53]
+*F Buscar productos [149,958 564x108]
+  Aplicar [853,1544 134x57]
+  Subtotal [42,1688 137x51]
+  5,00 USD [888,1688 150x51]
+  Total [73,1792 89x54]
+  5,00 USD [805,1785 201x67]
+  ≈ 4.850 CUP · referencia [618,1897 344x43]
+* Información sobre la tasa de cambio [970,1881 68x68]
+* Ver catálogo [42,1981 482x126]
+  Ver catálogo [163,2015 240x57]
+* Ir a pagar [556,1981 482x126]
+  Ir a pagar [707,2015 179x57]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+*+ 1, Carrito [278,2181 254x135]
+ + 1 [404,2186 50x50]
+ + Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+* Cuenta [818,2181 254x135]
+  Cuenta [894,2267 102x43]
+id|text||not null|
+seller_id|text||not null|
+member_id|text||not null|
+role_id|text|||
+is_owner|boolean||not null|false
+metadata|jsonb|||
+created_at|timestamp with time zone||not null|now()
+updated_at|timestamp with time zone||not null|now()
+deleted_at|timestamp with time zone|||
+selmem_01MB185YH3AV1706PNGZCZ33P8|sel_01MB185YG5ME4G5BEHY6770GMJ|mem_01MB185YGNP3BNDPE2AXECYRAM|role_seller_administration|t||2026-12-29 15:54:53.347+00|2026-12-29 15:54:53.347+00|
+selmem_01MB185YND7DNA86YF7QV2JH0B|sel_01MB185YG5ME4G5BEHY6770GMJ|mem_01MB185YN8KYN5HJ8SHQSE4YAR|role_seller_inventory_management|f||2026-12-29 15:54:53.485+00|2026-12-29 15:54:53.485+00|
+selmem_01MB1860KHQ306V5DNN7R6Z289|sel_01MB1860K0VZJEZ3VEBXTC0089|mem_01MB1860K9J69WK9JE3N8XWBKK|role_seller_administration|t||2026-12-29 15:54:55.473+00|2026-12-29 15:54:55.473+00|
+mem_01MB185YGNP3BNDPE2AXECYRAM|agestylesdevelop+demo-electrohogar@gmail.com
+mem_01MB185YN8KYN5HJ8SHQSE4YAR|agestylesdevelop+demo-electrohogar-almacen@gmail.com
+mem_01MB1860K9J69WK9JE3N8XWBKK|agestylesdevelop+demo-moda-malecon@gmail.com
+mem_01MB1860Q4CHGN8C04PV9NKR4N|agestylesdevelop+demo-moda-gestor@gmail.com
+mem_01MB1863DRGDMF2QBX1ZE866MJ|agestylesdevelop+demo-bodega@gmail.com
+mem_01MB1864MDM9EJTM7VBYQ16157|agestylesdevelop+demo-belleza@gmail.com
+mem_01MB1865YGR4R0HA4QNKTBRQA4|agestylesdevelop+demo-jugueteria@gmail.com
+mem_01MB186625A708K3A03B38BQ0T|agestylesdevelop+demo-jugueteria-lectura@gmail.com
+mem_01MB18E8PFN2M8RS02GKPCZ9NZ|yanet@lab.example
+[salida 0]
