@@ -1,0 +1,1 @@
+cd "$LAB"; grep -n "le llega el aviso" agestyles/lab/procesos.mjs | cut -d: -f1; n=$(awk '/await bloque\("/{b=$0} /le llega el aviso/{print b}' agestyles/lab/procesos.mjs | grep -oE '"[0-9]+' | tr -d '"' | sort -u | paste -sd,); echo "bloques $n"; SOLO=$n timeout 380 node agestyles/lab/procesos.mjs 2>&1 | tail -40
