@@ -1,0 +1,82 @@
+antes 200
+suspendida: pedidos 403 {"type":"forbidden","message":"This seller account is suspended"}
+suspendida: cancelar 403 {"type":"forbidden","message":"This seller account is suspended"}
+admin avanza 201 {"fulfillment":{"id":"ful_01MB193D5DTDDYWSTK6WT4KAQX","location_id":"sloc_01MB185Y92SYK8BNDBTH5M1BY5","packed_at":null,"shipped_at":null,"marked_shipp
+seller_store_approved|6
+seller_store_suspended|2
+tallas 200 XS S M L XL XXL XXS
+NO ENCONTRADO: Descartar
+NO ENCONTRADO: Planes y avisos
+NO ENCONTRADO: Planes
+NO ENCONTRADO: Descartar
+  Administración de AgeStyles [179,339 651x54]
+  Afecta a todas las tiendas [179,398 651x43]
+* Resumen [32,509 829x120]
+  Resumen [137,543 699x51]
+* Tiendas [32,635 829x120]
+  Tiendas [137,669 699x51]
+* Usuarios [32,761 829x120]
+  Usuarios [137,795 699x51]
+* Pedidos [32,887 829x120]
+  Pedidos [137,921 699x51]
+* Catálogo y Tienda [32,1023 829x121]
+  Catálogo y Tienda [137,1057 626x51]
+* Codificadores [32,1144 829x121]
+  Codificadores [171,1178 665x51]
+* Portada de la Tienda [32,1265 829x120]
+  Portada de la Tienda [171,1299 665x51]
+*+ Entregas [32,1385 829x121]
+  Entregas [171,1419 665x51]
+* Moneda [32,1506 829x121]
+  Moneda [171,1540 665x51]
+* Mantenimiento [32,1627 829x121]
+  Mantenimiento [171,1661 665x51]
+* Por revisar [32,1764 829x108]
+  Por revisar [137,1798 626x51]
+  A [84,1939 27x54]
+  admin@lab.example [169,1915 672x54]
+  Superadministrador · admin@lab.example [169,1974 672x43]
+* Ajustes de la app [32,2044 829x105]
+  Ajustes de la app [137,2071 699x51]
+* Comprar en AgeStyles [32,2154 829x105]
+  Comprar en AgeStyles [137,2181 699x51]
+* Cerrar sesión [32,2264 829x105]
+  Cerrar sesión [137,2291 699x51]
+NO ENCONTRADO: Pago de
+NO ENCONTRADO: Demo · Moda
+NO ENCONTRADO: Aprobar
+NO ENCONTRADO: Sí, aprobar
+NO ENCONTRADO: Tiendas (
+NO ENCONTRADO: Demo · Moda
+* Usuarios [32,493 829x77]
+  Usuarios [137,493 699x42]
+* Pedidos [32,576 829x120]
+  Pedidos [137,610 699x51]
+* Catálogo y Tienda [32,712 829x121]
+  Catálogo y Tienda [137,746 626x51]
+* Codificadores [32,833 829x121]
+  Codificadores [171,867 665x51]
+* Portada de la Tienda [32,954 829x120]
+  Portada de la Tienda [171,988 665x51]
+*+ Entregas [32,1074 829x121]
+  Entregas [171,1108 665x51]
+* Moneda [32,1195 829x121]
+  Moneda [171,1229 665x51]
+* Mantenimiento [32,1316 829x121]
+  Mantenimiento [171,1350 665x51]
+* Por revisar [32,1453 829x121]
+  Por revisar [137,1487 626x51]
+* Planes y avisos [32,1589 829x121]
+  Planes y avisos [137,1623 626x51]
+  Versión 1.6.4 [32,1725 829x131]
+  A [84,1939 27x54]
+  admin@lab.example [169,1915 672x54]
+  Superadministrador · admin@lab.example [169,1974 672x43]
+* Ajustes de la app [32,2044 829x105]
+  Ajustes de la app [137,2071 699x51]
+* Comprar en AgeStyles [32,2154 829x105]
+  Comprar en AgeStyles [137,2181 699x51]
+* Cerrar sesión [32,2264 829x105]
+  Cerrar sesión [137,2291 699x51]
+
+[salida 0]
