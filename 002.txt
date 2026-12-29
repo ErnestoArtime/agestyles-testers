@@ -1,0 +1,29 @@
+== 100 ms
+se movió
+se movió
+se movió
+se movió
+se movió
+se movió
+== 150 ms
+se movió
+se movió
+se movió
+se movió
+se movió
+se movió
+== 220 ms
+se movió
+se movió
+se movió
+se movió
+se movió
+se movió
+== 350 ms
+se movió
+se movió
+se movió
+se movió
+se movió
+se movió
+[salida 0]
