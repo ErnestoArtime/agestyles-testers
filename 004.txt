@@ -1,0 +1,108 @@
+
+34. Opiniones con pedido entregado
+  ✔ hay un producto con existencias
+  ✔ compra
+  ✔ sin entregar no se puede opinar y lo explica
+  ✔ se entrega la mitad
+  ✔ con la mitad no se invita ni se puede opinar
+  ✔ se entrega el resto
+  ✔ una sola invitación a opinar
+  ✔ el pedido ofrece el producto y la tienda, y dice cómo se firma
+  ✔ sin sesión no
+  ✔ otro comprador no ve el pedido ni opina
+  ✔ ni sobre algo que no está en el pedido
+  ✔ la nota va de 1 a 5
+  ✔ las rutas de Mercur están cerradas
+  ✔ doble toque: una sola opinión
+  ✔ devuelve la opinión
+  ✔ también opina de la tienda
+  ✔ se publica firmada con nombre e inicial, sin nada más
+  ✔ la tienda tiene su media
+  ✔ la tienda recibe un aviso por opinión
+  ✔ la cambia y sale como «Comprador»
+  ✔ la tienda la ve entre las pendientes, sin el pedido
+  ✔ otra tienda no la ve ni la responde
+  ✔ solo lectura las ve, pero no responde ni denuncia
+  ✔ el almacén no entra
+  ✔ sin sesión tampoco
+  ✔ doble toque al responder
+  ✔ corrige su respuesta
+  ✔ el comprador recibe un solo aviso
+  ✔ la tienda no puede ocultar
+  ✔ denuncia, y sigue a la vista
+  ✔ administración la ve la primera
+  ✔ ocultar pide un motivo
+  ✔ se oculta y deja de contar
+  ✔ el comprador lee el motivo
+  ✔ reescribirla no la devuelve
+  ✔ administración la vuelve a mostrar
+  ✔ la tarjeta del catálogo trae la media
+  ✔ sin opiniones la tarjeta no trae nada
+  ✔ pasados 30 días ya no se cambia
+  ✔ la de la tienda iba firmada
+  ✔ borra su cuenta
+  ✔ la opinión se queda como «Comprador»
+  ✔ con la cuenta borrada ya no se opina
+
+35. Rebaja con fechas y precio por cantidad
+  ✔ hay una oferta con existencias
+  ✔ sin sesión no
+  ✔ solo lectura no
+  ✔ otra tienda no
+  ✔ y nada ha cambiado
+  ✔ rechaza: sin fecha de fin
+  ✔ rechaza: más de 90 días
+  ✔ rechaza: fecha pasada
+  ✔ rechaza: más cara que la normal
+  ✔ rechaza: porcentaje imposible
+  ✔ doble toque: una sola rebaja
+  ✔ la oferta cuesta un 20 % menos
+  ✔ el catálogo lo enseña al momento, con el precio de antes
+  ✔ y tiene filtro de rebajas
+  ✔ el público ve el precio normal real y la fecha
+  ✔ Productos lo señala
+  ✔ rechaza una cantidad más cara
+  ✔ guarda desde 3 unidades
+  ✔ una unidad: precio rebajado
+  ✔ tres unidades: precio por cantidad
+  ✔ al bajar a dos vuelve a la rebaja
+  ✔ al añadir otra suma tres y baja
+  ✔ el pedido cobra el precio rebajado
+  ✔ el cupón descuenta sobre él
+  ✔ con un precio normal menor manda el normal
+  ✔ subir el precio no infla el «antes»
+  ✔ sigue rebajado hasta su hora
+  ✔ al acabar, el catálogo vuelve al precio normal
+  ✔ no cobra el precio caducado y lo explica
+  ✔ el carrito ya enseña el normal
+  ✔ al confirmar de nuevo compra al precio normal
+  ✔ repetir la confirmación devuelve el mismo pedido
+  ✔ terminar antes de tiempo, también con doble toque
+  ✔ una futura no se aplica ni se publica
+
+36. Caja sin internet
+  ✔ la app sabe qué persona vende
+  ✔ el catálogo que se guarda trae precio, SKU y existencias
+  ✔ y la tasa se puede leer
+  ✔ dos envíos de la misma venta son una
+  ✔ y descuentan una sola vez
+  ✔ queda con la hora a la que se cobró
+  ✔ y con el precio cobrado
+  ✔ el movimiento lleva la misma hora y dice que fue sin conexión
+  ✔ sale en los informes de su día
+  ✔ con el reloj adelantado se guarda la hora de verdad
+  ✔ una hora futura se rechaza
+  ✔ más de 7 días se rechaza
+  ✔ sin existencias se rechaza con el motivo
+  ✔ un producto retirado se rechaza
+  ✔ no se envía como otra persona
+  ✔ ni a otra tienda
+  ✔ solo lectura no puede vender
+  ✔ sin sesión tampoco
+  ✔ nada de eso movió existencias
+  ✔ el gestor no lee la venta de la dueña repitiendo su clave
+  ✔ corregida y reenviada con la misma clave, se registra
+  ✔ una app anterior sigue vendiendo
+
+99 bien, 0 mal
+[salida 0]
