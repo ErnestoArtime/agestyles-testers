@@ -1,0 +1,46 @@
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: FATAL EXCEPTION: main
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: Process: com.eavlabs.agestyles.businesslab, PID: 6266
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: com.facebook.soloader.SoLoaderDSONotFoundError: couldn't find DSO to load: libreactnative.so
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	existing SO sources: 
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 		SoSource 0: ApplicationSoSource[DirectorySoSource[root = /data/app/~~GYx0BBEzFHZcwNzuO-AoCQ==/com.eavlabs.agestyles.businesslab-FPKGLMgIv8zxoKLJqwLCOA==/lib/arm64 flags = 0]]
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 		SoSource 1: DirectApkSoSource[root = [/data/app/~~GYx0BBEzFHZcwNzuO-AoCQ==/com.eavlabs.agestyles.businesslab-FPKGLMgIv8zxoKLJqwLCOA==/base.apk!/lib/x86_64]]
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 		SoSource 2: DirectorySoSource[root = /system/lib64 flags = 3]
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 		SoSource 3: DirectorySoSource[root = /vendor/lib64 flags = 3]
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	Native lib dir: /data/app/~~GYx0BBEzFHZcwNzuO-AoCQ==/com.eavlabs.agestyles.businesslab-FPKGLMgIv8zxoKLJqwLCOA==/lib/arm64
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.doLoadLibraryBySoName(SoLoader.java:1216)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoNameImpl(SoLoader.java:1078)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoName(SoLoader.java:943)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryOnAndroid(SoLoader.java:859)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:842)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:812)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxInterop.<clinit>(ReactNativeFeatureFlagsCxxInterop.kt:28)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxAccessor.override(ReactNativeFeatureFlagsCxxAccessor.kt:635)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlags.override(ReactNativeFeatureFlags.kt:414)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:97)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:43)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative(ReactNativeApplicationEntryPoint.java:31)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.eavlabs.agestyles.businesslab.MainApplication.onCreate(MainApplication.kt:48)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1316)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6998)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2236)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-29 04:40:14.065  6266  6266 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-29 04:40:14.066   519  6291 I DropBoxManagerService: add tag=data_app_crash isTagEnabled=true flags=0x2
+12-29 04:40:14.066   519  1772 W ActivityTaskManager:   Force finishing activity com.eavlabs.agestyles.businesslab/.MainActivity
+12-29 04:40:14.068  6266  6266 I Process : Sending signal. PID: 6266 SIG: 9
+12-29 04:40:14.069   834   864 V WindowManagerShell: Transition requested: android.os.BinderProxy@554d39e TransitionRequestInfo { type = CLOSE, triggerTask = null, remoteTransition = null, displayChange = null }
+--------- beginning of kernel
+12-29 04:40:14.269     0     0 I binder  : undelivered TRANSACTION_COMPLETE
+12-29 04:40:14.270     0     0 I binder  : undelivered transaction 724348, process died.
+12-29 04:40:14.078   519  1772 I ActivityManager: Process com.eavlabs.agestyles.businesslab (pid 6266) has died: fg  TOP 
+12-29 04:40:14.078   519   537 D DisplayManagerService: Drop pending events for gone uid 10192
+12-29 04:40:14.078   519   548 I libprocessgroup: Successfully killed process cgroup uid 10192 pid 6266 in 0ms
+12-29 04:40:14.082   519  1676 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-29 04:40:14.083  1097  2051 D OneSearchSuggestProvider: Established or reuse existing binder channel authority=com.google.android.googlequicksearchbox

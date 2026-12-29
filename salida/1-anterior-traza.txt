@@ -1,0 +1,46 @@
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: FATAL EXCEPTION: main
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: Process: com.eavlabs.agestyles.businesslab, PID: 3862
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: com.facebook.soloader.SoLoaderDSONotFoundError: couldn't find DSO to load: libreactnative.so
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	existing SO sources: 
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 		SoSource 0: ApplicationSoSource[DirectorySoSource[root = /data/app/~~UNvsrWRFPn4BrlO9m4mu2A==/com.eavlabs.agestyles.businesslab-eSrNVYOjdLPzi3PIPcN5pw==/lib/arm64 flags = 0]]
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 		SoSource 1: DirectApkSoSource[root = [/data/app/~~UNvsrWRFPn4BrlO9m4mu2A==/com.eavlabs.agestyles.businesslab-eSrNVYOjdLPzi3PIPcN5pw==/base.apk!/lib/x86_64]]
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 		SoSource 2: DirectorySoSource[root = /system/lib64 flags = 3]
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 		SoSource 3: DirectorySoSource[root = /vendor/lib64 flags = 3]
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	Native lib dir: /data/app/~~UNvsrWRFPn4BrlO9m4mu2A==/com.eavlabs.agestyles.businesslab-eSrNVYOjdLPzi3PIPcN5pw==/lib/arm64
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.doLoadLibraryBySoName(SoLoader.java:1216)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoNameImpl(SoLoader.java:1078)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryBySoName(SoLoader.java:943)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibraryOnAndroid(SoLoader.java:859)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:842)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.soloader.SoLoader.loadLibrary(SoLoader.java:812)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxInterop.<clinit>(ReactNativeFeatureFlagsCxxInterop.kt:28)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsCxxAccessor.override(ReactNativeFeatureFlagsCxxAccessor.kt:635)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.react.internal.featureflags.ReactNativeFeatureFlags.override(ReactNativeFeatureFlags.kt:414)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:97)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load(DefaultNewArchitectureEntryPoint.kt:43)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative(ReactNativeApplicationEntryPoint.java:31)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.eavlabs.agestyles.businesslab.MainApplication.onCreate(MainApplication.kt:48)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1316)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6998)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2236)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-29 04:38:07.279  3862  3862 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-29 04:38:07.282  2633  2633 W kch     : [Gmail] ExchangeUpgradeReceiver: ExchangeUpgradeReceiver: action=android.intent.action.BOOT_COMPLETED data=null [CONTEXT android_log_tag="EasBundling" ]
+12-29 04:38:07.282  2633  2633 W kch     : [Gmail] ExchangeUpgradeUtils: ExchangeUpgradeUtils: isExchangeLegacy=false [CONTEXT android_log_tag="EasBundling" ]
+12-29 04:38:07.283   519   532 W ActivityTaskManager:   Force finishing activity com.eavlabs.agestyles.businesslab/.MainActivity
+12-29 04:38:07.283   519  2536 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-29 04:38:07.283   519  2536 D PackageManager: Clear ephemeral installer activity
+12-29 04:38:07.283   834   864 V WindowManagerShell: Transition requested: android.os.BinderProxy@ee333c1 TransitionRequestInfo { type = CLOSE, triggerTask = null, remoteTransition = null, displayChange = null }
+12-29 04:38:07.284   519  2536 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-29 04:38:07.284   519  2536 D PackageManager: Clear ephemeral installer activity
+12-29 04:38:07.284   519  2536 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-29 04:38:07.284   519  2536 D PackageManager: Clear ephemeral installer activity
+12-29 04:38:07.284   519  2536 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-29 04:38:07.284   519  2536 D PackageManager: Clear ephemeral installer activity
