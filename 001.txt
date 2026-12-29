@@ -1,0 +1,57 @@
+DEMO-MODA-MALECON-SOMBRERO-YAREY-1:9:15 DEMO-MODA-MALECON-BLUSA-ALGODON-2:6:18 DEMO-MODA-MALECON-VESTIDO-LINO-2:5:32 DEMO-MODA-MALECON-PANTALON-CHINO-3:5:27 DEMO-MODA-MALECON-BLUSA-ALGODON-1:4:18 DEMO-MODA-MALECON-GUAYABERA-2:4:40 DEMO-MODA-MALECON-GUAYABERA-3:4:40 DEMO-MODA-MALECON-VESTIDO-LINO-1:3:32 DEMO-MODA-MALECON-BLUSA-ALGODON-6:3:18 DEMO-MODA-MALECON-PANTALON-CHINO-2:3:27 DEMO-MODA-MALECON-VESTIDO-LINO-3:2:32 DEMO-MODA-MALECON-BLUSA-ALGODON-4:2:18 DEMO-MODA-MALECON-GUAYABERA-1:2:40 DEMO-MODA-MALECON-PANTALON-CHINO-4:2:27 DEMO-MODA-MALECON-BLUSA-ALGODON-3:1:18 DEMO-MODA-MALECON-GUAYABERA-4:1:40
+22 {"code":"insufficient_inventory","type":"not_allowed","message":"Some inventory item linked to an offer does not have sufficient stock"}
+23 {"code":"insufficient_inventory","type":"not_allowed","message":"Some inventory item linked to an offer does not have sufficient stock"}
+pedidos 22
+22|order_01MB18B9PQMZ10VC4D1D7T526N|2026-12-29 01:57:49.921795+00
+21|order_01MB18B8V7AZ0FZ61B0P70E7JT|2026-12-28 18:57:49.879111+00
+20|order_01MB18B7R49PZAZ9PZF1BWE31N|2026-12-28 11:57:49.83618+00
+19|order_01MB18B6R4PVXHSYVW5ND0QKGH|2026-12-28 04:57:49.793766+00
+18|order_01MB18B5MEPG617S53B25CSMY8|2026-12-27 21:57:49.751557+00
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"Propietario","email":"agestylesdevelop+demo-electrohogar@gmail.com","password":"Demo-53X0XdMxja6w"}
+DEMO_CREDENTIAL {"store":"Demo · ElectroHogar Habana","role":"role_seller_inventory_management","email":"agestylesdevelop+demo-electrohogar-almacen@gmail.com","password":"Demo-Kk5jyx2cM44m"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"Propietario","email":"agestylesdevelop+demo-moda-malecon@gmail.com","password":"Demo-j80PvDrBM0gY"}
+DEMO_CREDENTIAL {"store":"Demo · Moda Malecón","role":"role_seller_order_management","email":"agestylesdevelop+demo-moda-gestor@gmail.com","password":"Demo-Pr32SCWxZvul"}
+DEMO_CREDENTIAL {"store":"Demo · Bodega La Esquina","role":"Propietario","email":"agestylesdevelop+demo-bodega@gmail.com","password":"Demo-IA0PETBYw7pM"}
+DEMO_CREDENTIAL {"store":"Demo · Belleza Vedado","role":"Propietario","email":"agestylesdevelop+demo-belleza@gmail.com","password":"Demo-2vJcBSfokKf4"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"Propietario","email":"agestylesdevelop+demo-jugueteria@gmail.com","password":"Demo-Nm8MKJsaMJnd"}
+DEMO_CREDENTIAL {"store":"Demo · Juguetería Arcoíris","role":"role_seller_support","email":"agestylesdevelop+demo-jugueteria-lectura@gmail.com","password":"Demo-7ZFsAiwvJhkq"}
+* Abrir menú de navegación [11,143 126x126]
+  Resumen [158,171 755x71]
+* Notificaciones, 23 sin leer [949,149 115x115]
+  23 [1014,164 34x39]
+  Demo · Moda Malecón [94,380 891x92]
+  Propietario · @demo-moda-malecon [94,485 891x47]
+* Pedidos, 22 [58,585 321x241]
+  Pedidos [181,627 128x47]
+  22 [177,689 82x95]
+* Productos, 5 [379,585 322x241]
+  Productos [486,627 160x47]
+  5 [519,689 41x95]
+* Inventario, 19 [701,585 321x241]
+  Inventario [810,627 155x47]
+  19 [820,689 82x95]
+  Por atender [42,864 996x61]
+* 22 pedidos necesitan atención, Revisar pedidos pendientes [45,952 990x200]
+  22 pedidos necesitan atención [216,996 702x54]
+  Revisar pedidos pendientes [216,1060 702x48]
+* 6 artículos agotados, Sin unidades para vender. [45,1151 990x199]
+  6 artículos agotados [216,1195 702x54]
+  Sin unidades para vender. [216,1259 702x48]
+  Accesos rápidos [42,1390 996x61]
+* Análisis de ventas [45,1478 990x152]
+  Análisis de ventas [171,1527 748x54]
+* Movimientos de inventario [45,1630 990x153]
+  Movimientos de inventario [171,1679 748x54]
+* Equipo y permisos [45,1782 990x152]
+  Equipo y permisos [171,1831 748x54]
+*+ Resumen [0,2188 216x136]
+  Resumen [51,2274 113x37]
+* Productos [216,2188 216x136]
+  Productos [262,2274 124x37]
+* Inventario [432,2188 216x136]
+  Inventario [479,2274 121x37]
+* Pedidos [648,2188 216x136]
+  Pedidos [707,2274 97x37]
+* Más [864,2188 216x136]
+  Más [945,2274 53x37]
+[salida 0]
