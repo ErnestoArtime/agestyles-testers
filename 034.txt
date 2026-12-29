@@ -1,0 +1,32 @@
+  Nueva ficha · Short playa [56,1468 970x54]
+  Fila 3 · SKU NUEVO-01 [56,1530 970x56]
+  Las altas se publican en tu tienda y las correcciones se envían a revisión. Completa el precio y las existenci [55,1634 970x159]
+* Importar filas [56,1825 970x126]
+  Importar filas [417,1861 246x54]
+  Resultado de importación [53,2027 975x61]
+  Fila 2: corrección enviada a revisión. [55,2114 970x56]
+  Fila 3: ficha publicada. Completa el precio y las existencias. [55,2170 970x112]
+Vestido de lino|published|4
+Short playa|published|0
+confirmed|sel_01MB1861RRJNFRE2D2AZ9NHRK8
+pending|sel_01MB1861RRJNFRE2D2AZ9NHRK8
+confirmed|sel_01MB1861RRJNFRE2D2AZ9NHRK8
+* Cerrar [923,234 115x115]
+*! Producto anterior [21,350 116x116]
+  1 de 8 [491,382 97x50]
+* Producto siguiente [944,350 115x116]
+  Publicado [68,479 143x43]
+  Hay cambios en revisión. Podrás editar otra vez cuando AgeStyles los revise. [147,608 860x116]
+  Foto del producto [120,798 840x560]
+* Descargar foto [687,1222 116x115]
+* Compartir foto [824,1222 115x115]
+  Información [42,1438 996x61]
+  Marca · Malecón [42,1520 996x58]
+  Vestido fresco de lino, corte midi. Producto de demostración. [42,1599 996x116]
+  Variantes (4) [42,1794 996x61]
+  S [42,1893 799x54]
+  32,00 USD [851,1893 187x54]
+  DEMO-MODA-MALECON-VESTIDO-LINO-1 [42,1947 799x50]
+  Quedan 3 [889,1947 149x50]
+  Existencias [42,2073 513x50]
+[salida 0]
