@@ -796,4 +796,50 @@ await bloque("40. Existencias desde la ficha y aviso al agotarse", async () => {
   ok("vuelve a 0", (await P(w, { threshold: 0 }, moda.h)).d.threshold === 0);
 });
 
+await bloque("41. Codificadores: cambiar nombre y eliminar tallas, marcas y familias", async () => {
+  const C = A + "/admin/agestyles/codifiers/attributes", M = A + "/admin/product-attributes", F = A + "/admin/catalog-families";
+  const borra = (u, h = admin) => pide(u, { method: "DELETE", h });
+  const crea = async (nombre, tallas) => (await P(M, { name: nombre, handle: `talla-lab-${X}-${tallas[0]}`.toLowerCase(), type: "multi_select", is_variant_axis: true, is_filterable: true, metadata: { agestyles_codifier: "size", size_type: `lab-${X}` }, values: tallas.map((name, rank) => ({ name, rank })) }, admin)).d.product_attribute;
+  const tipo = await crea(`Talla de lab ${X}`, ["A1", "A2", "A3"]);
+  if (!ok("se crea un tipo de talla", !!tipo?.id, tipo)) return;
+  const v = (n) => tipo.values.find((x) => x.name === n).id; const uno = `${C}/${tipo.id}`;
+
+  const uso = await pide(uno, { h: admin }); ok("nadie lo usa", uso.s === 200 && uso.d.products === 0, uso);
+  ok("sin sesión no se puede", (await borra(uno, {})).s === 401);
+  ok("una tienda no puede", (await borra(uno, moda.h)).s >= 401);
+  ok("la ruta de Mercur sigue cerrada", (await borra(`${M}/${tipo.id}/values/${v("A1")}`)).s === 404);
+
+  // La talla renombrada tiene que seguir enlazada a una opción viva: si no, no se podría vender.
+  const enlace = () => sql(`select ov.value from product_attribute_value v join product_option_value ov on ov.id=v.product_option_value_id and ov.deleted_at is null where v.id='${v("A1")}'`);
+  const r = await P(`${uno}/values/${v("A1")}`, { name: "B1" }, admin); ok("una talla libre cambia de nombre", r.s === 200, r);
+  ok("y queda enlazada a su opción nueva", enlace() === "B1", enlace());
+  const opciones = () => sql(`select string_agg(ov.value, ',' order by ov.value) from product_attribute a join product_option_value ov on ov.option_id=a.product_option_id and ov.deleted_at is null where a.id='${tipo.id}'`);
+  ok("el nombre antiguo desaparece de la opción", opciones() === "A2,A3,B1", opciones());
+  ok("un nombre repetido se rechaza", (await P(`${uno}/values/${v("A1")}`, { name: "a2" }, admin)).s === 400);
+  const dos = await Promise.all([borra(`${uno}/values/${v("A3")}`), borra(`${uno}/values/${v("A3")}`)]);
+  ok("el doble toque borra una talla una vez", dos.some((x) => x.s === 200) && dos.every((x) => x.s < 500), dos);
+
+  const cat = (await pide(A + "/admin/agestyles/codifiers/categories", { h: admin })).d.categories[0].id;
+  const prod = sql(`select product_id from offer where seller_id='${moda.id}' and deleted_at is null limit 1`);
+  sql(`insert into product_attribute_value_link (id, product_id, product_attribute_value_id) values ('lab243${X}', '${prod}', '${v("A2")}')`);
+  const enUso = await borra(`${uno}/values/${v("A2")}`); ok("la talla en uso no se borra y dice cuántos", enUso.s === 400 && /La usa 1 producto/.test(enUso.d.message), enUso);
+  ok("ni se renombra", (await P(`${uno}/values/${v("A2")}`, { name: "Z" }, admin)).s === 400);
+  ok("ni se borra su tipo", (await borra(uno)).s === 400);
+  ok("el tipo sí cambia de nombre", (await P(uno, { name: `Talla de prueba ${X}` }, admin)).s === 200);
+  ok("pero tiene que empezar por «Talla»", (await P(uno, { name: "Prueba" }, admin)).s === 400);
+  sql(`delete from product_attribute_value_link where id='lab243${X}'`);
+  ok("sin uso, el tipo se borra", (await borra(uno)).s === 200); ok("y ya no está", (await pide(uno, { h: admin })).s === 404);
+
+  const fam = (await P(F, { handle: `lab-${X}`.toLowerCase(), name: `Lab ${X}`, category_id: cat, fields: [{ attribute_handle: "material", key: "Material", type: "text", required: false, options: [] }] }, admin)).d.family;
+  if (!ok("se crea una familia", !!fam?.id, fam)) return;
+  const fu = `${F}/${fam.id}`;
+  ok("cambia de nombre", (await P(fu, { name: `Laboratorio ${X}` }, admin)).d.catalog_family?.name === `Laboratorio ${X}`);
+  ok("se deja de ofrecer", (await P(fu, { is_active: false }, admin)).d.catalog_family?.is_active === false);
+  sql(`update product set metadata = coalesce(metadata,'{}'::jsonb) || '{"catalog_family_id":"${fam.id}"}' where id='${prod}'`);
+  const famUso = await borra(fu); ok("en uso no se borra", famUso.s === 400 && /La usa 1 producto/.test(famUso.d.message), famUso);
+  sql(`update product set metadata = metadata - 'catalog_family_id' where id='${prod}'`);
+  ok("una tienda no puede borrarla", (await borra(fu, moda.h)).s >= 401);
+  ok("sin uso se borra", (await borra(fu)).s === 200); ok("y ya no está", (await pide(fu, { h: admin })).s === 404);
+});
+
 console.log(`\n${bien} bien, ${malos.length} mal`); for (const m of malos) console.log(" ✖", m);
