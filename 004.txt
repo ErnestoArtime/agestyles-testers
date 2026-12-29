@@ -1,0 +1,15 @@
+* Navigate up [0,128 147x147]
+* Rotate [666,138 127x126]
+* Flip [793,138 127x126]
+* CROP [920,138 160x126]
+NO ENCONTRADO: Add
+* Navigate up [0,128 147x147]
+* Rotate [666,138 127x126]
+* Flip [793,138 127x126]
+* CROP [920,138 160x126]
+SIN CAMPO 0 0
+* Navigate up [0,128 147x147]
+* Rotate [666,138 127x126]
+* Flip [793,138 127x126]
+* CROP [920,138 160x126]
+[salida 0]
