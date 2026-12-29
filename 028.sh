@@ -1,0 +1,1 @@
+tel tap Más 0; sleep 2; tel foto a; tel ui | sed -n 5,50p; tel tap Comisiones || { tel tap "Existencias y ventas"; sleep 1; tel foto b; tel ui | sed -n 5,40p; tel tap Comisiones; }; sleep 5; tel foto c; tel ui
