@@ -1,0 +1,85 @@
+ERROR:  column "status" does not exist
+LINE 1: select event_code,recipient_type,recipient_id,status from ag...
+                                                      ^
+anotif_01MB1955HEBG1SPZ0ZWH90DYEW|customer|cus_01MB192TSESKZN2XMJ28FK4TPC||order_placed|orders|Pedido recibido|Hemos recibido tu pedido. Te avisaremos de cada novedad.|{"screen": "orders"}||order_group.created:og_01MB1954Q0FW5GAYJ42PTKWWA9:cus_01MB192TSESKZN2XMJ28FK4TPC|2026-12-29 16:11:56.334+00|2026-12-29 16:11:56.334+00|
+anotif_01MB1955GD1Z7SG3BQQD7CEYPR|member|mem_01MB1855S98Y71A1J3J777P4F6|sel_01MB1855PW16XRNEWXWA1Y2C92|seller_order_placed|orders|Pedido nuevo|Ha entrado un pedido nuevo en Demo · Juguetería Arcoíris.|{"params": {"id": "order_01MB1954QBDVP1SWP0WV59WXJ0"}, "screen": "orders"}||order.placed:order_01MB1954QBDVP1SWP0WV59WXJ0:mem_01MB1855S98Y71A1J3J777P4F6|2026-12-29 16:11:56.302+00|2026-12-29 16:11:56.302+00|
+anotif_01MB1955FYVEYJADFSKRZ81A8Y|member|mem_01MB1855Q1EXQNC2C2RKHRTVGN|sel_01MB1855PW16XRNEWXWA1Y2C92|seller_order_placed|orders|Pedido nuevo|Ha entrado un pedido nuevo en Demo · Juguetería Arcoíris.|{"params": {"id": "order_01MB1954QBDVP1SWP0WV59WXJ0"}, "screen": "orders"}||order.placed:order_01MB1954QBDVP1SWP0WV59WXJ0:mem_01MB1855Q1EXQNC2C2RKHRTVGN|2026-12-29 16:11:56.287+00|2026-12-29 16:11:56.287+00|
+adeliv_01MB1955HV4PHX7MN6PWE7MC4C|anotif_01MB1955HEBG1SPZ0ZWH90DYEW|push|skipped|0|2026-12-29 16:11:56.324+00||no_device||||2026-12-29 16:11:56.347+00|2026-12-29 16:12:00.084+00|
+adeliv_01MB1955GPW92SYCYQHXF1KGFX|anotif_01MB1955GD1Z7SG3BQQD7CEYPR|push|skipped|0|2026-12-29 16:11:56.3+00||no_device||||2026-12-29 16:11:56.31+00|2026-12-29 16:12:00.081+00|
+adeliv_01MB1955G72Q18Z01Y72FE4FYT|anotif_01MB1955FYVEYJADFSKRZ81A8Y|push|skipped|0|2026-12-29 16:11:56.283+00||no_device||||2026-12-29 16:11:56.296+00|2026-12-29 16:12:00.078+00|
+adeliv_01MB1955FDN8SC29QT1B6BBZCT|anotif_01MB1955F44HF1PH3981NGKSKS|push|skipped|0|2026-12-29 16:11:56.248+00||no_device||||2026-12-29 16:11:56.269+00|2026-12-29 16:12:00.075+00|
+adeliv_01MB185JHWQCE0Y9FJ8TN3YNPD|anotif_01MB185JHSF72AGWM34F0JAEHN|push|skipped|0|2026-12-29 15:54:41.08+00||no_device||||2026-12-29 15:54:41.085+00|2026-12-29 15:55:00.206+00|
+adeliv_01MB185JHMR6Q43EMBY8BSG1RV|anotif_01MB185JHH4S8JXRQZE93SFW5G|push|skipped|0|2026-12-29 15:54:41.072+00||no_device||||2026-12-29 15:54:41.076+00|2026-12-29 15:55:00.196+00|
+*F YaneisiPerez [96,814 889x126]
+*F Apellido [96,1046 889x126]
+*F nombre@ejemplo.com [96,1278 889x126]
+*F Al menos 8 caracteres [96,1510 889x126]
+* Navigate up [0,128 147x147]
+  Crear cuenta [189,166 305x71]
+  Crea tu cuenta [96,555 889x77]
+  Guarda y consulta tus pedidos desde tu cuenta. [96,647 889x56]
+  Nombre [96,745 889x51]
+*F YaneisiPerez [96,814 889x126]
+  Apellido [96,977 889x51]
+*F Apellido [96,1046 889x126]
+  Correo electrónico [96,1209 889x51]
+*F yaneisi@example.com [96,1278 889x126]
+  Contraseña [96,1441 889x51]
+*F ••••••••••• [96,1510 889x126]
+* Mostrar contraseña [864,1510 105x126]
+*! Crear cuenta [96,1674 889x126]
+  Crear cuenta [420,1708 241x57]
+  ¿Ya tienes una cuenta? Iniciar sesión [95,1841 889x56]
+  Iniciar sesión [622,1841 217x56]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+*+ Cuenta [818,2181 254x135]
+ + Cuenta [894,2267 102x43]
+NO ENCONTRADO: Abrir men
+* Navigate up [0,128 147x147]
+  Crear cuenta [189,166 305x71]
+  Crea tu cuenta [96,555 889x77]
+  Guarda y consulta tus pedidos desde tu cuenta. [96,647 889x56]
+  Nombre [96,745 889x51]
+*F YaneisiPerez [96,814 889x126]
+  Apellido [96,977 889x51]
+*F Apellido [96,1046 889x126]
+  Correo electrónico [96,1209 889x51]
+*F yaneisi@example.com [96,1278 889x126]
+  Contraseña [96,1441 889x51]
+*F ••••••••••• [96,1510 889x126]
+* Mostrar contraseña [864,1510 105x126]
+*! Crear cuenta [96,1674 889x126]
+  Crear cuenta [420,1708 241x57]
+  ¿Ya tienes una cuenta? Iniciar sesión [95,1841 889x56]
+  Iniciar sesión [622,1841 217x56]
+* Catálogo [8,2181 254x135]
+  Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+*+ Cuenta [818,2181 254x135]
+ + Cuenta [894,2267 102x43]
+NO ENCONTRADO: Mis pedidos
+* Navigate up [0,128 147x147]
+  Crear cuenta [189,166 305x71]
+  Crea tu cuenta [96,555 889x77]
+  Guarda y consulta tus pedidos desde tu cuenta. [96,647 889x56]
+  Nombre [96,745 889x51]
+*F YaneisiPerez [96,814 889x126]
+  Apellido [96,977 889x51]
+*F Apellido [96,1046 889x126]
+  Correo electrónico [96,1209 889x51]
+*F yaneisi@example.com [96,1278 889x126]
+  Contraseña [96,1441 889x51]
+*F ••••••••••• [96,1510 889x126]
+* Mostrar contraseña [864,1510 105x126]
+*! Crear cuenta [96,1674 889x126]
+f|yaneisi@example.com|cus_01MB192TSESKZN2XMJ28FK4TPC
+
+[salida 0]
