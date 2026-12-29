@@ -1,0 +1,1 @@
+tel xy 500 1000; sleep 2; tel tap "Centro Habana"; sleep 1; n=$(tel ui | grep "^\*F" | grep -n "tel" | cut -d: -f1); tel campo $((n-1)) 53334444; adb shell input keyevent 111; sleep 1; tel tap Continuar; sleep 5; tel foto b; tel ui | head -40; tel tap Continuar; sleep 5; tel foto c; tel ui | sed -n 10,50p
