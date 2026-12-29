@@ -1,0 +1,82 @@
+busca 1 -> 1,2,3,4
+busca #1 -> 
+busca maria -> 1,2,3
+busca maria-elena -> 1,2,3
+busca Ana -> 1,2,3,4
+busca 51234567 -> 1,2,3,4
+busca Prueba -> 1,2,3,4
+busca Moda -> 
+busca TRF-1001-1 -> 
+busca Plaza -> 1,2,3,4
+POST /admin/orders/x/cancel 404
+POST /admin/sellers 404
+GET /admin/products 404
+GET /admin/promotions 404
+GET /admin/customers 200
+{"pending_catalogs":0,"days":30,"orders":{"current":4,"previous":0},"revenue":{"current":{"USD":77.5},"previous":{}},"stores":{"total":7,"by_status":{"open":5,"pending_approval":2}},"products":{"published":28},"pending_payments":4,"top_stores":[{"id":"sel_01MB185Y4J6VXB3PGBCCPRS1NB","name":"Demo · Moda Malecón","orders":2,"revenue":64},{"id":"sel_01MB1860WFJYHK8J2C3GXY5R4S","name":"Demo · Bodega La Esquina","orders":2,"revenue":13.5}],"stores_without_sales":0}
+  Pedido #4 [42,194 747x78]
+* Cerrar [820,170 218x126]
+  Cerrar [869,204 118x57]
+  Demo · Bodega La Esquina · 29 dic 2026 [42,380 996x51]
+  Pedido [42,442 115x51]
+  Pago [276,442 85x51]
+  Entrega [726,442 127x51]
+  Pendiente [68,519 145x43]
+  Comprobante en revisión [302,519 360x43]
+  Sin preparar [752,519 177x43]
+  Artículos [42,622 996x61]
+  Café molido de Sierra Maestra [82,734 737x54]
+  250 g · 2 unidades · 0 entregadas · 2 pendientes [82,798 737x96]
+  9,00 USD [849,788 150x51]
+  Comprador y entrega [42,968 996x61]
+  Ana Prueba [82,1080 918x54]
+  ana-1798560043670@lab.example · 51234567 [82,1144 918x48]
+  Entrega a domicilio [82,1262 918x54]
+  Dirección de entrega [82,1387 918x54]
+  Calle 13 #51, Plaza de la Revolución, La Habana [82,1451 918x48]
+* Llamar [82,1561 446x126]
+  Llamar [273,1595 131x57]
+* WhatsApp [554,1561 446x126]
+  WhatsApp [713,1595 195x57]
+  Importes del pedido [42,1773 996x61]
+  Subtotal [82,1907 737x54]
+  9,00 USD [849,1908 150x51]
+  Envío [82,2054 737x54]
+  2,00 USD [849,2055 150x51]
+  Total [82,2201 716x54]
+  11,00 USD [828,2202 171x51]
+  Pedido #4 [42,194 747x78]
+* Cerrar [820,170 218x126]
+  Cerrar [869,204 118x57]
+  250 g · 2 unidades · 0 entregadas · 2 pendientes [82,338 737x16]
+  Comprador y entrega [42,428 996x61]
+  Ana Prueba [82,540 918x54]
+  ana-1798560043670@lab.example · 51234567 [82,604 918x48]
+  Entrega a domicilio [82,722 918x54]
+  Dirección de entrega [82,847 918x54]
+  Calle 13 #51, Plaza de la Revolución, La Habana [82,911 918x48]
+* Llamar [82,1021 446x126]
+  Llamar [273,1055 131x57]
+* WhatsApp [554,1021 446x126]
+  WhatsApp [713,1055 195x57]
+  Importes del pedido [42,1233 996x61]
+  Subtotal [82,1367 737x54]
+  9,00 USD [849,1368 150x51]
+  Envío [82,1514 737x54]
+  2,00 USD [849,1515 150x51]
+  Total [82,1661 716x54]
+  11,00 USD [828,1662 171x51]
+* Devoluciones [42,1848 996x126]
+  Devoluciones [413,1882 254x57]
+* Avanzar entrega (administración) [37,2053 1006x126]
+  Avanzar entrega (administración) [225,2087 629x57]
+  Lleva el pedido a su siguiente etapa en nombre de la tienda: preparar, listo, despachado, entregado. [36,2205 1008x96]
+* Cerrar el mensaje [0,0 1080x2400]
+  Verificar pago [63,786 954x827]
+  Verificar pago [373,1023 334x69]
+  Confirmas que llegaron 35,00 USD del pedido #1 (referencia TRF-1001-1). [117,1113 847x116]
+* Sí, verificar [117,1282 847x126]
+  Sí, verificar [434,1316 212x57]
+* Cancelar [117,1434 847x126]
+  Cancelar [457,1468 167x57]
+[salida 0]
