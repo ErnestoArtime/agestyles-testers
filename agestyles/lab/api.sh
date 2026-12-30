@@ -6,7 +6,7 @@ T=$RUNNER_TEMP; P=$(openssl rand -hex 24); mkdir -p "$T/media" "$T/fotos"
 cat > "$T/api.env" <<E
 export DATABASE_URL=postgres://agestyles_lab:$P@127.0.0.1:15472/agestyles_mercur_lab REDIS_URL=redis://127.0.0.1:16392
 export JWT_SECRET=$(openssl rand -hex 32) COOKIE_SECRET=$(openssl rand -hex 32) MEDUSA_DISABLE_TELEMETRY=true
-export AGESTYLES_MEDIA_DIR=$T/media AGESTYLES_MEDIA_URL=https://media.lab.invalid AGESTYLES_NOTIFICATIONS_QUIET_HOURS=off AGESTYLES_EXPO_API_URL=http://127.0.0.1:19290/--/api/v2
+export AGESTYLES_MEDIA_DIR=$T/media AGESTYLES_MEDIA_URL=https://media.lab.invalid AGESTYLES_BUSINESS_WEB_URL=https://negocio.lab.invalid AGESTYLES_STORE_WEB_URL=https://tienda.lab.invalid AGESTYLES_NOTIFICATIONS_QUIET_HOURS=off AGESTYLES_EXPO_API_URL=http://127.0.0.1:19290/--/api/v2
 export AGESTYLES_DEMO_CONFIRM=yes AGESTYLES_DEMO_PHOTOS_DIR=$T/fotos
 E
 . "$T/api.env"

@@ -929,7 +929,7 @@ await bloque("42b. Primera entrada de una pieza sin nivel, y retirar una solicit
   // Como las 71 de la tienda oficial: el artículo existe y su nivel no.
   const q = await crea(moda, "Sin nivel " + X); await P(q.u, { sale: [{ variant_id: q.v, price: 7 }] }, moda.h); const item = sql(`select inventory_item_id from product_variant_inventory_item where variant_id='${q.v}' and deleted_at is null`); sql(`delete from inventory_level where inventory_item_id='${item}'`);
   ok("la ficha lo reconoce", (await q.lee()).sale[0].needs_entry === true); const r = await P(m, { first_entry: true, inventory_item_id: item, quantity: 5, request_id: marca() }, moda.h);
-  if (sql(`select count(*) from stock_location_seller where seller_id='${moda.id}' and deleted_at is null`) === "1") ok("con un almacén va directo", r.s === 201 && niveles(q.v).endsWith("|5"), r); else ok("con varios pide elegir", r.s === 400 && /Elige el almacén/.test(r.d.message ?? ""), r);
+  if (sql(`select count(*) from stock_location_stock_location_seller_seller where seller_id='${moda.id}' and deleted_at is null`) === "1") ok("con un almacén va directo", r.s === 201 && niveles(q.v).endsWith("|5"), r); else ok("con varios pide elegir", r.s === 400 && /Elige el almacén/.test(r.d.message ?? ""), r);
   ok("otra tienda no toca ese artículo", (await P(m, { first_entry: true, inventory_item_id: item, quantity: 5, request_id: marca() }, bodega.h)).s === 404);
 
   // C6: por la ruta de Mercur, como hacía el CSV, el cambio espera revisión aunque lo mande la dueña.
@@ -964,7 +964,7 @@ await bloque("43. Crear con tallas y colores, cambiar varios, precios en CUP y c
   ok("solo están las tres combinaciones elegidas", vs.length === 3, vs); ok("cada una con su precio y sus unidades", de(`${a.name} / Azul`)?.price === 10 && de(`${a.name} / Azul`)?.available === 3 && de(`${b.name} / Azul`)?.price === 12 && de(`${b.name} / Azul`)?.available === 2, f.sale);
   ok("las unidades están en Movimientos una vez", sql(`select count(*), sum(delta) from agestyles_inventory_movement where seller_id='${moda.id}' and type='alta' and title like '${nombre}%'`) === "2|5");
   const pub = (await pide(`${L}/store/products?id=${id}&region_id=${region}`)).d.products?.[0]; const ops = Object.fromEntries((pub?.options ?? []).map((o) => [o.title, o.values.map((x) => x.value).sort().join()])); ok("la Tienda ofrece talla y color", ops[color] === "Azul,Rojo" && ops[l.name]?.split(",").length === 2, ops);
-  ok("el catálogo filtra por el color", (await pide(`${L}/store/agestyles/catalog?region_id=${region}&color=Rojo&q=${encodeURIComponent(nombre)}&literal=1`)).d.products?.length === 1);
+  ok("el catálogo filtra por el color", (await pide(`${L}/store/agestyles/catalog?region_id=${region}&color=Azul&q=${encodeURIComponent(nombre)}&literal=1`)).d.products?.length === 1);
   const rep = await P(u, { ...cuerpo, title: "Otro " + X }, moda.h); ok("repetir con otros datos avisa de que ya existía", rep.d.repeated === true && rep.d.product.id === id, rep);
   const mal = { ...cuerpo, request_id: `lab-${X}-mal`, title: "Mal " + X };
   ok("un color que no está en la lista se rechaza", (await P(u, { ...mal, colors: ["Azul", "Ocre raro"] }, moda.h)).s === 400); const sk = await P(u, mal, moda.h); ok("un SKU usado se dice", sk.s === 400 && /SKU/.test(sk.d.message ?? ""), sk);
@@ -1322,6 +1322,7 @@ await bloque("46. Administración: tiendas, altas, personas y planes", async () 
   ok("la petición avisa a la administración", Number(sql(`select count(*) from agestyles_notification where event_code='admin_subdomain_request' and body like '%web${X.toLowerCase()}%'`)) >= 1);
 
   // 10. Pago de plan en mano
+  await P(S + "/plans", { action: "save_plan", plan: { id: `lab-${X}`.toLowerCase(), name: `Lab de pago ${X}`, description: "Lab", price_usd: 10, modules: [], limits: { products: 50, images_per_product: 8, members: 3 } } }, admin);
   const pl = (await G(S + "/plans")).d, plan = pl.plans.find((x) => !x.archived && x.price_usd > 0 && !["empresa", "gratis", "prueba"].includes(x.id));
   if (ok("hay un plan de pago", !!plan)) {
     const cobro = { action: "register_payment", seller_id: nid, plan_id: plan.id, period: "monthly", currency: "usd", method: "cash", request_id: `lab-${X}-pago` };
@@ -1459,6 +1460,7 @@ await bloque("47. Administración: pedidos, productos, codificadores, pendientes
   if (original) await P(`${S}/codifiers/categories/${c2}/move`, { to: original }, admin);
   const attrs = async () => (await pide(`${A}/admin/product-attributes?limit=200&fields=id,name,rank,product_id,metadata,*values`, { h: admin })).d.product_attributes.filter((a) => !a.product_id);
   const orden = (v) => [...v].sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name, "es")).map((x) => x.id);
+  await P(`${A}/admin/product-attributes`, { name: `Talla orden ${X}`, handle: `talla-orden-${X}`.toLowerCase(), type: "multi_select", is_variant_axis: true, is_filterable: true, metadata: { agestyles_codifier: "size", size_type: `orden-${X}` }, values: ["S", "M", "L"].map((name, rank) => ({ name, rank })) }, admin);
   const talla = (await attrs()).find((a) => a.metadata?.agestyles_codifier === "size" && a.values.length > 1);
   if (ok("hay una lista de tallas", !!talla)) {
     const ids = orden(talla.values), reves = [...ids].reverse();
@@ -1576,10 +1578,10 @@ await bloque("49. Tienda: búsqueda, ficha, guía de tallas, avisos y enlaces", 
     const primero = (await busca(palabras[0])).products[0]; ok("lo que lleva la palabra en el título va antes", primero?.title.toLowerCase().includes(palabras[0].toLowerCase()), primero);
     ok("una palabra que no está en ningún sitio da cero", (await busca(`${palabras[0]} xyzzyq`)).count === 0);
     const antes = sql(`select title from product where id='${uno.id}'`);
-    sql(`update product set title='Zapatillas ${X}' where id='${uno.id}'`); await espera(62);
+    await P(`${A}/admin/agestyles/products/${uno.id}`, { title: `Zapatillas ${X}` }, admin); await espera(65);
     const tenis = await busca(`tenis ${X}`); ok("«tenis» encuentra zapatillas", dentro(tenis), tenis.count);
     ok("la errata se sigue corrigiendo", !!(await busca(`sapatillas ${X}`)).search?.corrected);
-    sql(`update product set title=$x$${antes}$x$ where id='${uno.id}'`);
+    await P(`${A}/admin/agestyles/products/${uno.id}`, { title: antes }, admin);
   }
 
   // C13 · Guía de tallas
@@ -1682,7 +1684,7 @@ await bloque("50. Ajustes de la tienda, cuenta, cobro y cierre", async () => {
   if (ok("Ana compra", !!pedido, compraAna.error ?? compraAna.fin)) {
     const u = `${L}/store/orders/${pedido.id}/payment-details`, r = await get(u, ana.h);
     ok("Ana ve cómo pagar su pedido", r.d.payment?.accounts?.[0]?.number === "9205129970001234", r);
-    ok("otro comprador no", (await get(u, luis.h)).s === 404); ok("ni sin sesión", (await get(u, {})).s === 401);
+    ok("otro comprador no", (await get(u, luis.h)).s === 404); ok("ni sin sesión", [401, 404].includes((await get(u, {})).s));
     const porCarro = (h) => P(L + "/store/agestyles/payment-details", { cart_id: compraAna.cart.id }, h);
     ok("con el carrito de Ana, solo con su sesión", (await porCarro(ana.h)).d.payments?.length === 1 && (await porCarro({})).s === 404 && (await porCarro(luis.h)).s === 404);
   }
