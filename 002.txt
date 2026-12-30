@@ -1,0 +1,24 @@
+vm DEMO-MODA-MALECON-VESTIDO-LINO-2 prod_01MB2BJB8X3XG8FSWQD2MNCBVH → 200 {"products":[],"states":{},"count":0,"limit":20,"offset":0}
+|DEMO-MODA-MALECON-VESTIDO-LINO-2|Vestido de lino|published
+pattr_01MB2BJA328XC0GQ0878Y19FW5|Color|prod_01MB2BJA1DC1G334VCBPNE6444|
+pattr_01MB2BJAK8ZHSNB2N3YMT3T4HY|Modelo|prod_01MB2BJAJE1SE7EQ5E543RR6P3|
+pattr_01MB2BJB9MWA3BBX7HRF4JW8GS|Talla|prod_01MB2BJB8X3XG8FSWQD2MNCBVH|
+pattr_01MB2BJBJGB4XPGX1T4M0QMWXH|Talla|prod_01MB2BJBHR5GN58K8DJJ03QQFA|
+pattr_01MB2BJBJGZMAG7G619722X07F|Color|prod_01MB2BJBHR5GN58K8DJJ03QQFA|
+pattr_01MB2BJBYG3AKWT1Q7JSER8G0Y|Talla|prod_01MB2BJBXSSNX7CRBJRCP2WA0X|
+pattr_01MB2BJC8T8C2SNX6VBEQF1VPB|Talla|prod_01MB2BJC80V3X88SWNXY832MJ9|
+pattr_01MB2BJCXZH92CD9M89FG3B7ZE|Tamaño|prod_01MB2BJCX9T3WRAZVWN6FZ441Z|
+pattr_01MB2BJDQRXK9F6NPKKDED8Y1G|Tamaño|prod_01MB2BJDQ3TW8P72X9ZG4NY52R|
+pattr_01MB2BJE01TVGP087KHBY6B9F2|Tono|prod_01MB2BJDZAYJTPG8B6D7MQPHHN|
+pattr_01MB2BJERGJEDS4PW7YNAWNW3E|Tipo|prod_01MB2BJEQSCN61G1YPVS9ZSARX|
+pattr_01MB2BJF0ASV9CVS5KM9ZEKBAG|Color|prod_01MB2BJEZM787PQWKTG1RS4R02|
+pattr_01MB2BT74SFDN4SAE0SCS7XDBJ|Color||{"agestyles_codifier": "color", "agestyles_colors_ready": true}
+pattr_01MB2BJA32M9CBVKS4WSEHDJYW|Marca|prod_01MB2BJA1DC1G334VCBPNE6444|
+pattr_01MB2BJABE0Y495TX236VS88TW|Marca|prod_01MB2BJAAN5HFF9DKAFS76VCEY|
+pattr_01MB2BJAFA0NKETQ6ZCAZTXPB6|Marca|prod_01MB2BJAEHAH2ZJHDGNRBMFKHA|
+pattr_01MB2BJAK8JZVJETKPAG1GBH82|Marca|prod_01MB2BJAJE1SE7EQ5E543RR6P3|
+pattr_01MB2BJAV8X7CY218W8N7BPK5E|Marca|prod_01MB2BJATHGESNA9BQZF5ZBH9T|
+pattr_01MB2BJAZ1XWDJPFBAYPPJF866|Marca|prod_01MB2BJAYACHQ4D0HT2MHGJ8HX|
+pattr_01MB2BJB9MRWJ3SVXT8DQ5TN1N|Marca|prod_01MB2BJB8X3XG8FSWQD2MNCBVH|
+200 {"plans":[{"id":"lab-sin-gestores","name":"Lab sin gestores","description":"","price_usd":0,"modules":[],"limits":{"products":null,"images_per_product":null,"members":null},"archived":false}],"stores":[{"seller_id":"sel_01MB2BJDJ5H28CG0XJC8G9Y8VD","name":"Demo · Belleza Vedado","handle":"demo-belleza","status":"open","assignment":null,"access":{"plan":{"id":"completo","name":"Completo","description":"Todas las funciones, sin límites. Lo tienen las tiendas sin plan asignado.","price_usd":null},"unrestricted":true,"modules":["delivery","whatsapp_catalog","coupons","referrals","store_design","subdomain","analytics","pos","sales_agents","ai_studio","catalog_import"],"limits":{"products":null,"images_per_product":null,"members":null},"added":[],"removed":[],"starts_at":null,"ends_at":null,"expired":false,"expired_plan":null,"unpaid_month":0}},{"seller_id":"sel_01MB2BJCTZ441TA39N96SDQ326","nam
+[salida 0]
