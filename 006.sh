@@ -1,0 +1,3 @@
+free -m | head -2; uptime; curl -s -m 10 -o /dev/null -w 'api %{http_code} %{time_total}\n' http://127.0.0.1:19081/health; curl -s -m 10 -o /dev/null -w 'puerta %{http_code} %{time_total}\n' http://127.0.0.1:8787/health; tail -c 1500 $T/api.log; echo; tail -5 $T/puerta.log $T/g2.log $T/g3.log
+tel foto a0; tel ui | head -20; tel tap "Continuar"; sleep 6; tel foto a1; tel ui | head -12
+tel fallos; adb shell pm clear com.eavlabs.agestyles.businesslab >/dev/null; tel abre negocio; tel foto a2; sleep 10; tel foto a3; sleep 15; tel foto a4; adb logcat -d -t 400 | grep -iE "ReactNative|expo|businesslab|SecureStore|Exception" | tail -40; hoja h0.jpg a0.jpg a1.jpg a2.jpg a3.jpg a4.jpg
