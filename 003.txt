@@ -1,0 +1,57 @@
+Night mode: no
+NO ENCONTRADO: Vestido de lino
+* Abrir menú de navegación [53,143 115x116]
+  AgeStyles [168,168 870x65]
+  AgeStyles [262,168 192x65]
+*F ropa lino [149,324 496x107]
+* Borrar búsqueda [665,354 47x47]
+* Filtros [778,317 260x121]
+  Filtros [885,350 113x54]
+  Categorías [42,511 1038x126]
+*+ Todos los productos [42,511 417x126]
+  Todos los productos [81,548 338x51]
+* Alimentos y bebidas [480,511 412x126]
+  Alimentos y bebidas [519,548 333x51]
+* Audio [913,511 167x126]
+  Audio [952,548 95x51]
+  Resultados del catálogo [42,719 569x142]
+  0 productos [42,866 569x43]
+* Ordenar por: Recomendados [643,756 395x116]
+  Recomendados [682,788 259x51]
+  No encontramos resultados para «ropa lino» [128,1090 824x57]
+* Ayúdame a buscar en todas las tiendas [182,1179 716x114]
+  Ayúdame a buscar en todas las tiendas [213,1210 653x51]
+  Explora otras categorías [340,1324 399x51]
+* Belleza y cuidado personal [49,1428 534x115]
+  Belleza y cuidado personal [93,1460 445x51]
+* Alimentos y bebidas [604,1428 427x115]
+  Alimentos y bebidas [648,1460 338x51]
+* Papelería [180,1565 247x116]
+  Papelería [224,1597 158x51]
+* Audio [448,1565 187x116]
+  Audio [492,1597 98x51]
+* Juguetes [656,1565 244x116]
+  Juguetes [700,1597 155x51]
+* Quitar la búsqueda [383,1712 314x116]
+  Quitar la búsqueda [383,1744 314x51]
+*+ Catálogo [8,2181 254x135]
+ + Catálogo [71,2267 128x43]
+* Carrito [278,2181 254x135]
+  Carrito [356,2267 97x43]
+* Favoritos [548,2181 254x135]
+  Favoritos [609,2267 132x43]
+NO ENCONTRADO: Ampliar
+NO ENCONTRADO: Agregar al carrito
+NO ENCONTRADO: Miel de abeja
+NO ENCONTRADO: Agregar al carrito
+NO ENCONTRADO: Carrito
+NO ENCONTRADO: Ir a pagar
+SIN CAMPO 0 0
+SIN CAMPO 1 0
+SIN CAMPO 2 0
+--------- beginning of main
+12-30 02:26:14.527  6935  6976 E ReactNativeJS: 'No se pudieron cargar las regiones:', [TypeError: Network request failed]
+12-30 02:26:20.213  6935  6976 E ReactNativeJS: 'No se pudieron cargar las regiones:', [TypeError: Network request failed]
+12-30 02:26:28.392  6935  6976 E ReactNativeJS: 'No se pudieron cargar las regiones:', [TypeError: Network request failed]
+
+[salida 0]
