@@ -1,0 +1,25 @@
+Night mode: yes
+arranque 1: 6 s
+arranque 2: 4 s
+arranque 3: 4 s
+arranque 4: 5 s
+arranque 5: 5 s
+  Entra con tu cuenta de equipo para continuar. [90,435 900x136]
+  AgeStyles [42,147 322x77]
+  AgeStyles [136,147 227x77]
+  Gestiona tu tienda [90,330 900x79]
+  Entra con tu cuenta de equipo para continuar. [90,435 900x136]
+  Correo del equipo [90,645 900x67]
+  AgeStyles [42,147 322x77]
+  AgeStyles [136,147 227x77]
+  Elige una tienda [90,330 900x79]
+  Tu acceso y tus tareas dependen de la tienda seleccionada. [90,435 900x136]
+* Dulces I8GUB !, @dulces-i8gub-2, Pendiente de aprobación [90,614 900x297]
+NO APARECE: Resumen
+NO ENCONTRADO: Abrir menú
+NO ENCONTRADO: Tiendas
+NO ENCONTRADO: Demo · Moda
+NO ENCONTRADO: Suspender
+Night mode: no
+
+[salida 0]
