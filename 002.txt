@@ -1,0 +1,247 @@
+
+42. Ficha de producto: talla, categoría, costo, ocultar, archivar y eliminar
+  ✔ hay una lista de tallas
+  ✔ se crea con dos tallas, precio y unidades
+  ✔ no deja renombrar una talla
+  ✔ no deja repetir una talla
+  ✔ cambia la talla, también con doble toque
+  ✔ título y opción dicen lo mismo
+  ✔ conserva precio y unidades
+  ✔ la Tienda ofrece la nueva y no la vieja
+  ✔ cambia la categoría
+  ✔ una categoría que no existe se rechaza
+  ✔ la dueña anota lo que costó
+  ✔ el costo no sale en rutas públicas
+  ✔ quien no lleva la tienda no lo ve
+  ✔ ni lo escribe
+  ✔ ana compra una unidad
+  ✔ con pedido abierto dice por qué no se retira
+  ✔ el historial de la pieza trae su pedido, sin datos del comprador
+  ✔ otra tienda no lo ve
+  ✔ retira la otra talla
+  ✔ sus 2 unidades quedan como baja
+  ✔ y su oferta desaparece
+  ✔ la última no se retira
+  ✔ con un pedido no se elimina
+  ✔ se oculta, también con doble toque
+  ✔ desaparece de la Tienda y del catálogo
+  ✔ la tienda lo sigue viendo
+  ✔ su pedido sigue
+  ✔ se vuelve a publicar
+  ✔ repetir publicar no falla
+  ✔ el pedido se puede cancelar
+  ✔ vendido alguna vez: propone archivar
+  ✔ se archiva con fecha
+  ✔ la ficha lo dice
+  ✔ se recupera como borrador
+  ✔ otra tienda no lo toca
+  ✔ el gestor de pedidos tampoco
+  ✔ solo lectura tampoco
+  ✔ ni sin sesión
+  ✔ una acción no viaja con otros cambios
+  ✔ sigue publicado
+  ✔ lo que nunca se vendió se elimina una vez
+  ✔ quedan sus dos bajas
+  ✔ y ya no está en la Tienda
+
+42b. Primera entrada de una pieza sin nivel, y retirar una solicitud en revisión
+  ✔ la ficha dice que falta la primera entrada
+  ✔ sin cantidad no se crea nada
+  ✔ cero tampoco
+  ✔ otra tienda no puede
+  ✔ el gestor de pedidos tampoco
+  ✔ ni solo lectura
+  ✔ ni sin sesión
+  ✔ ni en el almacén de otra tienda
+  ✔ se registra, también con doble toque
+  ✔ tres unidades y un solo artículo
+  ✔ queda un alta de 0 a 3 con quien la hizo
+  ✔ otro intento con otra cantidad no suma
+  ✔ después se le pone precio y conserva las unidades
+  ✔ y se puede vender
+  ✔ la ficha lo reconoce
+  ✔ con un almacén va directo
+  ✔ otra tienda no toca ese artículo
+  ✔ su cambio espera revisión
+  ✔ mientras tanto se cambia el precio
+  ✔ y las existencias
+  ✔ otra tienda no retira la solicitud
+  ✔ ni solo lectura
+  ✔ la tienda la retira una vez
+  ✔ la ficha queda como estaba y sin revisión
+  ✔ puede mandar otra
+
+43. Crear con tallas y colores, cambiar varios, precios en CUP y cupones
+  ✔ hay una lista de tallas
+  ✔ la lista de colores se ofrece en español
+  ✔ sin sesión no se ofrece
+  ✔ solo lectura tampoco
+  ✔ el doble toque crea un solo producto
+  ✔ solo están las tres combinaciones elegidas
+  ✔ cada una con su precio y sus unidades
+  ✔ las unidades están en Movimientos una vez
+  ✔ la Tienda ofrece talla y color
+  ✔ el catálogo filtra por el color
+  ✔ repetir con otros datos avisa de que ya existía
+  ✔ un color que no está en la lista se rechaza
+  ✔ un SKU usado se dice
+  ✔ un precio sin variante se rechaza
+  ✔ solo lectura no crea
+  ✔ ni sin sesión
+  ✔ no quedó nada a medias
+  ✔ hay una sola lista de colores
+  ✔ corregir se aplica al momento y repetirlo no sube dos veces
+  ✔ la lista trae fecha y opciones
+  ✔ los precios en CUP van por producto
+  ✔ se guardan todos juntos
+  ✔ con uno ajeno no se guarda ninguno
+  ✔ la app anterior sigue pudiendo guardar uno
+  ✔ el gestor no los cambia
+  ✔ el doble toque crea un cupón
+  ✔ no vale para otros productos
+  ✔ vale para el elegido
+  ✔ se edita
+  ✔ y descuenta lo nuevo
+  ✔ el gestor no lo toca
+  ✔ otra tienda tampoco
+  ✔ una acción inventada se rechaza
+  ✔ se compra con él
+  ✔ cuenta su uso aunque no tenga máximo
+  ✔ usado no se elimina
+  ✔ se archiva y deja de descontar
+  ✔ vuelve en pausa
+  ✔ sin usos se elimina
+  ✔ y el código queda libre
+
+44. Pedidos en Negocio: buscar, cobrar, anular, volver atrás, cambiar y cancelar
+  ✔ los contadores suman todos los pedidos, no la página
+  ✔ cuadra con la base
+  ✔ busca por número
+  ✔ busca por nombre sin acentos ni mayúsculas
+  ✔ busca por teléfono
+  ✔ la tarjeta trae nombre y artículos
+  ✔ filtra por hoy en hora de La Habana
+  ✔ rechaza etapa y fecha imposibles
+  ✔ otra tienda no lo encuentra
+  ✔ sin sesión, 401
+  ✔ solo lectura ve la lista pero no exporta
+  ✔ exporta con el mismo filtro
+  ✔ el resumen coincide con los filtros
+  ✔ guarda la nota interna
+  ✔ la nota no llega al comprador
+  ✔ otra tienda no la lee ni la cambia
+  ✔ corrige la dirección
+  ✔ repetirla no cambia nada
+  ✔ teléfono inválido, 400; otra tienda, 404
+  ✔ quitar una unidad dos veces a la vez la quita una sola
+  ✔ libera solo esa reserva
+  ✔ el pedido queda con 1 y menos total
+  ✔ la lista dice el total nuevo
+  ✔ no deja vaciarlo ni añadir
+  ✔ otra tienda no puede
+  ✔ la tienda ve referencia, método e importe
+  ✔ con comprobante pendiente no se quita nada
+  ✔ rechazar pide motivo; otra tienda, 404
+  ✔ rechaza una vez aunque se pulse dos
+  ✔ queda el motivo y quién
+  ✔ el comprador puede reenviarlo
+  ✔ la tienda confirma el mismo pago
+  ✔ cobrado no se cancela
+  ✔ anular pide motivo; otra tienda, 404; sin sesión, 401
+  ✔ anula una sola vez
+  ✔ el cobro sigue guardado con quién lo anuló
+  ✔ sale en «Por entregar»
+  ✔ volver atrás dos veces a la vez retrocede una etapa
+  ✔ se puede volver a despachar
+  ✔ otra tienda no retrocede
+  ✔ deshacer la preparación devuelve las unidades y la reserva
+  ✔ cancela con motivo
+  ✔ libera la última unidad
+  ✔ entregado, la tienda no puede volver atrás
+  ✔ lo entregado sin cobrar sigue en «Por cobrar»
+  ✔ el aviso lleva número, nombre e importe
+
+45. Ventas manuales, clientes, gestores y Análisis
+  ✔ registra la venta con un cliente nuevo
+  ✔ Hoy suma la venta, ya cobrada
+  ✔ sale en la ficha del cliente
+  ✔ el catálogo de ventas trae los clientes
+  ✔ la venta se abre con su cliente
+  ✔ y sale en la lista
+  ✔ otra tienda no la ve ni la anula
+  ✔ solo lectura y sin sesión, no
+  ✔ el gestor no anula
+  ✔ anular dos veces a la vez responde bien
+  ✔ las unidades vuelven una sola vez
+  ✔ queda un movimiento de alta
+  ✔ Hoy vuelve a lo de antes
+  ✔ sin devolver, las unidades no vuelven
+  ✔ una venta antigua encuentra su almacén
+  ✔ corrige el nombre
+  ✔ corrige el teléfono y sus ventas la siguen
+  ✔ otra tienda no la toca
+  ✔ solo lectura no la borra
+  ✔ quien viene de sus pedidos no se borra
+  ✔ borra el cliente
+  ✔ su venta sigue, sin cliente
+  ✔ la tienda ve el saldo del gestor
+  ✔ el gestor y otra tienda no
+  ✔ el gestor no se paga a sí mismo
+  ✔ pagar dos veces a la vez paga una
+  ✔ no se paga más de lo debido
+  ✔ queda en el historial
+  ✔ Análisis de hoy dice lo mismo que Resumen
+  ✔ cobrado y por cobrar suman las ventas
+  ✔ un día es una sola barra
+  ✔ 7 días son 7 barras que suman el total
+  ✔ la app instalada recibe los mismos días
+  ✔ lo cobrado son los pedidos que Pedidos da por pagados
+  ✔ lo acordado en CUP incluye lo cobrado
+  ✔ sin sesión, 401
+  ✔ el plan sin gestores cierra Comisiones
+  ✔ pero la venta se abre y se anula
+  ✔ y Resumen enseña lo de hoy
+
+46. Administración: tiendas, altas, personas y planes
+  ✔ GET /stores: solo administración
+  ✔ POST /stores: solo administración
+  ✔ GET /stores/:id: solo administración
+  ✔ POST /stores/:id/manage: solo administración
+  ✔ DELETE /stores/:id/manage: solo administración
+  ✔ POST /stores/:id/reject: solo administración
+  ✔ GET /stores/:id/profile: solo administración
+  ✔ POST /stores/:id/profile: solo administración
+  ✔ POST /stores/:id/owner-invite: solo administración
+  ✔ POST /announcements: solo administración
+  ✔ POST /people: solo administración
+  ✔ POST /plans: solo administración
+  ✔ sin WhatsApp no se envía
+  ✔ un doble toque crea una sola tienda
+  ✔ dirección limpia
+  ✔ la cuenta de la dueña no queda a la vista
+  ✔ mismo nombre: se explica
+  ✔ dirección ocupada: número corto
+  ✔ la app anterior sigue pudiendo enviar
+  ✔ pedir cambios necesita motivo
+  ✔ se devuelve una vez
+  ✔ la persona lee el motivo
+  ✔ ya no espera a la administración
+  ✔ aviso y correo del rechazo
+  ✔ reenvía la misma solicitud
+  ✔ vuelve a la cola
+  ✔ una tienda abierta no se devuelve
+  ✔ aprobación también por correo
+  ✔ entra como Administración, una sola vez
+  ✔ abre Negocio en ella
+  ✔ solo en ella
+  ✔ un miembro no entra en otra tienda
+  ✔ quien solo lee no se sube el rol
+  ✔ la ficha lo dice
+  ✔ cifras de la ficha
+  ✔ dejar de gestionarla
+  ✔ también una pendiente
+  ✖ 46. Administración: tiendas, altas, personas y planes (se interrumpió) Cannot read properties of undefined (reading 'orders')
+
+230 bien, 1 mal
+ ✖ 46. Administración: tiendas, altas, personas y planes (se interrumpió)
+[salida 0]
