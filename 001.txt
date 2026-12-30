@@ -1,0 +1,168 @@
+
+48. Comprador: nota, cancelar, sustituir comprobante, compra sin cuenta
+  ✔ hay una oferta para probar
+  ✔ el carrito puede preguntar por sus ofertas
+  ✔ una nota de 301 letras se rechaza en español
+  ✔ una nota que no es texto se rechaza
+  ✔ la nota se guarda
+  ✔ la compra con nota termina
+  ✔ la nota llega al pedido
+  ✔ ve su nota, sus productos y que puede cancelar
+  ✔ otro comprador no lo ve
+  ✔ sin sesión tampoco
+  ✔ otro comprador no lo cancela
+  ✔ sin sesión no se cancela
+  ✔ la sesión de una tienda no sirve
+  ✔ se envía un comprobante
+  ✔ con comprobante ya no puede cancelar
+  ✔ otro comprador no lo sustituye
+  ✔ doble toque al sustituir: entra uno
+  ✔ queda uno en revisión y el anterior en el historial
+  ✔ administración lo verifica
+  ✔ uno verificado no se sustituye
+  ✔ otra compra para cancelar
+  ✔ reserva su unidad
+  ✔ un motivo de dos letras no vale
+  ✔ doble toque al cancelar: una sola cancelación
+  ✔ la unidad vuelve a la venta
+  ✔ el comprador ve quién lo canceló y por qué
+  ✔ la tienda recibe el aviso
+  ✔ compra sin cuenta
+  ✔ una cuenta con ese correo no ve el pedido
+  ✔ ni lo cancela
+  ✔ un enlace inventado no vincula nada
+  ✔ sin sesión no se vincula
+  ✔ sin sesión no se pide el enlace
+  ✔ pedir el enlace no dice si hay pedidos
+  ✔ el pedido sigue siendo del invitado
+
+49. Tienda: búsqueda, ficha, guía de tallas, avisos y enlaces
+  ✔ hay un producto con dos palabras y categoría
+  ✔ las palabras en otro orden lo encuentran
+  ✔ su categoría encuentra productos
+  ✔ una palabra y su tienda lo encuentran
+  ✔ lo que lleva la palabra en el título va antes
+  ✔ una palabra que no está en ningún sitio da cero
+  ✖ «tenis» encuentra zapatillas 0
+  ✖ la errata se sigue corrigiendo 
+  ✔ guía: sin sesión no la cambia
+  ✔ guía: otra tienda no la cambia
+  ✔ guía: un comprador no la cambia
+  ✔ guía: el gestor no la cambia
+  ✔ guía: solo lectura no la cambia
+  ✔ una guía vacía se rechaza en español
+  ✔ una foto que no es https se rechaza
+  ✔ se guarda, también con doble toque
+  ✔ la tienda la lee con sus tipos de talla
+  ✔ no pisa la información de la tienda
+  ✔ la ficha dice cómo se recibe y se paga
+  ✔ lleva la guía, las medidas y la foto del color
+  ✔ y nada más del producto, la tienda ni sus cuentas
+  ✔ el coste es el de la compra
+  ✔ un producto que no existe da 404
+  ✔ hay un producto con varias tallas
+  ✔ ofrece «Avísame» sin tocar nada
+  ✔ otra tienda no lo apaga
+  ✔ ni sin sesión
+  ✔ su tienda lo apaga, también con doble toque
+  ✔ apagado, no admite peticiones
+  ✔ se ofrece sin dejarlo en las listas
+  ✔ la app de antes lo deja también en las listas
+  ✔ una pieza única no lo ofrece
+  ✔ la guía se puede vaciar
+
+50. Ajustes de la tienda, cuenta, cobro y cierre
+  ✔ entrega: sin sesión no puede
+  ✔ entrega: otra tienda no puede
+  ✔ entrega: un comprador no puede
+  ✔ entrega: solo lectura no puede
+  ✔ recogida sin municipio ni referencia se rechaza
+  ✔ ni recogida ni domicilio se rechaza
+  ✔ solo recogida se guarda, también con doble toque
+  ✔ la página dice solo recogida
+  ✔ y la compra ofrece lo mismo
+  ✔ una app antigua ya no puede contradecirlo
+  ✔ datos ya contradictorios se leen como la compra
+  ✔ el directorio también
+  ✔ sin publicar la ubicación no se pide
+  ✔ solo domicilio se guarda
+  ✔ y la página lo dice
+  ✔ cada persona ve los avisos sin leer de sus tiendas y de ninguna más
+  ✔ sin sesión no
+  ✔ cobro: sin sesión no puede
+  ✔ cobro: otra tienda no puede
+  ✔ cobro: un comprador no puede
+  ✔ solo lectura no lo cambia ni lo ve
+  ✔ el gestor de pedidos o de comisiones tampoco
+  ✔ un número mal escrito se rechaza sin repetirlo
+  ✔ cuatro cuentas no caben
+  ✔ se guarda y el doble toque deja un solo cambio
+  ✔ queda quién y cuándo
+  ✔ el propietario recibe el aviso
+  ✔ el aviso no lleva el número
+  ✔ Ana compra
+  ✔ Ana ve cómo pagar su pedido
+  ✔ otro comprador no
+  ✖ ni sin sesión 
+  ✔ con el carrito de Ana, solo con su sesión
+  ✔ un invitado compra
+  ✔ y ve las cuentas en su confirmación
+  ✔ al día siguiente ya no
+  ✔ un carrito sin comprar no enseña nada
+  ✔ ninguna ruta pública lo enseña
+  ✔ la administración lo cambia
+  ✔ una tienda no entra por ahí
+  ✔ cierre: sin sesión no puede
+  ✔ cierre: otra tienda no puede
+  ✔ cierre: un comprador no puede
+  ✔ solo lectura no puede cerrar
+  ✔ una fecha pasada se rechaza
+  ✔ se cierra, también con doble toque
+  ✔ sus productos se siguen viendo
+  ✔ el directorio lo dice
+  ✔ no se puede añadir
+  ✔ ni subir la cantidad
+  ✔ al abrir se vuelve a comprar
+  ✔ comprar lo que ya estaba en el carrito se rechaza
+  ✔ y no reserva nada
+  ✔ abierta, el mismo carrito se compra
+  ✔ nombre: sin sesión no puede
+  ✔ nombre: otra tienda no puede
+  ✔ nombre: un comprador no puede
+  ✔ solo lectura no puede cambiarlo
+  ✔ un nombre ya usado se rechaza con un mensaje claro
+  ✔ cambia de nombre
+  ✔ y la administración recibe el aviso
+  ✔ el perfil ya no acepta datos internos, como el plan
+  ✔ ni el nombre
+  ✔ el logo y la descripción sí
+  ✔ el propietario invita a una administración
+  ✔ solo lectura no puede darla
+  ✔ almacén no puede darla
+  ✔ gestor no puede darla
+  ✔ sin sesión no se cambia el nombre
+  ✔ cambia su nombre
+  ✔ vacío no
+  ✔ sin sesión no se cambia la contraseña
+  ✔ con la actual equivocada no, y no cierra la sesión
+  ✔ una corta no
+  ✔ hay un segundo teléfono dentro y recordado
+  ✔ cambia la contraseña
+  ✔ el otro teléfono queda fuera al momento
+  ✔ y no se puede recuperar solo
+  ✔ la sesión de antes también
+  ✔ este teléfono sigue dentro
+  ✔ y se puede recordar otra vez
+  ✔ la contraseña antigua ya no entra y la nueva sí
+  ✔ cerrar en otros dispositivos pide la contraseña
+  ✔ y los cierra
+  ✔ las demás personas siguen dentro
+  ✔ se deja como estaba
+  (límite de peticiones: espero)
+  ✔ tras cinco fallos hay que esperar
+
+152 bien, 3 mal
+ ✖ «tenis» encuentra zapatillas
+ ✖ la errata se sigue corrigiendo
+ ✖ ni sin sesión
+[salida 0]
