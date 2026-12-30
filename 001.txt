@@ -1,0 +1,181 @@
+
+45. Ventas manuales, clientes, gestores y Análisis
+  ✔ registra la venta con un cliente nuevo
+  ✔ Hoy suma la venta, ya cobrada
+  ✔ sale en la ficha del cliente
+  ✔ el catálogo de ventas trae los clientes
+  ✔ la venta se abre con su cliente
+  ✔ y sale en la lista
+  ✔ otra tienda no la ve ni la anula
+  ✔ solo lectura y sin sesión, no
+  ✔ el gestor no anula
+  ✔ anular dos veces a la vez responde bien
+  ✔ las unidades vuelven una sola vez
+  ✔ queda un movimiento de alta
+  ✔ Hoy vuelve a lo de antes
+  ✔ sin devolver, las unidades no vuelven
+  ✔ una venta antigua encuentra su almacén
+  ✔ corrige el nombre
+  ✔ corrige el teléfono y sus ventas la siguen
+  ✔ otra tienda no la toca
+  ✔ solo lectura no la borra
+  ✔ borra el cliente
+  ✔ su venta sigue, sin cliente
+  ✔ la tienda ve el saldo del gestor
+  ✔ el gestor y otra tienda no
+  ✔ el gestor no se paga a sí mismo
+  ✔ pagar dos veces a la vez paga una
+  ✔ no se paga más de lo debido
+  ✔ queda en el historial
+  ✔ Análisis de hoy dice lo mismo que Resumen
+  ✔ cobrado y por cobrar suman las ventas
+  ✔ un día es una sola barra
+  ✔ 7 días son 7 barras que suman el total
+  ✔ la app instalada recibe los mismos días
+  ✔ lo cobrado son los pedidos que Pedidos da por pagados
+  ✔ lo acordado en CUP incluye lo cobrado
+  ✔ sin sesión, 401
+  ✔ el plan sin gestores cierra Comisiones
+  ✔ pero la venta se abre y se anula
+  ✔ y Resumen enseña lo de hoy
+
+46. Administración: tiendas, altas, personas y planes
+  ✔ GET /stores: solo administración
+  ✔ POST /stores: solo administración
+  ✔ GET /stores/:id: solo administración
+  ✔ POST /stores/:id/manage: solo administración
+  ✔ DELETE /stores/:id/manage: solo administración
+  ✔ POST /stores/:id/reject: solo administración
+  ✔ GET /stores/:id/profile: solo administración
+  ✔ POST /stores/:id/profile: solo administración
+  ✔ POST /stores/:id/owner-invite: solo administración
+  ✔ POST /announcements: solo administración
+  ✔ POST /people: solo administración
+  ✔ POST /plans: solo administración
+  ✔ sin WhatsApp no se envía
+  ✔ un doble toque crea una sola tienda
+  ✔ dirección limpia
+  ✔ la cuenta de la dueña no queda a la vista
+  ✔ mismo nombre: se explica
+  ✔ dirección ocupada: número corto
+  ✔ la app anterior sigue pudiendo enviar
+  ✔ pedir cambios necesita motivo
+  ✔ se devuelve una vez
+  ✔ la persona lee el motivo
+  ✔ ya no espera a la administración
+  ✔ aviso y correo del rechazo
+  ✔ reenvía la misma solicitud
+  ✔ vuelve a la cola
+  ✔ una tienda abierta no se devuelve
+  ✔ aprobación también por correo
+  ✔ entra como Administración, una sola vez
+  ✔ abre Negocio en ella
+  ✔ solo en ella
+  ✔ un miembro no entra en otra tienda
+  ✔ quien solo lee no se sube el rol
+  ✔ la ficha lo dice
+  ✔ cifras de la ficha
+  ✔ dejar de gestionarla
+  ✔ también una pendiente
+  ✔ abierta, esa pantalla no responde
+  ✔ ve sus pedidos abiertos
+  ✔ lo demás sigue cerrado
+  ✔ otra tienda, otro rol o sin sesión no
+  ✔ dos toques, una preparación
+  ✔ lo entrega y lo cobra una vez
+  ✔ cancela el otro
+  ✔ nada nuevo: ni añadir ni pagar
+  ✔ la administración también puede terminarlos
+  ✔ avisa al reactivar
+  ✔ nace abierta y sin propietario
+  ✔ sin aviso de «por aprobar»
+  ✖ reenvía la invitación con enlace {"s":200,"d":{"link":null}}
+  ✔ un solo propietario
+  ✔ un propietario no se quita
+  ✔ cambia nombre, @ y descripción
+  ✔ la dirección antigua lleva a la nueva
+  ✔ nadie se queda la antigua ni la de otra
+  ✔ a las abiertas, una vez
+  ✔ está en su bandeja
+  ✔ sin texto o sin destino, 400
+  ✔ la petición avisa a la administración
+  ✖ hay un plan de pago 
+  ✔ uno sin tiendas, sí
+  ✔ nunca a uno mismo
+  ✔ con motivo
+  ✔ bloquea
+  ✔ su sesión deja de valer
+  ✔ no vuelve a entrar y lee por qué
+  ✔ con otra contraseña no se delata el bloqueo
+  ✔ ni compra como invitado con ese correo
+  ✖ tampoco en Negocio 
+  ✖ desbloquear devuelve la entrada 
+  ✔ enlace de contraseña
+  ✔ el registro lo dice con palabras
+
+47. Administración: pedidos, productos, codificadores, pendientes y registro
+  ✔ /pending: solo administración
+  ✔ /activity: solo administración
+  ✔ /orders: solo administración
+  ✔ /orders/export: solo administración
+  ✔ /products: solo administración
+  ✔ /overview: solo administración
+  ✔ todas las colas se cuentan
+  ✔ tiendas y pagos cuadran con la base
+  ✔ resumen de hoy: un día, con el pedido
+  ✔ lo pedido no es lo cobrado
+  ✔ abiertas sin pedidos cuadra
+  ✔ fechas imposibles, 400
+  ✔ el número exacto sale solo
+  ✔ filtra por tienda
+  ✔ busca por el nombre de la tienda
+  ✔ tienda imposible, 400
+  ✔ busca por referencia de pago
+  ✔ el pago dice pedido, tienda y comprador
+  ✔ exporta con la tienda
+  ✔ con comprobante sin revisar no se cancela
+  ✔ anular pide motivo
+  ✔ anula una vez aunque se pulse dos
+  ✔ registra un solo cobro
+  ✔ dos toques en avanzar crean una sola preparación
+  ✔ repetir la misma etapa no avanza dos
+  ✔ deshace hasta una entrega
+  ✔ cancelar pide motivo; una tienda no puede por aquí
+  ✔ cancela una vez aunque se pulse dos
+  ✔ queda quién y por qué
+  ✔ las unidades vuelven
+  ✔ pedido que no existe, 404
+  ✔ nota interna y contacto de la tienda
+  ✔ lista por tienda y estado
+  ✔ filtra por categoría y sin categoría
+  ✔ ficha con tienda y precio
+  ✖ encuentra por SKU 
+  ✔ edita el nombre
+  ✔ retirar pide motivo; una tienda no puede
+  ✔ retira una vez aunque se pulse dos
+  ✔ sale de la venta
+  ✔ la tienda no puede volver a publicarlo y lee el motivo
+  ✔ ni quitar la marca editándolo
+  ✔ la tienda lo sigue viendo
+  ✔ avisa a la tienda con el motivo
+  ✔ vuelve a la venta
+  ✔ mueve los productos una vez
+  ✔ a la misma o a ninguna, 400
+  ✔ vacía ya se borra
+  ✖ hay una lista de tallas 
+  ✔ prepara una sola lista de colores
+  ✔ decidir solo por nuestra ruta
+  ✔ anota quién canceló y qué pedido
+  ✔ anota los productos
+  ✔ sin motivos ni textos escritos
+  ✔ no anota lo rechazado
+  ✔ nadie más lo lee
+
+160 bien, 6 mal
+ ✖ reenvía la invitación con enlace
+ ✖ hay un plan de pago
+ ✖ tampoco en Negocio
+ ✖ desbloquear devuelve la entrada
+ ✖ encuentra por SKU
+ ✖ hay una lista de tallas
+[salida 0]
