@@ -1,0 +1,38 @@
+* Navigate up [0,128 147x147]
+  Finalizar compra [189,166 400x71]
+* Ver los 2 productos [76,719 322x115]
+* A domicilio [42,1368 262x126]
+*+ Lo recojo [325,1368 232x126]
+* A domicilio [42,1601 262x126]
+*+ Lo recojo [325,1601 232x126]
+*F yaneisi@example.com [42,1912 996x126]
+* Continuar [53,2180 975x126]
+NO ENCONTRADO: Número de teléfono
+NO ENCONTRADO: Continuar
+NO ENCONTRADO: Ir al pago
+* Ver catálogo [42,1981 482x126]
+* Ir a pagar [556,1981 482x126]
+* Catálogo [8,2181 254x135]
+*+ 2, Carrito [278,2181 254x135]
+* Favoritos [548,2181 254x135]
+* Cuenta [818,2181 254x135]
+NO ENCONTRADO: Realizar pedido
+NO ENCONTRADO: Confirmar
+* Aumentar cantidad de mochila escolar [429,743 94x95]
+* Quitar Mochila escolar del carrito [895,732 116x115]
+* Ver la tienda Demo · Bodega La Esquina [47,932 554x51]
+* Ver Miel de abeja natural [69,1043 942x168]
+*! Reducir cantidad de miel de abeja natural [272,1233 95x94]
+* Aumentar cantidad de miel de abeja natural [429,1233 94x94]
+* Quitar Miel de abeja natural del carrito [895,1222 116x116]
+*F Código de cupón [42,1515 742x116]
+*! Aplicar [804,1510 234x126]
+* Información sobre la tasa de cambio [970,1881 68x68]
+* Ver catálogo [42,1981 482x126]
+* Ir a pagar [556,1981 482x126]
+* Catálogo [8,2181 254x135]
+*+ 2, Carrito [278,2181 254x135]
+* Favoritos [548,2181 254x135]
+* Cuenta [818,2181 254x135]
+
+[salida 0]
