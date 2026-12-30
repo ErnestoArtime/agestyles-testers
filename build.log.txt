@@ -1,0 +1,87 @@
+
+> @agestyles/commerce-api@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api
+> pnpm build:workspace-modules && medusa build
+
+
+> @agestyles/commerce-api@0.0.0 build:workspace-modules /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api
+> pnpm --filter @agestyles/quotations build && pnpm --filter @agestyles/catalog-pim build && pnpm --filter @agestyles/manual-payments build && pnpm --filter @agestyles/inventory-movements build && pnpm --filter @agestyles/sales-commissions build && pnpm --filter @agestyles/ai-studio build && pnpm --filter @agestyles/notifications build && pnpm --filter @agestyles/category-requests build && pnpm --filter @agestyles/store-follows build && pnpm --filter @agestyles/restock-alerts build && pnpm --filter @agestyles/product-events build && pnpm --filter @agestyles/merchant-onboarding build
+
+
+> @agestyles/quotations@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/quotations
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/catalog-pim@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/catalog-pim
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/manual-payments@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/manual-payments
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/inventory-movements@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/inventory-movements
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/sales-commissions@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/sales-commissions
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/ai-studio@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/ai-studio
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/notifications@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/notifications
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/category-requests@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/category-requests
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/store-follows@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/store-follows
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/restock-alerts@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/restock-alerts
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/product-events@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/product-events
+> tsc -p tsconfig.build.json
+
+
+> @agestyles/merchant-onboarding@0.0.0 build /home/runner/work/agestyles-testers/agestyles-testers/src/packages/merchant-onboarding
+> tsc -p tsconfig.json
+
+[32minfo[39m:    Using flag MEDUSA_FF_CACHING from project config with value true
+[32minfo[39m:    Using flag MEDUSA_FF_INDEX_ENGINE from project config with value false
+[32minfo[39m:    Generating types...
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/node_modules/.pnpm/@medusajs+draft-order@2.22.3_@medusajs+admin-sdk@2.22.3_@medusajs+cli@2.22.3_@types+nod_5ababe1548a32e88191dfcfc2f0e0318/node_modules/@medusajs/draft-order/.medusa/server/src/links. skipped.
+[32minfo[39m:    No link to load from /home/runner/work/agestyles-testers/agestyles-testers/src/apps/commerce-api/src/links. skipped.
+[32minfo[39m:    Types generated successfully
+[32minfo[39m:    Starting build...
+[32minfo[39m:    Compiling backend source...
+[32minfo[39m:    Removing existing ".medusa/server" folder
+[32minfo[39m:    Skipping admin build, since its disabled inside the medusa-config file
+[96msrc/lib/store-payment.ts[0m:[93m27[0m:[93m3[0m - [91merror[0m[90m TS2352: [0mConversion of type 'StorePaymentService' to type '{ listStorePayments(filters: { seller_id: string; }, config: object): Promise<Row[]>; createStorePayments(data: object): Promise<Row>; deleteStorePayments(filters: { ...; }): Promise<...>; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  The types returned by 'listStorePayments(...)' are incompatible between these types.
+    Type 'Promise<{ id: string; seller_id: string; accepts_cash: boolean; accounts: NoInfer<Record<string, unknown>>; changed_by_type: string; changed_by: string; created_at: Date; updated_at: Date; deleted_at: Date | null; }[]>' is not comparable to type 'Promise<Row[]>'.
+      Type '{ id: string; seller_id: string; accepts_cash: boolean; accounts: NoInfer<Record<string, unknown>>; changed_by_type: string; changed_by: string; created_at: Date; updated_at: Date; deleted_at: Date | null; }[]' is not comparable to type 'Row[]'.
+        Type '{ id: string; seller_id: string; accepts_cash: boolean; accounts: NoInfer<Record<string, unknown>>; changed_by_type: string; changed_by: string; created_at: Date; updated_at: Date; deleted_at: Date | null; }' is not comparable to type 'Row'.
+          Type '{ id: string; seller_id: string; accepts_cash: boolean; accounts: NoInfer<Record<string, unknown>>; changed_by_type: string; changed_by: string; created_at: Date; updated_at: Date; deleted_at: Date | null; }' is not comparable to type 'StorePayment'.
+            Types of property 'accounts' are incompatible.
+              Type 'Record<string, unknown>' is missing the following properties from type 'PaymentAccount[]': length, pop, push, concat, and 28 more.
+
+[7m 27[0m   scope.resolve("agestylesStorePayment") as {
+[7m   [0m [91m  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 28[0m     listStorePayments(filters: { seller_id: string }, config: object): Promise<Row[]>;
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 30[0m     deleteStorePayments(filters: { seller_id: string }): Promise<void>;
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 31[0m   };
+[7m   [0m [91m~~~[0m
+
+[33mwarn[39m:    Backend build completed with errors (11.01s)
+ ELIFECYCLE  Command failed with exit code 1.
