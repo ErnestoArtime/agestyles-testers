@@ -1,0 +1,88 @@
+               total        used        free      shared  buff/cache   available
+Mem:           15983        6858         267          90        9292        9124
+ 02:34:17 up 24 min,  0 users,  load average: 0.77, 0.89, 0.83
+api 200 0.001944
+puerta 404 0.002502
+quest_size":0,"duration":2.597,"referrer":"-","timestamp":"2026-12-30T02:32:48.059Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"891978f2-e7b7-4029-9203-1737157966e1","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":2.782,"referrer":"-","timestamp":"2026-12-30T02:33:03.059Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"67d0072c-6efe-4657-a95a-be5c035116ac","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":2.705,"referrer":"-","timestamp":"2026-12-30T02:33:18.060Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"be01c3f8-6d04-4ef0-a79c-04e590f003e5","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":3.09,"referrer":"-","timestamp":"2026-12-30T02:33:33.060Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"bc80e30d-2907-46f9-aab4-ef681158e540","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":2.929,"referrer":"-","timestamp":"2026-12-30T02:33:48.066Z"}
+{"level":"http","client_ip":"127.0.0.1","request_id":"e2a48347-8e59-4ff5-be3b-6cd2611e3d86","http_version":"1.1","method":"GET","path":"/agestyles/maintenance","status":200,"response_size":"17","request_size":0,"duration":2.585,"referrer":"-","timestamp":"2026-12-30T02:34:03.066Z"}
+
+error: unexpected argument '-5' found
+
+  tip: to pass '-5' as a value, use '-- -5'
+
+Usage: tail [OPTION]... [FILE]...
+
+For more information, try '--help'.
+* (sin nombre) [99,224 924x271]
+* Wed, Dec 30 [99,292 924x62]
+* Gmail [309,1479 210x272]
+* Photos [561,1479 210x272]
+* YouTube [813,1479 210x272]
+  Home [0,128 1080x2209]
+* Phone [76,1873 173x195]
+* Messages [328,1873 173x195]
+* Chrome [580,1873 173x195]
+* AgeStyles Negocio [832,1873 172x195]
+* Search [75,2125 929x165]
+* Google app [86,2144 126x126]
+* Voice search [741,2125 126x165]
+* Google Lens [867,2125 126x165]
+NO ENCONTRADO: Continuar
+* (sin nombre) [99,224 924x271]
+* Wed, Dec 30 [99,292 924x62]
+* Gmail [309,1479 210x272]
+* Photos [561,1479 210x272]
+* YouTube [813,1479 210x272]
+  Home [0,128 1080x2209]
+* Phone [76,1873 173x195]
+* Messages [328,1873 173x195]
+* Chrome [580,1873 173x195]
+* AgeStyles Negocio [832,1873 172x195]
+* Search [75,2125 929x165]
+* Google app [86,2144 126x126]
+
+12-30 02:34:31.862  8144  8144 I SoLoader: Preparing SO source: DirectApkSoSource[root = [/data/app/~~wf1Ffdb0XqO0RAHszLKufQ==/com.eavlabs.agestyles.businesslab-5C8TBPbP9ZimfVGYEY25yg==/base.apk!/lib/x86_64]]
+12-30 02:34:31.865  8144  8144 I SoLoader: Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~wf1Ffdb0XqO0RAHszLKufQ==/com.eavlabs.agestyles.businesslab-5C8TBPbP9ZimfVGYEY25yg==/lib/x86_64 flags = 0]]
+12-30 02:34:31.894  8144  8144 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x74c180c6da50
+12-30 02:34:31.894  8144  8144 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x74c180c888c0
+12-30 02:34:31.894  8144  8144 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x74c180c8f150
+12-30 02:34:31.901  8144  8144 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x74c180c6da50
+12-30 02:34:31.901  8144  8144 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x74c180c888c0
+12-30 02:34:31.901  8144  8144 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x74c180c8f150
+12-30 02:34:31.905  8144  8144 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x74c180c6da50
+12-30 02:34:31.905  8144  8144 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x74c180c888c0
+12-30 02:34:31.905  8144  8144 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x74c180c8f150
+12-30 02:34:31.938   520   590 D CoreBackPreview: Window{ee53d0f u0 com.eavlabs.agestyles.businesslab/com.eavlabs.agestyles.businesslab.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@842577a, mPriority=0, mIsAnimationCallback=false}
+12-30 02:34:31.947  8144  8165 W dev.expo.updates: {"timestamp":1798598071947,"message":"The expo-updates system is explicitly disabled. To enable it, set the enabled setting to true.","code":"InitializationError","level":"warn"}
+12-30 02:34:32.290  8144  8171 I ExpoModulesCore: ✅ AppContext was initialized
+12-30 02:34:32.320  8144  8172 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class expo.modules.kotlin.views.GroupViewManagerWrapper
+12-30 02:34:32.321  8144  8172 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.reactnativecommunity.webview.RNCWebViewManager
+12-30 02:34:32.361  8144  8172 I ExpoModulesCore: ✅ JSI interop was installed
+12-30 02:34:32.367  8144  8172 I ExpoModulesCore: ✅ Constants were exported
+12-30 02:34:32.367  8144  8172 I dev.expo.updates: {"timestamp":1798598072367,"message":"UpdatesModule: getConstants called","code":"None","level":"info"}
+12-30 02:34:32.394  8144  8172 I ReactNativeJS: Running "main"
+12-30 02:34:32.396  8144  8172 V AsyncStorageExpoMigration: No scoped database found
+12-30 02:34:32.489   520   590 D BiometricService/PreAuthInfo: Package: com.eavlabs.agestyles.businesslab Sensor ID: 4 Modality: 8 Status: 7
+12-30 02:34:32.489   520   590 D BiometricService/PreAuthInfo: Package: com.eavlabs.agestyles.businesslab Sensor ID: 0 Modality: 2 Status: 7
+12-30 02:34:32.493  8144  8173 W unknown:ReactNative: StatusBarModule: Ignored status bar change, current activity is edge-to-edge.
+12-30 02:34:32.493  8144  8173 W unknown:ReactNative: StatusBarModule: Ignored status bar change, current activity is edge-to-edge.
+12-30 02:34:32.496  8144  8173 W unknown:ReactNative: StatusBarModule: Ignored status bar change, current activity is edge-to-edge.
+12-30 02:34:32.496  8144  8173 W unknown:ReactNative: StatusBarModule: Ignored status bar change, current activity is edge-to-edge.
+12-30 02:34:32.513  8144  8173 W unknown:ReactNative: StatusBarModule: Ignored status bar change, current activity is edge-to-edge.
+12-30 02:34:32.513  8144  8173 W unknown:ReactNative: StatusBarModule: Ignored status bar change, current activity is edge-to-edge.
+12-30 02:34:32.649   520   537 I ActivityTaskManager: Displayed com.eavlabs.agestyles.businesslab/.MainActivity for user 0: +1s119ms
+12-30 02:34:33.209   520   590 D ContentCapturePerUserService: Notified activity assist data for activity: Token{885650e ActivityRecord{2fd6810 u0 com.eavlabs.agestyles.businesslab/.MainActivity t11}} without a session Id
+12-30 02:34:33.211   520   590 I ImeTracker: com.eavlabs.agestyles.businesslab:640164ae: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-30 02:34:33.211   520   590 I ImeTracker: com.eavlabs.agestyles.businesslab:640164ae: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-30 02:34:33.221  1547  1547 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.eavlabs.agestyles.businesslab fieldId=0 fieldName=null extras=null}, false)
+12-30 02:34:33.271   520  1906 W InputManager-JNI: Input channel object '6b6c41a Splash Screen com.eavlabs.agestyles.businesslab (client)' was disposed without first being removed with the input manager!
+12-30 02:34:37.543  8144  8192 D ProfileInstaller: Installing profile for com.eavlabs.agestyles.businesslab
+12-30 02:34:44.015  5090  7845 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-30 02:34:44.150  5090  5534 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-30 02:34:44.150  5090  5534 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-30 02:34:44.150  5090  5534 W GLSUser : Caused by: avvw: Parse Proto Exception.
+[salida 0]
