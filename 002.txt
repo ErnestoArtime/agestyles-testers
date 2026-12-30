@@ -1,0 +1,4 @@
+{"mode":"fixed","offered":true,"pickup":true,"delivery_note":null,"area":null,"reference":null,"location_public":true,"price":0,"decided":false,"can_edit":true}
+{"s":200,"d":{"mode":"fixed","offered":false,"pickup":true,"delivery_note":null,"area":null,"reference":null,"location_public":true,"price":0,"decided":false,"can_edit":true}}
+{"info":{"fulfillment":{"pickup":true,"delivery":false,"delivery_note":null},"phones":[],"whatsapp":"+5351234567","email":null,"address":{"line":null,"area":null,"city":null,"reference":null},"location":null,"location_public":true,"hours":null,"timezone":"America/Havana","socials":{"instagram":null,"facebook":null,"tiktok":null,"telegram":null,"youtube":null,"website":null}},"can_edit":true}
+[salida 0]
